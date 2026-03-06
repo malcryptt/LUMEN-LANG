@@ -1,0 +1,5 @@
+if(EXISTS "/home/mal4crypt404/lumen/build/test_lexer[1]_tests.cmake")
+  include("/home/mal4crypt404/lumen/build/test_lexer[1]_tests.cmake")
+else()
+  add_test(test_lexer_NOT_BUILT test_lexer_NOT_BUILT)
+endif()

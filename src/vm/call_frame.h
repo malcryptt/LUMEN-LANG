@@ -1,0 +1,53 @@
+#pragma once
+
+#include "object.h"
+#include "../compiler/bytecode.h"
+#include <vector>
+#include <memory>
+
+namespace lumen {
+
+class ObjClosure; // Forward decl
+
+struct CallFrame {
+    ObjClosure* closure;
+    uint8_t* ip;
+    int base_register;
+
+    CallFrame(ObjClosure* closure, uint8_t* ip, int base_register)
+        : closure(closure), ip(ip), base_register(base_register) {}
+};
+
+// Function and closure definitions to support call frames
+class ObjFunction : public Obj {
+public:
+    int arity;
+    int upvalue_count;
+    Chunk chunk;
+    ObjString* name;
+
+    explicit ObjFunction(ObjString* name) 
+        : Obj(ObjType::FUNCTION), arity(0), upvalue_count(0), name(name) {}
+
+    [[nodiscard]] std::string to_string() const override {
+        if (name == nullptr) return "<script>";
+        return "<fn " + name->chars + ">";
+    }
+};
+
+class ObjClosure : public Obj {
+public:
+    ObjFunction* function;
+    std::vector<Obj*> upvalues; // Pointers to ObjUpvalue
+
+    explicit ObjClosure(ObjFunction* function) 
+        : Obj(ObjType::CLOSURE), function(function) {
+        upvalues.resize(function->upvalue_count, nullptr);
+    }
+
+    [[nodiscard]] std::string to_string() const override {
+        return function->to_string();
+    }
+};
+
+} // namespace lumen

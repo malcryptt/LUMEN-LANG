@@ -1,0 +1,147 @@
+Start testing: Mar 06 18:34 WAT
+----------------------------------------------------------
+1/5 Testing: LexerTest.BasicTokens
+1/5 Test: LexerTest.BasicTokens
+Command: "/home/mal4crypt404/lumen/build/test_lexer" "--gtest_filter=LexerTest.BasicTokens" "--gtest_also_run_disabled_tests"
+Directory: /home/mal4crypt404/lumen/build
+"LexerTest.BasicTokens" start time: Mar 06 18:34 WAT
+Output:
+----------------------------------------------------------
+Running main() from /home/mal4crypt404/lumen/tests/vendor/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = LexerTest.BasicTokens
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LexerTest
+[ RUN      ] LexerTest.BasicTokens
+[       OK ] LexerTest.BasicTokens (0 ms)
+[----------] 1 test from LexerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LexerTest.BasicTokens" end time: Mar 06 18:34 WAT
+"LexerTest.BasicTokens" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: LexerTest.Strings
+2/5 Test: LexerTest.Strings
+Command: "/home/mal4crypt404/lumen/build/test_lexer" "--gtest_filter=LexerTest.Strings" "--gtest_also_run_disabled_tests"
+Directory: /home/mal4crypt404/lumen/build
+"LexerTest.Strings" start time: Mar 06 18:34 WAT
+Output:
+----------------------------------------------------------
+Running main() from /home/mal4crypt404/lumen/tests/vendor/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = LexerTest.Strings
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LexerTest
+[ RUN      ] LexerTest.Strings
+[       OK ] LexerTest.Strings (0 ms)
+[----------] 1 test from LexerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LexerTest.Strings" end time: Mar 06 18:34 WAT
+"LexerTest.Strings" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: LexerTest.Keywords
+3/5 Test: LexerTest.Keywords
+Command: "/home/mal4crypt404/lumen/build/test_lexer" "--gtest_filter=LexerTest.Keywords" "--gtest_also_run_disabled_tests"
+Directory: /home/mal4crypt404/lumen/build
+"LexerTest.Keywords" start time: Mar 06 18:34 WAT
+Output:
+----------------------------------------------------------
+Running main() from /home/mal4crypt404/lumen/tests/vendor/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = LexerTest.Keywords
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LexerTest
+[ RUN      ] LexerTest.Keywords
+[       OK ] LexerTest.Keywords (0 ms)
+[----------] 1 test from LexerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LexerTest.Keywords" end time: Mar 06 18:34 WAT
+"LexerTest.Keywords" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: ParserTest.BasicLetDecl
+4/5 Test: ParserTest.BasicLetDecl
+Command: "/home/mal4crypt404/lumen/build/test_parser" "--gtest_filter=ParserTest.BasicLetDecl" "--gtest_also_run_disabled_tests"
+Directory: /home/mal4crypt404/lumen/build
+"ParserTest.BasicLetDecl" start time: Mar 06 18:34 WAT
+Output:
+----------------------------------------------------------
+Running main() from /home/mal4crypt404/lumen/tests/vendor/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ParserTest.BasicLetDecl
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ParserTest
+[ RUN      ] ParserTest.BasicLetDecl
+[       OK ] ParserTest.BasicLetDecl (1 ms)
+[----------] 1 test from ParserTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ParserTest.BasicLetDecl" end time: Mar 06 18:34 WAT
+"ParserTest.BasicLetDecl" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: ParserTest.BasicFunctionDecl
+5/5 Test: ParserTest.BasicFunctionDecl
+Command: "/home/mal4crypt404/lumen/build/test_parser" "--gtest_filter=ParserTest.BasicFunctionDecl" "--gtest_also_run_disabled_tests"
+Directory: /home/mal4crypt404/lumen/build
+"ParserTest.BasicFunctionDecl" start time: Mar 06 18:34 WAT
+Output:
+----------------------------------------------------------
+Running main() from /home/mal4crypt404/lumen/tests/vendor/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ParserTest.BasicFunctionDecl
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ParserTest
+[ RUN      ] ParserTest.BasicFunctionDecl
+/home/mal4crypt404/lumen/tests/test_parser.cpp:34: Failure
+Expected equality of these values:
+  decls.size()
+    Which is: 0
+  1
+[  FAILED  ] ParserTest.BasicFunctionDecl (0 ms)
+[----------] 1 test from ParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] ParserTest.BasicFunctionDecl
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"ParserTest.BasicFunctionDecl" end time: Mar 06 18:34 WAT
+"ParserTest.BasicFunctionDecl" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Mar 06 18:34 WAT

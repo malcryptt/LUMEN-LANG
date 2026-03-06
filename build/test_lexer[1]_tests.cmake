@@ -1,0 +1,7 @@
+add_test([=[LexerTest.BasicTokens]=]  /home/mal4crypt404/lumen/build/test_lexer [==[--gtest_filter=LexerTest.BasicTokens]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[LexerTest.BasicTokens]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[LexerTest.Strings]=]  /home/mal4crypt404/lumen/build/test_lexer [==[--gtest_filter=LexerTest.Strings]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[LexerTest.Strings]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[LexerTest.Keywords]=]  /home/mal4crypt404/lumen/build/test_lexer [==[--gtest_filter=LexerTest.Keywords]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[LexerTest.Keywords]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_lexer_TESTS LexerTest.BasicTokens LexerTest.Strings LexerTest.Keywords)

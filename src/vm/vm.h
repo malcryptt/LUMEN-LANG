@@ -1,0 +1,52 @@
+#pragma once
+
+#include "value.h"
+#include "object.h"
+#include "call_frame.h"
+#include "gc.h"
+#include "../compiler/bytecode.h"
+#include <vector>
+#include <unordered_map>
+#include <string>
+
+namespace lumen {
+
+enum class InterpretResult {
+    OK,
+    COMPILE_ERROR,
+    RUNTIME_ERROR
+};
+
+class VM {
+public:
+    VM();
+    ~VM();
+
+    InterpretResult interpret(const std::string& source);
+    InterpretResult interpret(ObjFunction* function);
+    
+    // Core memory tracking
+    GC gc;
+    std::unordered_map<std::string, Value> globals;
+    
+    // Extensibility logic
+    void register_fn(const std::string& name, Value (*native_fn)(int arg_count, Value* args));
+
+private:
+    std::vector<CallFrame> frames;
+    std::vector<Value> registers; // The flat register file representing the execution call stack
+    
+    ObjClosure* current_closure;
+    uint8_t* ip;
+    int register_base; // Offset into `registers` for the current frame
+    
+    InterpretResult run();
+    void runtime_error(const std::string& format, ...);
+};
+
+// Builtin helper functions can declare extern signature wrapper
+struct NativeFn {
+    Value (*fn)(int arg_count, Value* args);
+};
+
+} // namespace lumen

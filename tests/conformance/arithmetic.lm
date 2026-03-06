@@ -1,0 +1,14 @@
+-- Arithmetic Conformance Tests
+let a = 10
+let b = 5
+
+print(a + b) -- 15
+print(a - b) -- 5
+print(a * b) -- 50
+print(a / b) -- 2
+
+let x = 10 + 2 * 5
+print(x) -- 20
+
+let y = (10 + 2) * 5
+print(y) -- 60

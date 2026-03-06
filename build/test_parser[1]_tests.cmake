@@ -1,0 +1,5 @@
+add_test([=[ParserTest.BasicLetDecl]=]  /home/mal4crypt404/lumen/build/test_parser [==[--gtest_filter=ParserTest.BasicLetDecl]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ParserTest.BasicLetDecl]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[ParserTest.BasicFunctionDecl]=]  /home/mal4crypt404/lumen/build/test_parser [==[--gtest_filter=ParserTest.BasicFunctionDecl]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ParserTest.BasicFunctionDecl]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_parser_TESTS ParserTest.BasicLetDecl ParserTest.BasicFunctionDecl)
