@@ -1,0 +1,46 @@
+{
+    "iconDefinitions": {
+        "lumen": {
+            "iconPath": "./lumen.svg"
+        },
+        "lumen_dark": {
+            "iconPath": "./lumen-dark.svg"
+        },
+        "lumen_light": {
+            "iconPath": "./lumen-light.svg"
+        },
+        "lumen_toml": {
+            "iconPath": "./lumen.svg"
+        },
+        "lumen_lock": {
+            "iconPath": "./lumen-monochrome.svg"
+        }
+    },
+    "file": "lumen",
+    "fileExtensions": {
+        "lm": "lumen"
+    },
+    "fileNames": {
+        "lumen.toml": "lumen_toml",
+        "lumen.lock": "lumen_lock",
+        ".lumenrc": "lumen"
+    },
+    "light": {
+        "fileExtensions": {
+            "lm": "lumen_light"
+        },
+        "fileNames": {
+            "lumen.toml": "lumen_light",
+            ".lumenrc": "lumen_light"
+        }
+    },
+    "dark": {
+        "fileExtensions": {
+            "lm": "lumen_dark"
+        },
+        "fileNames": {
+            "lumen.toml": "lumen_dark",
+            ".lumenrc": "lumen_dark"
+        }
+    }
+}

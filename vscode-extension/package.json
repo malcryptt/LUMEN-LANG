@@ -20,7 +20,19 @@
         ],
         "extensions": [
           ".lm"
-        ]
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/lumen-light.svg",
+          "dark": "./icons/lumen-dark.svg"
+        }
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "lumen-icons",
+        "label": "Lumen Icons",
+        "path": "./icons/lumen-icon-theme.json"
       }
     ]
   }

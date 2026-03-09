@@ -36,6 +36,15 @@ Lumen ships with a massive native standard library specifically tailored for the
 *   **Tree-sitter**: A full `tree-sitter-lumen` grammar is available for accurate AST generation across the web and neovim.
 *   **VSCode Extension**: Native syntax highlighting mapping to `.lm` files.
 
+## Visual Identity & Icons
+
+Lumen source files and tools use a distinctive **Geometric Sun** icon in **Solar Gold**.
+
+*   **Solar Gold Sun**: Centered circle with 8 rays, symbolizing "Lumen" (light).
+*   **VS Code**: Automatically applied to `.lm`, `lumen.toml`, and `.lumenrc` upon extension installation. Switch to the `Lumen Icons` theme if it doesn't activate automatically.
+*   **Linux (Nautilus/Dolphin)**: Registered via MIME type `text/x-lumen`. The `install.sh` script automates system-level icon registration.
+*   **Asset Location**: Master SVGs and variants (Dark, Light, Monochrome) are located in `assets/icons/`.
+
 ## Installation
 
 To install Lumen with a single command:

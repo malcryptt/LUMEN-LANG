@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="text/x-lumen">
+    <comment>Lumen Source File</comment>
+    <glob pattern="*.lm"/>
+    <icon name="text-x-lumen"/>
+  </mime-type>
+</mime-info>

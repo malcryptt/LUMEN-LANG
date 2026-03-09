@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Deeper Solar Gold for Light Themes -->
+  <circle cx="256" cy="256" r="120" fill="#E6A700"/>
+  <path d="M256 30L290 110H222L256 30Z" fill="#E6A700"/>
+  <path d="M415.8 96.2L358.9 153.1L310.8 105L367.7 48.1L415.8 96.2Z" fill="#E6A700" transform="rotate(45 256 256)"/>
+  <path d="M482 256L402 290V222L482 256Z" fill="#E6A700"/>
+  <path d="M415.8 415.8L367.7 463.9L310.8 407L358.9 358.9L415.8 415.8Z" fill="#E6A700" transform="rotate(45 256 256)"/>
+  <path d="M256 482L222 402H290L256 482Z" fill="#E6A700"/>
+  <path d="M96.2 415.8L48.1 367.7L105 310.8L153.1 358.9L96.2 415.8Z" fill="#E6A700" transform="rotate(45 256 256)"/>
+  <path d="M30 256L110 222V290L30 256Z" fill="#E6A700"/>
+  <path d="M96.2 96.2L153.1 48.1L201.2 96.2L144.3 153.1L96.2 96.2Z" fill="#E6A700" transform="rotate(45 256 256)"/>
+</svg>
