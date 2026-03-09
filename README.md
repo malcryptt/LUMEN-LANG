@@ -36,18 +36,24 @@ Lumen ships with a massive native standard library specifically tailored for the
 *   **Tree-sitter**: A full `tree-sitter-lumen` grammar is available for accurate AST generation across the web and neovim.
 *   **VSCode Extension**: Native syntax highlighting mapping to `.lm` files.
 
-## Building
+## Installation
+
+To install Lumen with a single command:
 
 ```bash
-mkdir build && cd build
-cmake ..
-make -j4
+./install.sh
+```
+
+Or manually:
+
+```bash
+mkdir build && cd build && cmake .. && make -j$(nproc)
 ```
 
 To run tests and the fuzzer (requires Clang):
 ```bash
-./test_conformance
-./lumen_fuzzer
+./build/test_conformance
+./build/lumen_fuzzer
 ```
 
 ## Usage
