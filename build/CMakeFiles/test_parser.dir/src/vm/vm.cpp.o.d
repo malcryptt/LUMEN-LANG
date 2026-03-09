@@ -123,18 +123,22 @@ CMakeFiles/test_parser.dir/src/vm/vm.cpp.o: \
  /usr/include/c++/15/bits/monostate.h \
  /usr/include/c++/15/bits/parse_numbers.h \
  /usr/include/c++/15/ext/aligned_buffer.h \
- /home/mal4crypt404/lumen/src/vm/object.h \
- /home/mal4crypt404/lumen/src/vm/call_frame.h \
- /home/mal4crypt404/lumen/src/vm/../compiler/bytecode.h \
- /usr/include/c++/15/cstdint \
+ /home/mal4crypt404/lumen/src/vm/object.h /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /usr/include/c++/15/vector /usr/include/c++/15/bits/stl_uninitialized.h \
+ /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
+ /usr/include/c++/15/bits/node_handle.h \
+ /usr/include/c++/15/bits/stl_map.h \
+ /usr/include/c++/15/bits/stl_multimap.h \
+ /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/vector \
+ /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
- /usr/include/c++/15/bits/vector.tcc /usr/include/c++/15/memory \
- /usr/include/c++/15/bits/stl_tempbuf.h \
+ /usr/include/c++/15/bits/vector.tcc \
+ /home/mal4crypt404/lumen/src/vm/call_frame.h \
+ /home/mal4crypt404/lumen/src/vm/../compiler/bytecode.h \
+ /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
  /usr/include/c++/15/bits/shared_ptr.h \
@@ -178,16 +182,11 @@ CMakeFiles/test_parser.dir/src/vm/vm.cpp.o: \
  /usr/include/c++/15/bits/unordered_map.h \
  /usr/include/c++/15/bits/hashtable.h \
  /usr/include/c++/15/bits/hashtable_policy.h \
- /usr/include/c++/15/bits/node_handle.h \
- /usr/include/c++/15/bits/erase_if.h \
  /home/mal4crypt404/lumen/src/vm/../compiler/compiler.h \
  /home/mal4crypt404/lumen/src/vm/../compiler/../lexer/token.h \
  /home/mal4crypt404/lumen/src/vm/../compiler/../parser/ast.h \
  /usr/include/c++/15/optional /usr/include/c++/15/deque \
  /usr/include/c++/15/bits/stl_deque.h /usr/include/c++/15/bits/deque.tcc \
- /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
- /usr/include/c++/15/bits/stl_map.h \
- /usr/include/c++/15/bits/stl_multimap.h \
  /home/mal4crypt404/lumen/src/vm/../jit/guard.h \
  /home/mal4crypt404/lumen/src/vm/../jit/ir.h \
  /home/mal4crypt404/lumen/src/vm/../jit/profiler.h \

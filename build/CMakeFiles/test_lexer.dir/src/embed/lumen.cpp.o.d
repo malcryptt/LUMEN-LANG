@@ -133,12 +133,12 @@ CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o: \
  /usr/include/c++/15/bits/monostate.h \
  /usr/include/c++/15/bits/parse_numbers.h \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/object.h \
- /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/call_frame.h \
- /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/../compiler/bytecode.h \
  /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/call_frame.h \
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/../compiler/bytecode.h \
  /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \

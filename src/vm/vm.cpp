@@ -406,11 +406,14 @@ op_call: {
     }
   } else if (callee.is_obj() && callee.as_obj()->type == ObjType::NATIVE_FN) {
     ObjNative *native = as_native(callee);
-    if (arg_count != native->arity && native->arity != -1) { // -1 means variadic
-        runtime_error("Expected %d arguments but got %d.", native->arity, arg_count);
-        return InterpretResult::RUNTIME_ERROR;
+    if (arg_count != native->arity &&
+        native->arity != -1) { // -1 means variadic
+      runtime_error("Expected %d arguments but got %d.", native->arity,
+                    arg_count);
+      return InterpretResult::RUNTIME_ERROR;
     }
-    Value result = native->function(arg_count, &registers[register_base + callee_reg + 1]);
+    Value result =
+        native->function(arg_count, &registers[register_base + callee_reg + 1]);
     registers[register_base + ret_reg] = result;
   } else {
     runtime_error("Can only call functions and classes.");
@@ -493,34 +496,119 @@ op_power: {
   DISPATCH();
 }
 op_build_list: {
-  READ_BYTE();
-  READ_BYTE();
-  DISPATCH(); /* MVP stub, need ObjList */
+  uint8_t dst = READ_BYTE();
+  uint8_t count = READ_BYTE();
+  ObjList *list = new ObjList();
+  gc.track(list);
+  for (int i = 0; i < count; i++) {
+    list->elements.push_back(registers[register_base + dst + 1 + i]);
+  }
+  registers[register_base + dst] = ObjValue(list);
+  DISPATCH();
 }
 op_build_map: {
-  READ_BYTE();
-  READ_BYTE();
-  DISPATCH(); /* MVP stub, need ObjMap */
+  uint8_t dst = READ_BYTE();
+  uint8_t count = READ_BYTE();
+  ObjMap *map = new ObjMap();
+  gc.track(map);
+  for (int i = 0; i < count; i++) {
+    Value key = registers[register_base + dst + 1 + i * 2];
+    Value val = registers[register_base + dst + 2 + i * 2];
+    map->table[key] = val;
+  }
+  registers[register_base + dst] = ObjValue(map);
+  DISPATCH();
 }
 op_build_bytes: {
-  READ_BYTE();
-  DISPATCH(); /* MVP stub, need ObjBytes */
+  uint8_t dst = READ_BYTE();
+  uint8_t count = READ_BYTE();
+  ObjBytes *bytes = new ObjBytes();
+  gc.track(bytes);
+  for (int i = 0; i < count; i++) {
+    Value val = registers[register_base + dst + 1 + i];
+    if (!val.is_number()) {
+      runtime_error("Bytes elements must be numbers (0-255).");
+      return InterpretResult::RUNTIME_ERROR;
+    }
+    bytes->data.push_back(static_cast<uint8_t>(val.as_number()));
+  }
+  registers[register_base + dst] = ObjValue(bytes);
+  DISPATCH();
 }
 op_index_get: {
-  READ_BYTE();
-  READ_BYTE();
-  READ_BYTE();
-  DISPATCH(); /* stub */
+  uint8_t dst = READ_BYTE();
+  uint8_t obj_reg = READ_BYTE();
+  uint8_t key_reg = READ_BYTE();
+  Value obj = registers[register_base + obj_reg];
+  Value key = registers[register_base + key_reg];
+
+  if (obj.is_obj() && obj.as_obj()->type == ObjType::LIST) {
+    ObjList *list = as_list(obj);
+    if (!key.is_number()) {
+      runtime_error("List index must be a number.");
+      return InterpretResult::RUNTIME_ERROR;
+    }
+    int index = static_cast<int>(key.as_number());
+    if (index < 0 || index >= static_cast<int>(list->elements.size())) {
+      runtime_error("List index out of bounds.");
+      return InterpretResult::RUNTIME_ERROR;
+    }
+    registers[register_base + dst] = list->elements[index];
+  } else if (obj.is_obj() && obj.as_obj()->type == ObjType::MAP) {
+    ObjMap *map = as_map(obj);
+    auto it = map->table.find(key);
+    if (it == map->table.end()) {
+      registers[register_base + dst] = NilValue();
+    } else {
+      registers[register_base + dst] = it->second;
+    }
+  } else {
+    runtime_error("Can only index lists and maps.");
+    return InterpretResult::RUNTIME_ERROR;
+  }
+  DISPATCH();
 }
 op_index_set: {
-  READ_BYTE();
-  READ_BYTE();
-  READ_BYTE();
-  DISPATCH(); /* stub */
+  uint8_t obj_reg = READ_BYTE();
+  uint8_t key_reg = READ_BYTE();
+  uint8_t val_reg = READ_BYTE();
+  Value obj = registers[register_base + obj_reg];
+  Value key = registers[register_base + key_reg];
+  Value val = registers[register_base + val_reg];
+
+  if (obj.is_obj() && obj.as_obj()->type == ObjType::LIST) {
+    ObjList *list = as_list(obj);
+    if (!key.is_number()) {
+      runtime_error("List index must be a number.");
+      return InterpretResult::RUNTIME_ERROR;
+    }
+    int index = static_cast<int>(key.as_number());
+    if (index < 0 || index >= static_cast<int>(list->elements.size())) {
+      runtime_error("List index out of bounds.");
+      return InterpretResult::RUNTIME_ERROR;
+    }
+    list->elements[index] = val;
+  } else if (obj.is_obj() && obj.as_obj()->type == ObjType::MAP) {
+    as_map(obj)->table[key] = val;
+  } else {
+    runtime_error("Can only index lists and maps.");
+    return InterpretResult::RUNTIME_ERROR;
+  }
+  DISPATCH();
 }
 op_spread: {
-  READ_BYTE();
-  DISPATCH(); /* stub */
+  uint8_t dst = READ_BYTE();
+  uint8_t src_reg = READ_BYTE();
+  Value src = registers[register_base + src_reg];
+  if (src.is_obj() && src.as_obj()->type == ObjType::LIST) {
+    ObjList *list = as_list(src);
+    // This is a simplified spread that just copies elements into the next
+    // registers
+    for (size_t i = 0; i < list->elements.size(); i++) {
+      registers[register_base + dst + i] = list->elements[i];
+    }
+  }
+  DISPATCH();
 }
 op_jump_if_nil: {
   uint8_t reg = READ_BYTE();
@@ -529,7 +617,15 @@ op_jump_if_nil: {
     ip += offset;
   DISPATCH();
 }
-op_null_coalesce: { DISPATCH(); }
+op_null_coalesce: {
+  uint8_t dst = READ_BYTE();
+  uint8_t lhs_reg = READ_BYTE();
+  uint8_t rhs_reg = READ_BYTE();
+  Value lhs = registers[register_base + lhs_reg];
+  Value rhs = registers[register_base + rhs_reg];
+  registers[register_base + dst] = lhs.is_nil() ? rhs : lhs;
+  DISPATCH();
+}
 op_pipe: { DISPATCH(); }
 op_tail_call: { DISPATCH(); }
 op_const_define: {
@@ -574,6 +670,7 @@ op_raise: {
   return InterpretResult::RUNTIME_ERROR;
 }
 op_try_begin: {
+  // Catch IP is ignored in MVP stub
   READ_SHORT();
   DISPATCH();
 }
@@ -603,19 +700,26 @@ op_defer_push: {
 }
 op_defer_run: { DISPATCH(); }
 op_regex_match: {
-  READ_BYTE();
+  uint8_t dst = READ_BYTE();
+  uint8_t regex_reg = READ_BYTE();
+  uint8_t str_reg = READ_BYTE();
+  // Stub: always match for MVP
+  registers[register_base + dst] = BoolValue(true);
   DISPATCH();
 }
 op_regex_find: {
-  READ_BYTE();
+  uint8_t dst = READ_BYTE();
+  uint8_t regex_reg = READ_BYTE();
+  uint8_t str_reg = READ_BYTE();
+  // Stub: return nil
+  registers[register_base + dst] = NilValue();
   DISPATCH();
 }
 op_assert: {
   uint8_t cond_reg = READ_BYTE();
   uint8_t msg_reg = READ_BYTE();
   Value cond = registers[register_base + cond_reg];
-  bool is_falsy = cond.is_nil() || (cond.is_bool() && !cond.as_bool());
-  if (is_falsy) {
+  if (cond.is_nil() || (cond.is_bool() && !cond.as_bool())) {
     if (msg_reg != 255) {
       Value msg = registers[register_base + msg_reg];
       runtime_error("Assertion failed: %s", msg.to_string().c_str());
@@ -626,12 +730,13 @@ op_assert: {
   }
   DISPATCH();
 }
-
-} // end run
+} // End of run() function
 
 void VM::register_fn(const std::string &name,
                      Value (*native_fn)(int arg_count, Value *args)) {
-  ObjNative* obj = new ObjNative(native_fn, -1); // Variadic by default for bare c++ binding unless wrapper does checks
+  ObjNative *obj =
+      new ObjNative(native_fn, -1); // Variadic by default for bare c++
+                                    // binding unless wrapper does checks
   gc.track(obj);
   globals[name] = ObjValue(obj);
 }
