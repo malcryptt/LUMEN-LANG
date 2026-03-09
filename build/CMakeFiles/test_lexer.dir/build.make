@@ -212,6 +212,706 @@ CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/compiler/disassembler.cpp -o CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.s
 
+CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o: /home/mal4crypt404/lumen/src/jit/profiler.cpp
+CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o -c /home/mal4crypt404/lumen/src/jit/profiler.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/profiler.cpp > CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/profiler.cpp -o CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o: /home/mal4crypt404/lumen/src/jit/ir.cpp
+CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o -c /home/mal4crypt404/lumen/src/jit/ir.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/ir.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/ir.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/ir.cpp > CMakeFiles/test_lexer.dir/src/jit/ir.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/ir.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/ir.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/ir.cpp -o CMakeFiles/test_lexer.dir/src/jit/ir.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o: /home/mal4crypt404/lumen/src/jit/ir_builder.cpp
+CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o -c /home/mal4crypt404/lumen/src/jit/ir_builder.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/ir_builder.cpp > CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/ir_builder.cpp -o CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o: /home/mal4crypt404/lumen/src/jit/optimizer.cpp
+CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o -c /home/mal4crypt404/lumen/src/jit/optimizer.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/optimizer.cpp > CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/optimizer.cpp -o CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o: /home/mal4crypt404/lumen/src/jit/regalloc.cpp
+CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o -c /home/mal4crypt404/lumen/src/jit/regalloc.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/regalloc.cpp > CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/regalloc.cpp -o CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o: /home/mal4crypt404/lumen/src/jit/code_cache.cpp
+CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o -c /home/mal4crypt404/lumen/src/jit/code_cache.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/code_cache.cpp > CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/code_cache.cpp -o CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o: /home/mal4crypt404/lumen/src/jit/codegen_x86.cpp
+CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o -c /home/mal4crypt404/lumen/src/jit/codegen_x86.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/codegen_x86.cpp > CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/codegen_x86.cpp -o CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.s
+
+CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o: /home/mal4crypt404/lumen/src/jit/guard.cpp
+CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o -MF CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o.d -o CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o -c /home/mal4crypt404/lumen/src/jit/guard.cpp
+
+CMakeFiles/test_lexer.dir/src/jit/guard.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/jit/guard.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/jit/guard.cpp > CMakeFiles/test_lexer.dir/src/jit/guard.cpp.i
+
+CMakeFiles/test_lexer.dir/src/jit/guard.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/jit/guard.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/jit/guard.cpp -o CMakeFiles/test_lexer.dir/src/jit/guard.cpp.s
+
+CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o: /home/mal4crypt404/lumen/src/lang/bytes.cpp
+CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o -MF CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o.d -o CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o -c /home/mal4crypt404/lumen/src/lang/bytes.cpp
+
+CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/lang/bytes.cpp > CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.i
+
+CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/lang/bytes.cpp -o CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.s
+
+CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o: /home/mal4crypt404/lumen/src/lang/tail_call.cpp
+CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o -MF CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o.d -o CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o -c /home/mal4crypt404/lumen/src/lang/tail_call.cpp
+
+CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/lang/tail_call.cpp > CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.i
+
+CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/lang/tail_call.cpp -o CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/struct_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/struct_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/struct_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/struct_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/inspect_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/inspect_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/inspect_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/inspect_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/serialize_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/serialize_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/serialize_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/serialize_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/signal_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/signal_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/signal_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/signal_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/timer_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/timer_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/timer_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/timer_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/buffer_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/buffer_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/buffer_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/buffer_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/ipc_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/ipc_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/ipc_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/ipc_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/copy_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/copy_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/copy_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/copy_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/sys_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/sys_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/sys_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/sys_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/traceback_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/traceback_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/traceback_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/traceback_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/warnings_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/warnings_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/warnings_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/warnings_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/atexit_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/atexit_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/atexit_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/atexit_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/hash_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/hash_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/hash_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/hash_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/uuid_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/uuid_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/uuid_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/uuid_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/plot_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/plot_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/plot_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/plot_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/table_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/table_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/table_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/table_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/weakref_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/weakref_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/weakref_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/weakref_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/forensics_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/forensics_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/forensics_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/forensics_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/steg_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/steg_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/steg_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/steg_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/sandbox_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/sandbox_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/sandbox_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/sandbox_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/audit_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/audit_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/audit_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/audit_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/smtp_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/smtp_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/smtp_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/smtp_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/imap_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/imap_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/imap_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/imap_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/ssh_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/ssh_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/ssh_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/ssh_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/icmp_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/icmp_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/icmp_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/icmp_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/template_lib.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/template_lib.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/template_lib.cpp > CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/template_lib.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-auth.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-auth.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-auth.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-auth.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-cron.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-cron.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-cron.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-cron.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-excel.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-excel.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-excel.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-excel.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-graphql.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-graphql.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-graphql.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-graphql.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-grpc.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-grpc.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-grpc.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-grpc.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-i18n.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-i18n.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-i18n.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-i18n.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-kafka.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-kafka.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-kafka.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-kafka.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-mail.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-mail.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-mail.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-mail.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-metrics.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-metrics.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-metrics.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-metrics.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-pdf.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-pdf.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-pdf.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-pdf.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-redis.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-redis.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-redis.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-redis.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-s3.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-s3.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-s3.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-s3.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.s
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-ssh.cpp
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building CXX object CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o -MF CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o.d -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o -c /home/mal4crypt404/lumen/src/stdlib/pixel-ssh.cpp
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/stdlib/pixel-ssh.cpp > CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.i
+
+CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/stdlib/pixel-ssh.cpp -o CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.s
+
+CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o: CMakeFiles/test_lexer.dir/flags.make
+CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o: /home/mal4crypt404/lumen/src/embed/lumen.cpp
+CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o: CMakeFiles/test_lexer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building CXX object CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o -MF CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o.d -o CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o -c /home/mal4crypt404/lumen/src/embed/lumen.cpp
+
+CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mal4crypt404/lumen/src/embed/lumen.cpp > CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.i
+
+CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mal4crypt404/lumen/src/embed/lumen.cpp -o CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.s
+
 # Object files for target test_lexer
 test_lexer_OBJECTS = \
 "CMakeFiles/test_lexer.dir/tests/test_lexer.cpp.o" \
@@ -223,7 +923,57 @@ test_lexer_OBJECTS = \
 "CMakeFiles/test_lexer.dir/src/vm/gc.cpp.o" \
 "CMakeFiles/test_lexer.dir/src/vm/vm.cpp.o" \
 "CMakeFiles/test_lexer.dir/src/compiler/compiler.cpp.o" \
-"CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.o"
+"CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o" \
+"CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o"
 
 # External object files for target test_lexer
 test_lexer_EXTERNAL_OBJECTS =
@@ -238,12 +988,62 @@ test_lexer: CMakeFiles/test_lexer.dir/src/vm/gc.cpp.o
 test_lexer: CMakeFiles/test_lexer.dir/src/vm/vm.cpp.o
 test_lexer: CMakeFiles/test_lexer.dir/src/compiler/compiler.cpp.o
 test_lexer: CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o
+test_lexer: CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o
 test_lexer: CMakeFiles/test_lexer.dir/build.make
 test_lexer: CMakeFiles/test_lexer.dir/compiler_depend.ts
 test_lexer: lib/libgtest_main.a
 test_lexer: lib/libgtest.a
 test_lexer: CMakeFiles/test_lexer.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable test_lexer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Linking CXX executable test_lexer"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_lexer.dir/link.txt --verbose=$(VERBOSE)
 	/usr/bin/cmake -D TEST_TARGET=test_lexer -D TEST_EXECUTABLE=/home/mal4crypt404/lumen/build/test_lexer -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/home/mal4crypt404/lumen/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=test_lexer_TESTS -D CTEST_FILE=/home/mal4crypt404/lumen/build/test_lexer[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake-3.31/Modules/GoogleTestAddTests.cmake
 

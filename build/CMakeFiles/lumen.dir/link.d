@@ -12,6 +12,56 @@ lumen: \
   CMakeFiles/lumen.dir/src/vm/vm.cpp.o \
   CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o \
   CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/profiler.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/ir.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/ir_builder.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/optimizer.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/regalloc.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/code_cache.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/codegen_x86.cpp.o \
+  CMakeFiles/lumen.dir/src/jit/guard.cpp.o \
+  CMakeFiles/lumen.dir/src/lang/bytes.cpp.o \
+  CMakeFiles/lumen.dir/src/lang/tail_call.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/struct_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/inspect_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/serialize_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/signal_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/timer_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/buffer_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/ipc_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/copy_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/sys_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/traceback_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/warnings_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/atexit_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/hash_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/uuid_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/plot_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/table_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/weakref_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/forensics_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/steg_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/sandbox_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/audit_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/smtp_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/imap_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/ssh_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/icmp_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/template_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-auth.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-cron.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-excel.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-graphql.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-grpc.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-i18n.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-kafka.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-mail.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-metrics.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-pdf.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-redis.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.o \
+  CMakeFiles/lumen.dir/src/embed/lumen.cpp.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
@@ -38,7 +88,6 @@ lumen: \
   /usr/lib/gcc/x86_64-linux-gnu/15/libgcc.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o \
-  /lib/x86_64-linux-gnu/libm.so.6 \
   /lib64/ld-linux-x86-64.so.2
 
 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o:
@@ -66,6 +115,106 @@ CMakeFiles/lumen.dir/src/vm/vm.cpp.o:
 CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o:
 
 CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/profiler.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/ir.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/ir_builder.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/optimizer.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/regalloc.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/code_cache.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/codegen_x86.cpp.o:
+
+CMakeFiles/lumen.dir/src/jit/guard.cpp.o:
+
+CMakeFiles/lumen.dir/src/lang/bytes.cpp.o:
+
+CMakeFiles/lumen.dir/src/lang/tail_call.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/struct_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/inspect_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/serialize_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/signal_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/timer_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/buffer_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/ipc_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/copy_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/sys_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/traceback_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/warnings_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/atexit_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/hash_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/uuid_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/plot_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/table_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/weakref_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/forensics_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/steg_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/sandbox_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/audit_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/smtp_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/imap_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/ssh_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/icmp_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/template_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-auth.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-cron.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-excel.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-graphql.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-grpc.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-i18n.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-kafka.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-mail.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-metrics.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-pdf.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-redis.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.o:
+
+CMakeFiles/lumen.dir/src/embed/lumen.cpp.o:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 
@@ -118,7 +267,5 @@ CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.o:
 /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o:
-
-/lib/x86_64-linux-gnu/libm.so.6:
 
 /lib64/ld-linux-x86-64.so.2:

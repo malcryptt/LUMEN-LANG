@@ -15,6 +15,56 @@ set(LUMEN_SOURCES
     src/vm/vm.cpp
     src/compiler/compiler.cpp
     src/compiler/disassembler.cpp
+    src/jit/profiler.cpp
+    src/jit/ir.cpp
+    src/jit/ir_builder.cpp
+    src/jit/optimizer.cpp
+    src/jit/regalloc.cpp
+    src/jit/code_cache.cpp
+    src/jit/codegen_x86.cpp
+    src/jit/guard.cpp
+    src/lang/bytes.cpp
+    src/lang/tail_call.cpp
+    src/stdlib/struct_lib.cpp
+    src/stdlib/inspect_lib.cpp
+    src/stdlib/serialize_lib.cpp
+    src/stdlib/signal_lib.cpp
+    src/stdlib/timer_lib.cpp
+    src/stdlib/buffer_lib.cpp
+    src/stdlib/ipc_lib.cpp
+    src/stdlib/copy_lib.cpp
+    src/stdlib/sys_lib.cpp
+    src/stdlib/traceback_lib.cpp
+    src/stdlib/warnings_lib.cpp
+    src/stdlib/atexit_lib.cpp
+    src/stdlib/hash_lib.cpp
+    src/stdlib/uuid_lib.cpp
+    src/stdlib/plot_lib.cpp
+    src/stdlib/table_lib.cpp
+    src/stdlib/weakref_lib.cpp
+    src/stdlib/forensics_lib.cpp
+    src/stdlib/steg_lib.cpp
+    src/stdlib/sandbox_lib.cpp
+    src/stdlib/audit_lib.cpp
+    src/stdlib/smtp_lib.cpp
+    src/stdlib/imap_lib.cpp
+    src/stdlib/ssh_lib.cpp
+    src/stdlib/icmp_lib.cpp
+    src/stdlib/template_lib.cpp
+    src/stdlib/pixel-auth.cpp
+    src/stdlib/pixel-cron.cpp
+    src/stdlib/pixel-excel.cpp
+    src/stdlib/pixel-graphql.cpp
+    src/stdlib/pixel-grpc.cpp
+    src/stdlib/pixel-i18n.cpp
+    src/stdlib/pixel-kafka.cpp
+    src/stdlib/pixel-mail.cpp
+    src/stdlib/pixel-metrics.cpp
+    src/stdlib/pixel-pdf.cpp
+    src/stdlib/pixel-redis.cpp
+    src/stdlib/pixel-s3.cpp
+    src/stdlib/pixel-ssh.cpp
+    src/embed/lumen.cpp
 )
 
 # Main executable (temporarily just a dummy or lexer test driver until repl is built)
@@ -30,14 +80,21 @@ add_executable(test_lexer tests/test_lexer.cpp ${LUMEN_SOURCES})
 target_link_libraries(test_lexer gtest_main)
 
 # Test executable
-add_executable(test_parser tests/test_parser.cpp)
+add_executable(test_parser tests/test_parser.cpp ${LUMEN_SOURCES})
 target_link_libraries(test_parser PRIVATE GTest::gtest_main)
-
-# Fuzzer executable
-add_executable(fuzz_parser tests/fuzz/parser_fuzz.cpp)
-target_compile_options(fuzz_parser PRIVATE -fsanitize=fuzzer)
-target_link_options(fuzz_parser PRIVATE -fsanitize=fuzzer)
 
 include(GoogleTest)
 gtest_discover_tests(test_lexer)
 gtest_discover_tests(test_parser)
+
+# Test executable for conformance
+add_executable(test_conformance tests/conformance/conformance.cpp ${LUMEN_SOURCES})
+target_link_libraries(test_conformance PRIVATE GTest::gtest_main)
+gtest_discover_tests(test_conformance)
+
+# Add fuzzer option if using clang
+if (CMAKE_CXX_COMPILER_ID MATCHES "Clang")
+    add_executable(lumen_fuzzer tests/fuzz/fuzzer.cpp ${LUMEN_SOURCES})
+    target_compile_options(lumen_fuzzer PRIVATE -fsanitize=fuzzer,address,undefined)
+    target_link_options(lumen_fuzzer PRIVATE -fsanitize=fuzzer,address,undefined)
+endif()

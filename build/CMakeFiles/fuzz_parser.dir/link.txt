@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=fuzzer -Wl,--dependency-file=CMakeFiles/fuzz_parser.dir/link.d CMakeFiles/fuzz_parser.dir/tests/fuzz/parser_fuzz.cpp.o -o fuzz_parser

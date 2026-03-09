@@ -1,6 +1,7 @@
 /home/mal4crypt404/lumen/build/CMakeFiles/lumen.dir
 /home/mal4crypt404/lumen/build/CMakeFiles/test_lexer.dir
 /home/mal4crypt404/lumen/build/CMakeFiles/test_parser.dir
+/home/mal4crypt404/lumen/build/CMakeFiles/test_conformance.dir
 /home/mal4crypt404/lumen/build/CMakeFiles/test.dir
 /home/mal4crypt404/lumen/build/CMakeFiles/edit_cache.dir
 /home/mal4crypt404/lumen/build/CMakeFiles/rebuild_cache.dir

@@ -211,6 +211,19 @@ test_parser/fast:
 .PHONY : test_parser/fast
 
 #=============================================================================
+# Target rules for targets named test_conformance
+
+# Build rule for target.
+test_conformance: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_conformance
+.PHONY : test_conformance
+
+# fast build rule for target.
+test_conformance/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/build
+.PHONY : test_conformance/fast
+
+#=============================================================================
 # Target rules for targets named gmock
 
 # Build rule for target.
@@ -270,6 +283,7 @@ src/analysis/resolver.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/analysis/resolver.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/analysis/resolver.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/analysis/resolver.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/analysis/resolver.cpp.o
 .PHONY : src/analysis/resolver.cpp.o
 
 src/analysis/resolver.i: src/analysis/resolver.cpp.i
@@ -280,6 +294,7 @@ src/analysis/resolver.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/analysis/resolver.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/analysis/resolver.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/analysis/resolver.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/analysis/resolver.cpp.i
 .PHONY : src/analysis/resolver.cpp.i
 
 src/analysis/resolver.s: src/analysis/resolver.cpp.s
@@ -290,6 +305,7 @@ src/analysis/resolver.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/analysis/resolver.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/analysis/resolver.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/analysis/resolver.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/analysis/resolver.cpp.s
 .PHONY : src/analysis/resolver.cpp.s
 
 src/compiler/compiler.o: src/compiler/compiler.cpp.o
@@ -300,6 +316,7 @@ src/compiler/compiler.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/compiler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/compiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/compiler.cpp.o
 .PHONY : src/compiler/compiler.cpp.o
 
 src/compiler/compiler.i: src/compiler/compiler.cpp.i
@@ -310,6 +327,7 @@ src/compiler/compiler.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/compiler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/compiler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/compiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/compiler.cpp.i
 .PHONY : src/compiler/compiler.cpp.i
 
 src/compiler/compiler.s: src/compiler/compiler.cpp.s
@@ -320,6 +338,7 @@ src/compiler/compiler.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/compiler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/compiler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/compiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/compiler.cpp.s
 .PHONY : src/compiler/compiler.cpp.s
 
 src/compiler/disassembler.o: src/compiler/disassembler.cpp.o
@@ -330,6 +349,7 @@ src/compiler/disassembler.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/disassembler.cpp.o
 .PHONY : src/compiler/disassembler.cpp.o
 
 src/compiler/disassembler.i: src/compiler/disassembler.cpp.i
@@ -340,6 +360,7 @@ src/compiler/disassembler.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/disassembler.cpp.i
 .PHONY : src/compiler/disassembler.cpp.i
 
 src/compiler/disassembler.s: src/compiler/disassembler.cpp.s
@@ -350,7 +371,371 @@ src/compiler/disassembler.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/disassembler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/disassembler.cpp.s
 .PHONY : src/compiler/disassembler.cpp.s
+
+src/embed/lumen.o: src/embed/lumen.cpp.o
+.PHONY : src/embed/lumen.o
+
+# target to build an object file
+src/embed/lumen.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/embed/lumen.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/embed/lumen.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/embed/lumen.cpp.o
+.PHONY : src/embed/lumen.cpp.o
+
+src/embed/lumen.i: src/embed/lumen.cpp.i
+.PHONY : src/embed/lumen.i
+
+# target to preprocess a source file
+src/embed/lumen.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/embed/lumen.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/embed/lumen.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/embed/lumen.cpp.i
+.PHONY : src/embed/lumen.cpp.i
+
+src/embed/lumen.s: src/embed/lumen.cpp.s
+.PHONY : src/embed/lumen.s
+
+# target to generate assembly for a file
+src/embed/lumen.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/embed/lumen.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/embed/lumen.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/embed/lumen.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/embed/lumen.cpp.s
+.PHONY : src/embed/lumen.cpp.s
+
+src/jit/code_cache.o: src/jit/code_cache.cpp.o
+.PHONY : src/jit/code_cache.o
+
+# target to build an object file
+src/jit/code_cache.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/code_cache.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/code_cache.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/code_cache.cpp.o
+.PHONY : src/jit/code_cache.cpp.o
+
+src/jit/code_cache.i: src/jit/code_cache.cpp.i
+.PHONY : src/jit/code_cache.i
+
+# target to preprocess a source file
+src/jit/code_cache.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/code_cache.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/code_cache.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/code_cache.cpp.i
+.PHONY : src/jit/code_cache.cpp.i
+
+src/jit/code_cache.s: src/jit/code_cache.cpp.s
+.PHONY : src/jit/code_cache.s
+
+# target to generate assembly for a file
+src/jit/code_cache.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/code_cache.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/code_cache.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/code_cache.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/code_cache.cpp.s
+.PHONY : src/jit/code_cache.cpp.s
+
+src/jit/codegen_x86.o: src/jit/codegen_x86.cpp.o
+.PHONY : src/jit/codegen_x86.o
+
+# target to build an object file
+src/jit/codegen_x86.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/codegen_x86.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/codegen_x86.cpp.o
+.PHONY : src/jit/codegen_x86.cpp.o
+
+src/jit/codegen_x86.i: src/jit/codegen_x86.cpp.i
+.PHONY : src/jit/codegen_x86.i
+
+# target to preprocess a source file
+src/jit/codegen_x86.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/codegen_x86.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/codegen_x86.cpp.i
+.PHONY : src/jit/codegen_x86.cpp.i
+
+src/jit/codegen_x86.s: src/jit/codegen_x86.cpp.s
+.PHONY : src/jit/codegen_x86.s
+
+# target to generate assembly for a file
+src/jit/codegen_x86.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/codegen_x86.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/codegen_x86.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/codegen_x86.cpp.s
+.PHONY : src/jit/codegen_x86.cpp.s
+
+src/jit/guard.o: src/jit/guard.cpp.o
+.PHONY : src/jit/guard.o
+
+# target to build an object file
+src/jit/guard.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/guard.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/guard.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/guard.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/guard.cpp.o
+.PHONY : src/jit/guard.cpp.o
+
+src/jit/guard.i: src/jit/guard.cpp.i
+.PHONY : src/jit/guard.i
+
+# target to preprocess a source file
+src/jit/guard.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/guard.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/guard.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/guard.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/guard.cpp.i
+.PHONY : src/jit/guard.cpp.i
+
+src/jit/guard.s: src/jit/guard.cpp.s
+.PHONY : src/jit/guard.s
+
+# target to generate assembly for a file
+src/jit/guard.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/guard.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/guard.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/guard.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/guard.cpp.s
+.PHONY : src/jit/guard.cpp.s
+
+src/jit/ir.o: src/jit/ir.cpp.o
+.PHONY : src/jit/ir.o
+
+# target to build an object file
+src/jit/ir.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/ir.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/ir.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir.cpp.o
+.PHONY : src/jit/ir.cpp.o
+
+src/jit/ir.i: src/jit/ir.cpp.i
+.PHONY : src/jit/ir.i
+
+# target to preprocess a source file
+src/jit/ir.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/ir.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/ir.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir.cpp.i
+.PHONY : src/jit/ir.cpp.i
+
+src/jit/ir.s: src/jit/ir.cpp.s
+.PHONY : src/jit/ir.s
+
+# target to generate assembly for a file
+src/jit/ir.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/ir.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/ir.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir.cpp.s
+.PHONY : src/jit/ir.cpp.s
+
+src/jit/ir_builder.o: src/jit/ir_builder.cpp.o
+.PHONY : src/jit/ir_builder.o
+
+# target to build an object file
+src/jit/ir_builder.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/ir_builder.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir_builder.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir_builder.cpp.o
+.PHONY : src/jit/ir_builder.cpp.o
+
+src/jit/ir_builder.i: src/jit/ir_builder.cpp.i
+.PHONY : src/jit/ir_builder.i
+
+# target to preprocess a source file
+src/jit/ir_builder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/ir_builder.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir_builder.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir_builder.cpp.i
+.PHONY : src/jit/ir_builder.cpp.i
+
+src/jit/ir_builder.s: src/jit/ir_builder.cpp.s
+.PHONY : src/jit/ir_builder.s
+
+# target to generate assembly for a file
+src/jit/ir_builder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/ir_builder.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/ir_builder.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir_builder.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir_builder.cpp.s
+.PHONY : src/jit/ir_builder.cpp.s
+
+src/jit/optimizer.o: src/jit/optimizer.cpp.o
+.PHONY : src/jit/optimizer.o
+
+# target to build an object file
+src/jit/optimizer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/optimizer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/optimizer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/optimizer.cpp.o
+.PHONY : src/jit/optimizer.cpp.o
+
+src/jit/optimizer.i: src/jit/optimizer.cpp.i
+.PHONY : src/jit/optimizer.i
+
+# target to preprocess a source file
+src/jit/optimizer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/optimizer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/optimizer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/optimizer.cpp.i
+.PHONY : src/jit/optimizer.cpp.i
+
+src/jit/optimizer.s: src/jit/optimizer.cpp.s
+.PHONY : src/jit/optimizer.s
+
+# target to generate assembly for a file
+src/jit/optimizer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/optimizer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/optimizer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/optimizer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/optimizer.cpp.s
+.PHONY : src/jit/optimizer.cpp.s
+
+src/jit/profiler.o: src/jit/profiler.cpp.o
+.PHONY : src/jit/profiler.o
+
+# target to build an object file
+src/jit/profiler.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/profiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/profiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/profiler.cpp.o
+.PHONY : src/jit/profiler.cpp.o
+
+src/jit/profiler.i: src/jit/profiler.cpp.i
+.PHONY : src/jit/profiler.i
+
+# target to preprocess a source file
+src/jit/profiler.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/profiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/profiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/profiler.cpp.i
+.PHONY : src/jit/profiler.cpp.i
+
+src/jit/profiler.s: src/jit/profiler.cpp.s
+.PHONY : src/jit/profiler.s
+
+# target to generate assembly for a file
+src/jit/profiler.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/profiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/profiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/profiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/profiler.cpp.s
+.PHONY : src/jit/profiler.cpp.s
+
+src/jit/regalloc.o: src/jit/regalloc.cpp.o
+.PHONY : src/jit/regalloc.o
+
+# target to build an object file
+src/jit/regalloc.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/regalloc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/regalloc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/regalloc.cpp.o
+.PHONY : src/jit/regalloc.cpp.o
+
+src/jit/regalloc.i: src/jit/regalloc.cpp.i
+.PHONY : src/jit/regalloc.i
+
+# target to preprocess a source file
+src/jit/regalloc.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/regalloc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/regalloc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/regalloc.cpp.i
+.PHONY : src/jit/regalloc.cpp.i
+
+src/jit/regalloc.s: src/jit/regalloc.cpp.s
+.PHONY : src/jit/regalloc.s
+
+# target to generate assembly for a file
+src/jit/regalloc.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/jit/regalloc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/jit/regalloc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/regalloc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/regalloc.cpp.s
+.PHONY : src/jit/regalloc.cpp.s
+
+src/lang/bytes.o: src/lang/bytes.cpp.o
+.PHONY : src/lang/bytes.o
+
+# target to build an object file
+src/lang/bytes.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lang/bytes.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/bytes.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/bytes.cpp.o
+.PHONY : src/lang/bytes.cpp.o
+
+src/lang/bytes.i: src/lang/bytes.cpp.i
+.PHONY : src/lang/bytes.i
+
+# target to preprocess a source file
+src/lang/bytes.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lang/bytes.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/bytes.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/bytes.cpp.i
+.PHONY : src/lang/bytes.cpp.i
+
+src/lang/bytes.s: src/lang/bytes.cpp.s
+.PHONY : src/lang/bytes.s
+
+# target to generate assembly for a file
+src/lang/bytes.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lang/bytes.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lang/bytes.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/bytes.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/bytes.cpp.s
+.PHONY : src/lang/bytes.cpp.s
+
+src/lang/tail_call.o: src/lang/tail_call.cpp.o
+.PHONY : src/lang/tail_call.o
+
+# target to build an object file
+src/lang/tail_call.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lang/tail_call.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/tail_call.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/tail_call.cpp.o
+.PHONY : src/lang/tail_call.cpp.o
+
+src/lang/tail_call.i: src/lang/tail_call.cpp.i
+.PHONY : src/lang/tail_call.i
+
+# target to preprocess a source file
+src/lang/tail_call.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lang/tail_call.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/tail_call.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/tail_call.cpp.i
+.PHONY : src/lang/tail_call.cpp.i
+
+src/lang/tail_call.s: src/lang/tail_call.cpp.s
+.PHONY : src/lang/tail_call.s
+
+# target to generate assembly for a file
+src/lang/tail_call.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lang/tail_call.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lang/tail_call.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/tail_call.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/tail_call.cpp.s
+.PHONY : src/lang/tail_call.cpp.s
 
 src/lexer/lexer.o: src/lexer/lexer.cpp.o
 .PHONY : src/lexer/lexer.o
@@ -360,6 +745,7 @@ src/lexer/lexer.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lexer/lexer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lexer/lexer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/lexer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/lexer.cpp.o
 .PHONY : src/lexer/lexer.cpp.o
 
 src/lexer/lexer.i: src/lexer/lexer.cpp.i
@@ -370,6 +756,7 @@ src/lexer/lexer.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lexer/lexer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lexer/lexer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/lexer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/lexer.cpp.i
 .PHONY : src/lexer/lexer.cpp.i
 
 src/lexer/lexer.s: src/lexer/lexer.cpp.s
@@ -380,6 +767,7 @@ src/lexer/lexer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lexer/lexer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lexer/lexer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/lexer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/lexer.cpp.s
 .PHONY : src/lexer/lexer.cpp.s
 
 src/lexer/token.o: src/lexer/token.cpp.o
@@ -390,6 +778,7 @@ src/lexer/token.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lexer/token.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lexer/token.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/token.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/token.cpp.o
 .PHONY : src/lexer/token.cpp.o
 
 src/lexer/token.i: src/lexer/token.cpp.i
@@ -400,6 +789,7 @@ src/lexer/token.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lexer/token.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lexer/token.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/token.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/token.cpp.i
 .PHONY : src/lexer/token.cpp.i
 
 src/lexer/token.s: src/lexer/token.cpp.s
@@ -410,6 +800,7 @@ src/lexer/token.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/lexer/token.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/lexer/token.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/token.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/token.cpp.s
 .PHONY : src/lexer/token.cpp.s
 
 src/main.o: src/main.cpp.o
@@ -444,6 +835,7 @@ src/parser/parser.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/parser/parser.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/parser/parser.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/parser/parser.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/parser/parser.cpp.o
 .PHONY : src/parser/parser.cpp.o
 
 src/parser/parser.i: src/parser/parser.cpp.i
@@ -454,6 +846,7 @@ src/parser/parser.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/parser/parser.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/parser/parser.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/parser/parser.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/parser/parser.cpp.i
 .PHONY : src/parser/parser.cpp.i
 
 src/parser/parser.s: src/parser/parser.cpp.s
@@ -464,7 +857,1295 @@ src/parser/parser.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/parser/parser.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/parser/parser.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/parser/parser.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/parser/parser.cpp.s
 .PHONY : src/parser/parser.cpp.s
+
+src/stdlib/atexit_lib.o: src/stdlib/atexit_lib.cpp.o
+.PHONY : src/stdlib/atexit_lib.o
+
+# target to build an object file
+src/stdlib/atexit_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/atexit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/atexit_lib.cpp.o
+.PHONY : src/stdlib/atexit_lib.cpp.o
+
+src/stdlib/atexit_lib.i: src/stdlib/atexit_lib.cpp.i
+.PHONY : src/stdlib/atexit_lib.i
+
+# target to preprocess a source file
+src/stdlib/atexit_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/atexit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/atexit_lib.cpp.i
+.PHONY : src/stdlib/atexit_lib.cpp.i
+
+src/stdlib/atexit_lib.s: src/stdlib/atexit_lib.cpp.s
+.PHONY : src/stdlib/atexit_lib.s
+
+# target to generate assembly for a file
+src/stdlib/atexit_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/atexit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/atexit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/atexit_lib.cpp.s
+.PHONY : src/stdlib/atexit_lib.cpp.s
+
+src/stdlib/audit_lib.o: src/stdlib/audit_lib.cpp.o
+.PHONY : src/stdlib/audit_lib.o
+
+# target to build an object file
+src/stdlib/audit_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/audit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/audit_lib.cpp.o
+.PHONY : src/stdlib/audit_lib.cpp.o
+
+src/stdlib/audit_lib.i: src/stdlib/audit_lib.cpp.i
+.PHONY : src/stdlib/audit_lib.i
+
+# target to preprocess a source file
+src/stdlib/audit_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/audit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/audit_lib.cpp.i
+.PHONY : src/stdlib/audit_lib.cpp.i
+
+src/stdlib/audit_lib.s: src/stdlib/audit_lib.cpp.s
+.PHONY : src/stdlib/audit_lib.s
+
+# target to generate assembly for a file
+src/stdlib/audit_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/audit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/audit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/audit_lib.cpp.s
+.PHONY : src/stdlib/audit_lib.cpp.s
+
+src/stdlib/buffer_lib.o: src/stdlib/buffer_lib.cpp.o
+.PHONY : src/stdlib/buffer_lib.o
+
+# target to build an object file
+src/stdlib/buffer_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/buffer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/buffer_lib.cpp.o
+.PHONY : src/stdlib/buffer_lib.cpp.o
+
+src/stdlib/buffer_lib.i: src/stdlib/buffer_lib.cpp.i
+.PHONY : src/stdlib/buffer_lib.i
+
+# target to preprocess a source file
+src/stdlib/buffer_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/buffer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/buffer_lib.cpp.i
+.PHONY : src/stdlib/buffer_lib.cpp.i
+
+src/stdlib/buffer_lib.s: src/stdlib/buffer_lib.cpp.s
+.PHONY : src/stdlib/buffer_lib.s
+
+# target to generate assembly for a file
+src/stdlib/buffer_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/buffer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/buffer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/buffer_lib.cpp.s
+.PHONY : src/stdlib/buffer_lib.cpp.s
+
+src/stdlib/copy_lib.o: src/stdlib/copy_lib.cpp.o
+.PHONY : src/stdlib/copy_lib.o
+
+# target to build an object file
+src/stdlib/copy_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/copy_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/copy_lib.cpp.o
+.PHONY : src/stdlib/copy_lib.cpp.o
+
+src/stdlib/copy_lib.i: src/stdlib/copy_lib.cpp.i
+.PHONY : src/stdlib/copy_lib.i
+
+# target to preprocess a source file
+src/stdlib/copy_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/copy_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/copy_lib.cpp.i
+.PHONY : src/stdlib/copy_lib.cpp.i
+
+src/stdlib/copy_lib.s: src/stdlib/copy_lib.cpp.s
+.PHONY : src/stdlib/copy_lib.s
+
+# target to generate assembly for a file
+src/stdlib/copy_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/copy_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/copy_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/copy_lib.cpp.s
+.PHONY : src/stdlib/copy_lib.cpp.s
+
+src/stdlib/forensics_lib.o: src/stdlib/forensics_lib.cpp.o
+.PHONY : src/stdlib/forensics_lib.o
+
+# target to build an object file
+src/stdlib/forensics_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/forensics_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/forensics_lib.cpp.o
+.PHONY : src/stdlib/forensics_lib.cpp.o
+
+src/stdlib/forensics_lib.i: src/stdlib/forensics_lib.cpp.i
+.PHONY : src/stdlib/forensics_lib.i
+
+# target to preprocess a source file
+src/stdlib/forensics_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/forensics_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/forensics_lib.cpp.i
+.PHONY : src/stdlib/forensics_lib.cpp.i
+
+src/stdlib/forensics_lib.s: src/stdlib/forensics_lib.cpp.s
+.PHONY : src/stdlib/forensics_lib.s
+
+# target to generate assembly for a file
+src/stdlib/forensics_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/forensics_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/forensics_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/forensics_lib.cpp.s
+.PHONY : src/stdlib/forensics_lib.cpp.s
+
+src/stdlib/hash_lib.o: src/stdlib/hash_lib.cpp.o
+.PHONY : src/stdlib/hash_lib.o
+
+# target to build an object file
+src/stdlib/hash_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/hash_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/hash_lib.cpp.o
+.PHONY : src/stdlib/hash_lib.cpp.o
+
+src/stdlib/hash_lib.i: src/stdlib/hash_lib.cpp.i
+.PHONY : src/stdlib/hash_lib.i
+
+# target to preprocess a source file
+src/stdlib/hash_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/hash_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/hash_lib.cpp.i
+.PHONY : src/stdlib/hash_lib.cpp.i
+
+src/stdlib/hash_lib.s: src/stdlib/hash_lib.cpp.s
+.PHONY : src/stdlib/hash_lib.s
+
+# target to generate assembly for a file
+src/stdlib/hash_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/hash_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/hash_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/hash_lib.cpp.s
+.PHONY : src/stdlib/hash_lib.cpp.s
+
+src/stdlib/icmp_lib.o: src/stdlib/icmp_lib.cpp.o
+.PHONY : src/stdlib/icmp_lib.o
+
+# target to build an object file
+src/stdlib/icmp_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/icmp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/icmp_lib.cpp.o
+.PHONY : src/stdlib/icmp_lib.cpp.o
+
+src/stdlib/icmp_lib.i: src/stdlib/icmp_lib.cpp.i
+.PHONY : src/stdlib/icmp_lib.i
+
+# target to preprocess a source file
+src/stdlib/icmp_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/icmp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/icmp_lib.cpp.i
+.PHONY : src/stdlib/icmp_lib.cpp.i
+
+src/stdlib/icmp_lib.s: src/stdlib/icmp_lib.cpp.s
+.PHONY : src/stdlib/icmp_lib.s
+
+# target to generate assembly for a file
+src/stdlib/icmp_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/icmp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/icmp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/icmp_lib.cpp.s
+.PHONY : src/stdlib/icmp_lib.cpp.s
+
+src/stdlib/imap_lib.o: src/stdlib/imap_lib.cpp.o
+.PHONY : src/stdlib/imap_lib.o
+
+# target to build an object file
+src/stdlib/imap_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/imap_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/imap_lib.cpp.o
+.PHONY : src/stdlib/imap_lib.cpp.o
+
+src/stdlib/imap_lib.i: src/stdlib/imap_lib.cpp.i
+.PHONY : src/stdlib/imap_lib.i
+
+# target to preprocess a source file
+src/stdlib/imap_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/imap_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/imap_lib.cpp.i
+.PHONY : src/stdlib/imap_lib.cpp.i
+
+src/stdlib/imap_lib.s: src/stdlib/imap_lib.cpp.s
+.PHONY : src/stdlib/imap_lib.s
+
+# target to generate assembly for a file
+src/stdlib/imap_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/imap_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/imap_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/imap_lib.cpp.s
+.PHONY : src/stdlib/imap_lib.cpp.s
+
+src/stdlib/inspect_lib.o: src/stdlib/inspect_lib.cpp.o
+.PHONY : src/stdlib/inspect_lib.o
+
+# target to build an object file
+src/stdlib/inspect_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/inspect_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/inspect_lib.cpp.o
+.PHONY : src/stdlib/inspect_lib.cpp.o
+
+src/stdlib/inspect_lib.i: src/stdlib/inspect_lib.cpp.i
+.PHONY : src/stdlib/inspect_lib.i
+
+# target to preprocess a source file
+src/stdlib/inspect_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/inspect_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/inspect_lib.cpp.i
+.PHONY : src/stdlib/inspect_lib.cpp.i
+
+src/stdlib/inspect_lib.s: src/stdlib/inspect_lib.cpp.s
+.PHONY : src/stdlib/inspect_lib.s
+
+# target to generate assembly for a file
+src/stdlib/inspect_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/inspect_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/inspect_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/inspect_lib.cpp.s
+.PHONY : src/stdlib/inspect_lib.cpp.s
+
+src/stdlib/ipc_lib.o: src/stdlib/ipc_lib.cpp.o
+.PHONY : src/stdlib/ipc_lib.o
+
+# target to build an object file
+src/stdlib/ipc_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ipc_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ipc_lib.cpp.o
+.PHONY : src/stdlib/ipc_lib.cpp.o
+
+src/stdlib/ipc_lib.i: src/stdlib/ipc_lib.cpp.i
+.PHONY : src/stdlib/ipc_lib.i
+
+# target to preprocess a source file
+src/stdlib/ipc_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ipc_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ipc_lib.cpp.i
+.PHONY : src/stdlib/ipc_lib.cpp.i
+
+src/stdlib/ipc_lib.s: src/stdlib/ipc_lib.cpp.s
+.PHONY : src/stdlib/ipc_lib.s
+
+# target to generate assembly for a file
+src/stdlib/ipc_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ipc_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ipc_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ipc_lib.cpp.s
+.PHONY : src/stdlib/ipc_lib.cpp.s
+
+src/stdlib/pixel-auth.o: src/stdlib/pixel-auth.cpp.o
+.PHONY : src/stdlib/pixel-auth.o
+
+# target to build an object file
+src/stdlib/pixel-auth.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-auth.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-auth.cpp.o
+.PHONY : src/stdlib/pixel-auth.cpp.o
+
+src/stdlib/pixel-auth.i: src/stdlib/pixel-auth.cpp.i
+.PHONY : src/stdlib/pixel-auth.i
+
+# target to preprocess a source file
+src/stdlib/pixel-auth.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-auth.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-auth.cpp.i
+.PHONY : src/stdlib/pixel-auth.cpp.i
+
+src/stdlib/pixel-auth.s: src/stdlib/pixel-auth.cpp.s
+.PHONY : src/stdlib/pixel-auth.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-auth.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-auth.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-auth.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-auth.cpp.s
+.PHONY : src/stdlib/pixel-auth.cpp.s
+
+src/stdlib/pixel-cron.o: src/stdlib/pixel-cron.cpp.o
+.PHONY : src/stdlib/pixel-cron.o
+
+# target to build an object file
+src/stdlib/pixel-cron.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-cron.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-cron.cpp.o
+.PHONY : src/stdlib/pixel-cron.cpp.o
+
+src/stdlib/pixel-cron.i: src/stdlib/pixel-cron.cpp.i
+.PHONY : src/stdlib/pixel-cron.i
+
+# target to preprocess a source file
+src/stdlib/pixel-cron.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-cron.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-cron.cpp.i
+.PHONY : src/stdlib/pixel-cron.cpp.i
+
+src/stdlib/pixel-cron.s: src/stdlib/pixel-cron.cpp.s
+.PHONY : src/stdlib/pixel-cron.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-cron.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-cron.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-cron.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-cron.cpp.s
+.PHONY : src/stdlib/pixel-cron.cpp.s
+
+src/stdlib/pixel-excel.o: src/stdlib/pixel-excel.cpp.o
+.PHONY : src/stdlib/pixel-excel.o
+
+# target to build an object file
+src/stdlib/pixel-excel.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-excel.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-excel.cpp.o
+.PHONY : src/stdlib/pixel-excel.cpp.o
+
+src/stdlib/pixel-excel.i: src/stdlib/pixel-excel.cpp.i
+.PHONY : src/stdlib/pixel-excel.i
+
+# target to preprocess a source file
+src/stdlib/pixel-excel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-excel.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-excel.cpp.i
+.PHONY : src/stdlib/pixel-excel.cpp.i
+
+src/stdlib/pixel-excel.s: src/stdlib/pixel-excel.cpp.s
+.PHONY : src/stdlib/pixel-excel.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-excel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-excel.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-excel.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-excel.cpp.s
+.PHONY : src/stdlib/pixel-excel.cpp.s
+
+src/stdlib/pixel-graphql.o: src/stdlib/pixel-graphql.cpp.o
+.PHONY : src/stdlib/pixel-graphql.o
+
+# target to build an object file
+src/stdlib/pixel-graphql.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-graphql.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-graphql.cpp.o
+.PHONY : src/stdlib/pixel-graphql.cpp.o
+
+src/stdlib/pixel-graphql.i: src/stdlib/pixel-graphql.cpp.i
+.PHONY : src/stdlib/pixel-graphql.i
+
+# target to preprocess a source file
+src/stdlib/pixel-graphql.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-graphql.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-graphql.cpp.i
+.PHONY : src/stdlib/pixel-graphql.cpp.i
+
+src/stdlib/pixel-graphql.s: src/stdlib/pixel-graphql.cpp.s
+.PHONY : src/stdlib/pixel-graphql.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-graphql.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-graphql.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-graphql.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-graphql.cpp.s
+.PHONY : src/stdlib/pixel-graphql.cpp.s
+
+src/stdlib/pixel-grpc.o: src/stdlib/pixel-grpc.cpp.o
+.PHONY : src/stdlib/pixel-grpc.o
+
+# target to build an object file
+src/stdlib/pixel-grpc.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-grpc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-grpc.cpp.o
+.PHONY : src/stdlib/pixel-grpc.cpp.o
+
+src/stdlib/pixel-grpc.i: src/stdlib/pixel-grpc.cpp.i
+.PHONY : src/stdlib/pixel-grpc.i
+
+# target to preprocess a source file
+src/stdlib/pixel-grpc.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-grpc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-grpc.cpp.i
+.PHONY : src/stdlib/pixel-grpc.cpp.i
+
+src/stdlib/pixel-grpc.s: src/stdlib/pixel-grpc.cpp.s
+.PHONY : src/stdlib/pixel-grpc.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-grpc.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-grpc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-grpc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-grpc.cpp.s
+.PHONY : src/stdlib/pixel-grpc.cpp.s
+
+src/stdlib/pixel-i18n.o: src/stdlib/pixel-i18n.cpp.o
+.PHONY : src/stdlib/pixel-i18n.o
+
+# target to build an object file
+src/stdlib/pixel-i18n.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-i18n.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-i18n.cpp.o
+.PHONY : src/stdlib/pixel-i18n.cpp.o
+
+src/stdlib/pixel-i18n.i: src/stdlib/pixel-i18n.cpp.i
+.PHONY : src/stdlib/pixel-i18n.i
+
+# target to preprocess a source file
+src/stdlib/pixel-i18n.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-i18n.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-i18n.cpp.i
+.PHONY : src/stdlib/pixel-i18n.cpp.i
+
+src/stdlib/pixel-i18n.s: src/stdlib/pixel-i18n.cpp.s
+.PHONY : src/stdlib/pixel-i18n.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-i18n.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-i18n.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-i18n.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-i18n.cpp.s
+.PHONY : src/stdlib/pixel-i18n.cpp.s
+
+src/stdlib/pixel-kafka.o: src/stdlib/pixel-kafka.cpp.o
+.PHONY : src/stdlib/pixel-kafka.o
+
+# target to build an object file
+src/stdlib/pixel-kafka.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-kafka.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-kafka.cpp.o
+.PHONY : src/stdlib/pixel-kafka.cpp.o
+
+src/stdlib/pixel-kafka.i: src/stdlib/pixel-kafka.cpp.i
+.PHONY : src/stdlib/pixel-kafka.i
+
+# target to preprocess a source file
+src/stdlib/pixel-kafka.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-kafka.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-kafka.cpp.i
+.PHONY : src/stdlib/pixel-kafka.cpp.i
+
+src/stdlib/pixel-kafka.s: src/stdlib/pixel-kafka.cpp.s
+.PHONY : src/stdlib/pixel-kafka.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-kafka.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-kafka.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-kafka.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-kafka.cpp.s
+.PHONY : src/stdlib/pixel-kafka.cpp.s
+
+src/stdlib/pixel-mail.o: src/stdlib/pixel-mail.cpp.o
+.PHONY : src/stdlib/pixel-mail.o
+
+# target to build an object file
+src/stdlib/pixel-mail.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-mail.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-mail.cpp.o
+.PHONY : src/stdlib/pixel-mail.cpp.o
+
+src/stdlib/pixel-mail.i: src/stdlib/pixel-mail.cpp.i
+.PHONY : src/stdlib/pixel-mail.i
+
+# target to preprocess a source file
+src/stdlib/pixel-mail.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-mail.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-mail.cpp.i
+.PHONY : src/stdlib/pixel-mail.cpp.i
+
+src/stdlib/pixel-mail.s: src/stdlib/pixel-mail.cpp.s
+.PHONY : src/stdlib/pixel-mail.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-mail.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-mail.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-mail.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-mail.cpp.s
+.PHONY : src/stdlib/pixel-mail.cpp.s
+
+src/stdlib/pixel-metrics.o: src/stdlib/pixel-metrics.cpp.o
+.PHONY : src/stdlib/pixel-metrics.o
+
+# target to build an object file
+src/stdlib/pixel-metrics.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-metrics.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-metrics.cpp.o
+.PHONY : src/stdlib/pixel-metrics.cpp.o
+
+src/stdlib/pixel-metrics.i: src/stdlib/pixel-metrics.cpp.i
+.PHONY : src/stdlib/pixel-metrics.i
+
+# target to preprocess a source file
+src/stdlib/pixel-metrics.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-metrics.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-metrics.cpp.i
+.PHONY : src/stdlib/pixel-metrics.cpp.i
+
+src/stdlib/pixel-metrics.s: src/stdlib/pixel-metrics.cpp.s
+.PHONY : src/stdlib/pixel-metrics.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-metrics.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-metrics.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-metrics.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-metrics.cpp.s
+.PHONY : src/stdlib/pixel-metrics.cpp.s
+
+src/stdlib/pixel-pdf.o: src/stdlib/pixel-pdf.cpp.o
+.PHONY : src/stdlib/pixel-pdf.o
+
+# target to build an object file
+src/stdlib/pixel-pdf.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-pdf.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-pdf.cpp.o
+.PHONY : src/stdlib/pixel-pdf.cpp.o
+
+src/stdlib/pixel-pdf.i: src/stdlib/pixel-pdf.cpp.i
+.PHONY : src/stdlib/pixel-pdf.i
+
+# target to preprocess a source file
+src/stdlib/pixel-pdf.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-pdf.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-pdf.cpp.i
+.PHONY : src/stdlib/pixel-pdf.cpp.i
+
+src/stdlib/pixel-pdf.s: src/stdlib/pixel-pdf.cpp.s
+.PHONY : src/stdlib/pixel-pdf.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-pdf.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-pdf.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-pdf.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-pdf.cpp.s
+.PHONY : src/stdlib/pixel-pdf.cpp.s
+
+src/stdlib/pixel-redis.o: src/stdlib/pixel-redis.cpp.o
+.PHONY : src/stdlib/pixel-redis.o
+
+# target to build an object file
+src/stdlib/pixel-redis.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-redis.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-redis.cpp.o
+.PHONY : src/stdlib/pixel-redis.cpp.o
+
+src/stdlib/pixel-redis.i: src/stdlib/pixel-redis.cpp.i
+.PHONY : src/stdlib/pixel-redis.i
+
+# target to preprocess a source file
+src/stdlib/pixel-redis.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-redis.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-redis.cpp.i
+.PHONY : src/stdlib/pixel-redis.cpp.i
+
+src/stdlib/pixel-redis.s: src/stdlib/pixel-redis.cpp.s
+.PHONY : src/stdlib/pixel-redis.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-redis.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-redis.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-redis.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-redis.cpp.s
+.PHONY : src/stdlib/pixel-redis.cpp.s
+
+src/stdlib/pixel-s3.o: src/stdlib/pixel-s3.cpp.o
+.PHONY : src/stdlib/pixel-s3.o
+
+# target to build an object file
+src/stdlib/pixel-s3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-s3.cpp.o
+.PHONY : src/stdlib/pixel-s3.cpp.o
+
+src/stdlib/pixel-s3.i: src/stdlib/pixel-s3.cpp.i
+.PHONY : src/stdlib/pixel-s3.i
+
+# target to preprocess a source file
+src/stdlib/pixel-s3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-s3.cpp.i
+.PHONY : src/stdlib/pixel-s3.cpp.i
+
+src/stdlib/pixel-s3.s: src/stdlib/pixel-s3.cpp.s
+.PHONY : src/stdlib/pixel-s3.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-s3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-s3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-s3.cpp.s
+.PHONY : src/stdlib/pixel-s3.cpp.s
+
+src/stdlib/pixel-ssh.o: src/stdlib/pixel-ssh.cpp.o
+.PHONY : src/stdlib/pixel-ssh.o
+
+# target to build an object file
+src/stdlib/pixel-ssh.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-ssh.cpp.o
+.PHONY : src/stdlib/pixel-ssh.cpp.o
+
+src/stdlib/pixel-ssh.i: src/stdlib/pixel-ssh.cpp.i
+.PHONY : src/stdlib/pixel-ssh.i
+
+# target to preprocess a source file
+src/stdlib/pixel-ssh.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-ssh.cpp.i
+.PHONY : src/stdlib/pixel-ssh.cpp.i
+
+src/stdlib/pixel-ssh.s: src/stdlib/pixel-ssh.cpp.s
+.PHONY : src/stdlib/pixel-ssh.s
+
+# target to generate assembly for a file
+src/stdlib/pixel-ssh.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/pixel-ssh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-ssh.cpp.s
+.PHONY : src/stdlib/pixel-ssh.cpp.s
+
+src/stdlib/plot_lib.o: src/stdlib/plot_lib.cpp.o
+.PHONY : src/stdlib/plot_lib.o
+
+# target to build an object file
+src/stdlib/plot_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/plot_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/plot_lib.cpp.o
+.PHONY : src/stdlib/plot_lib.cpp.o
+
+src/stdlib/plot_lib.i: src/stdlib/plot_lib.cpp.i
+.PHONY : src/stdlib/plot_lib.i
+
+# target to preprocess a source file
+src/stdlib/plot_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/plot_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/plot_lib.cpp.i
+.PHONY : src/stdlib/plot_lib.cpp.i
+
+src/stdlib/plot_lib.s: src/stdlib/plot_lib.cpp.s
+.PHONY : src/stdlib/plot_lib.s
+
+# target to generate assembly for a file
+src/stdlib/plot_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/plot_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/plot_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/plot_lib.cpp.s
+.PHONY : src/stdlib/plot_lib.cpp.s
+
+src/stdlib/sandbox_lib.o: src/stdlib/sandbox_lib.cpp.o
+.PHONY : src/stdlib/sandbox_lib.o
+
+# target to build an object file
+src/stdlib/sandbox_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/sandbox_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sandbox_lib.cpp.o
+.PHONY : src/stdlib/sandbox_lib.cpp.o
+
+src/stdlib/sandbox_lib.i: src/stdlib/sandbox_lib.cpp.i
+.PHONY : src/stdlib/sandbox_lib.i
+
+# target to preprocess a source file
+src/stdlib/sandbox_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/sandbox_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sandbox_lib.cpp.i
+.PHONY : src/stdlib/sandbox_lib.cpp.i
+
+src/stdlib/sandbox_lib.s: src/stdlib/sandbox_lib.cpp.s
+.PHONY : src/stdlib/sandbox_lib.s
+
+# target to generate assembly for a file
+src/stdlib/sandbox_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/sandbox_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/sandbox_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sandbox_lib.cpp.s
+.PHONY : src/stdlib/sandbox_lib.cpp.s
+
+src/stdlib/serialize_lib.o: src/stdlib/serialize_lib.cpp.o
+.PHONY : src/stdlib/serialize_lib.o
+
+# target to build an object file
+src/stdlib/serialize_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/serialize_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/serialize_lib.cpp.o
+.PHONY : src/stdlib/serialize_lib.cpp.o
+
+src/stdlib/serialize_lib.i: src/stdlib/serialize_lib.cpp.i
+.PHONY : src/stdlib/serialize_lib.i
+
+# target to preprocess a source file
+src/stdlib/serialize_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/serialize_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/serialize_lib.cpp.i
+.PHONY : src/stdlib/serialize_lib.cpp.i
+
+src/stdlib/serialize_lib.s: src/stdlib/serialize_lib.cpp.s
+.PHONY : src/stdlib/serialize_lib.s
+
+# target to generate assembly for a file
+src/stdlib/serialize_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/serialize_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/serialize_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/serialize_lib.cpp.s
+.PHONY : src/stdlib/serialize_lib.cpp.s
+
+src/stdlib/signal_lib.o: src/stdlib/signal_lib.cpp.o
+.PHONY : src/stdlib/signal_lib.o
+
+# target to build an object file
+src/stdlib/signal_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/signal_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/signal_lib.cpp.o
+.PHONY : src/stdlib/signal_lib.cpp.o
+
+src/stdlib/signal_lib.i: src/stdlib/signal_lib.cpp.i
+.PHONY : src/stdlib/signal_lib.i
+
+# target to preprocess a source file
+src/stdlib/signal_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/signal_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/signal_lib.cpp.i
+.PHONY : src/stdlib/signal_lib.cpp.i
+
+src/stdlib/signal_lib.s: src/stdlib/signal_lib.cpp.s
+.PHONY : src/stdlib/signal_lib.s
+
+# target to generate assembly for a file
+src/stdlib/signal_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/signal_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/signal_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/signal_lib.cpp.s
+.PHONY : src/stdlib/signal_lib.cpp.s
+
+src/stdlib/smtp_lib.o: src/stdlib/smtp_lib.cpp.o
+.PHONY : src/stdlib/smtp_lib.o
+
+# target to build an object file
+src/stdlib/smtp_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/smtp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/smtp_lib.cpp.o
+.PHONY : src/stdlib/smtp_lib.cpp.o
+
+src/stdlib/smtp_lib.i: src/stdlib/smtp_lib.cpp.i
+.PHONY : src/stdlib/smtp_lib.i
+
+# target to preprocess a source file
+src/stdlib/smtp_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/smtp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/smtp_lib.cpp.i
+.PHONY : src/stdlib/smtp_lib.cpp.i
+
+src/stdlib/smtp_lib.s: src/stdlib/smtp_lib.cpp.s
+.PHONY : src/stdlib/smtp_lib.s
+
+# target to generate assembly for a file
+src/stdlib/smtp_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/smtp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/smtp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/smtp_lib.cpp.s
+.PHONY : src/stdlib/smtp_lib.cpp.s
+
+src/stdlib/ssh_lib.o: src/stdlib/ssh_lib.cpp.o
+.PHONY : src/stdlib/ssh_lib.o
+
+# target to build an object file
+src/stdlib/ssh_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ssh_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ssh_lib.cpp.o
+.PHONY : src/stdlib/ssh_lib.cpp.o
+
+src/stdlib/ssh_lib.i: src/stdlib/ssh_lib.cpp.i
+.PHONY : src/stdlib/ssh_lib.i
+
+# target to preprocess a source file
+src/stdlib/ssh_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ssh_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ssh_lib.cpp.i
+.PHONY : src/stdlib/ssh_lib.cpp.i
+
+src/stdlib/ssh_lib.s: src/stdlib/ssh_lib.cpp.s
+.PHONY : src/stdlib/ssh_lib.s
+
+# target to generate assembly for a file
+src/stdlib/ssh_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ssh_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ssh_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ssh_lib.cpp.s
+.PHONY : src/stdlib/ssh_lib.cpp.s
+
+src/stdlib/steg_lib.o: src/stdlib/steg_lib.cpp.o
+.PHONY : src/stdlib/steg_lib.o
+
+# target to build an object file
+src/stdlib/steg_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/steg_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/steg_lib.cpp.o
+.PHONY : src/stdlib/steg_lib.cpp.o
+
+src/stdlib/steg_lib.i: src/stdlib/steg_lib.cpp.i
+.PHONY : src/stdlib/steg_lib.i
+
+# target to preprocess a source file
+src/stdlib/steg_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/steg_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/steg_lib.cpp.i
+.PHONY : src/stdlib/steg_lib.cpp.i
+
+src/stdlib/steg_lib.s: src/stdlib/steg_lib.cpp.s
+.PHONY : src/stdlib/steg_lib.s
+
+# target to generate assembly for a file
+src/stdlib/steg_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/steg_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/steg_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/steg_lib.cpp.s
+.PHONY : src/stdlib/steg_lib.cpp.s
+
+src/stdlib/struct_lib.o: src/stdlib/struct_lib.cpp.o
+.PHONY : src/stdlib/struct_lib.o
+
+# target to build an object file
+src/stdlib/struct_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/struct_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/struct_lib.cpp.o
+.PHONY : src/stdlib/struct_lib.cpp.o
+
+src/stdlib/struct_lib.i: src/stdlib/struct_lib.cpp.i
+.PHONY : src/stdlib/struct_lib.i
+
+# target to preprocess a source file
+src/stdlib/struct_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/struct_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/struct_lib.cpp.i
+.PHONY : src/stdlib/struct_lib.cpp.i
+
+src/stdlib/struct_lib.s: src/stdlib/struct_lib.cpp.s
+.PHONY : src/stdlib/struct_lib.s
+
+# target to generate assembly for a file
+src/stdlib/struct_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/struct_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/struct_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/struct_lib.cpp.s
+.PHONY : src/stdlib/struct_lib.cpp.s
+
+src/stdlib/sys_lib.o: src/stdlib/sys_lib.cpp.o
+.PHONY : src/stdlib/sys_lib.o
+
+# target to build an object file
+src/stdlib/sys_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/sys_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sys_lib.cpp.o
+.PHONY : src/stdlib/sys_lib.cpp.o
+
+src/stdlib/sys_lib.i: src/stdlib/sys_lib.cpp.i
+.PHONY : src/stdlib/sys_lib.i
+
+# target to preprocess a source file
+src/stdlib/sys_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/sys_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sys_lib.cpp.i
+.PHONY : src/stdlib/sys_lib.cpp.i
+
+src/stdlib/sys_lib.s: src/stdlib/sys_lib.cpp.s
+.PHONY : src/stdlib/sys_lib.s
+
+# target to generate assembly for a file
+src/stdlib/sys_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/sys_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/sys_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sys_lib.cpp.s
+.PHONY : src/stdlib/sys_lib.cpp.s
+
+src/stdlib/table_lib.o: src/stdlib/table_lib.cpp.o
+.PHONY : src/stdlib/table_lib.o
+
+# target to build an object file
+src/stdlib/table_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/table_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/table_lib.cpp.o
+.PHONY : src/stdlib/table_lib.cpp.o
+
+src/stdlib/table_lib.i: src/stdlib/table_lib.cpp.i
+.PHONY : src/stdlib/table_lib.i
+
+# target to preprocess a source file
+src/stdlib/table_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/table_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/table_lib.cpp.i
+.PHONY : src/stdlib/table_lib.cpp.i
+
+src/stdlib/table_lib.s: src/stdlib/table_lib.cpp.s
+.PHONY : src/stdlib/table_lib.s
+
+# target to generate assembly for a file
+src/stdlib/table_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/table_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/table_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/table_lib.cpp.s
+.PHONY : src/stdlib/table_lib.cpp.s
+
+src/stdlib/template_lib.o: src/stdlib/template_lib.cpp.o
+.PHONY : src/stdlib/template_lib.o
+
+# target to build an object file
+src/stdlib/template_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/template_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/template_lib.cpp.o
+.PHONY : src/stdlib/template_lib.cpp.o
+
+src/stdlib/template_lib.i: src/stdlib/template_lib.cpp.i
+.PHONY : src/stdlib/template_lib.i
+
+# target to preprocess a source file
+src/stdlib/template_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/template_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/template_lib.cpp.i
+.PHONY : src/stdlib/template_lib.cpp.i
+
+src/stdlib/template_lib.s: src/stdlib/template_lib.cpp.s
+.PHONY : src/stdlib/template_lib.s
+
+# target to generate assembly for a file
+src/stdlib/template_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/template_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/template_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/template_lib.cpp.s
+.PHONY : src/stdlib/template_lib.cpp.s
+
+src/stdlib/timer_lib.o: src/stdlib/timer_lib.cpp.o
+.PHONY : src/stdlib/timer_lib.o
+
+# target to build an object file
+src/stdlib/timer_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/timer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/timer_lib.cpp.o
+.PHONY : src/stdlib/timer_lib.cpp.o
+
+src/stdlib/timer_lib.i: src/stdlib/timer_lib.cpp.i
+.PHONY : src/stdlib/timer_lib.i
+
+# target to preprocess a source file
+src/stdlib/timer_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/timer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/timer_lib.cpp.i
+.PHONY : src/stdlib/timer_lib.cpp.i
+
+src/stdlib/timer_lib.s: src/stdlib/timer_lib.cpp.s
+.PHONY : src/stdlib/timer_lib.s
+
+# target to generate assembly for a file
+src/stdlib/timer_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/timer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/timer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/timer_lib.cpp.s
+.PHONY : src/stdlib/timer_lib.cpp.s
+
+src/stdlib/traceback_lib.o: src/stdlib/traceback_lib.cpp.o
+.PHONY : src/stdlib/traceback_lib.o
+
+# target to build an object file
+src/stdlib/traceback_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/traceback_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/traceback_lib.cpp.o
+.PHONY : src/stdlib/traceback_lib.cpp.o
+
+src/stdlib/traceback_lib.i: src/stdlib/traceback_lib.cpp.i
+.PHONY : src/stdlib/traceback_lib.i
+
+# target to preprocess a source file
+src/stdlib/traceback_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/traceback_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/traceback_lib.cpp.i
+.PHONY : src/stdlib/traceback_lib.cpp.i
+
+src/stdlib/traceback_lib.s: src/stdlib/traceback_lib.cpp.s
+.PHONY : src/stdlib/traceback_lib.s
+
+# target to generate assembly for a file
+src/stdlib/traceback_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/traceback_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/traceback_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/traceback_lib.cpp.s
+.PHONY : src/stdlib/traceback_lib.cpp.s
+
+src/stdlib/uuid_lib.o: src/stdlib/uuid_lib.cpp.o
+.PHONY : src/stdlib/uuid_lib.o
+
+# target to build an object file
+src/stdlib/uuid_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/uuid_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/uuid_lib.cpp.o
+.PHONY : src/stdlib/uuid_lib.cpp.o
+
+src/stdlib/uuid_lib.i: src/stdlib/uuid_lib.cpp.i
+.PHONY : src/stdlib/uuid_lib.i
+
+# target to preprocess a source file
+src/stdlib/uuid_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/uuid_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/uuid_lib.cpp.i
+.PHONY : src/stdlib/uuid_lib.cpp.i
+
+src/stdlib/uuid_lib.s: src/stdlib/uuid_lib.cpp.s
+.PHONY : src/stdlib/uuid_lib.s
+
+# target to generate assembly for a file
+src/stdlib/uuid_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/uuid_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/uuid_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/uuid_lib.cpp.s
+.PHONY : src/stdlib/uuid_lib.cpp.s
+
+src/stdlib/warnings_lib.o: src/stdlib/warnings_lib.cpp.o
+.PHONY : src/stdlib/warnings_lib.o
+
+# target to build an object file
+src/stdlib/warnings_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/warnings_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/warnings_lib.cpp.o
+.PHONY : src/stdlib/warnings_lib.cpp.o
+
+src/stdlib/warnings_lib.i: src/stdlib/warnings_lib.cpp.i
+.PHONY : src/stdlib/warnings_lib.i
+
+# target to preprocess a source file
+src/stdlib/warnings_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/warnings_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/warnings_lib.cpp.i
+.PHONY : src/stdlib/warnings_lib.cpp.i
+
+src/stdlib/warnings_lib.s: src/stdlib/warnings_lib.cpp.s
+.PHONY : src/stdlib/warnings_lib.s
+
+# target to generate assembly for a file
+src/stdlib/warnings_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/warnings_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/warnings_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/warnings_lib.cpp.s
+.PHONY : src/stdlib/warnings_lib.cpp.s
+
+src/stdlib/weakref_lib.o: src/stdlib/weakref_lib.cpp.o
+.PHONY : src/stdlib/weakref_lib.o
+
+# target to build an object file
+src/stdlib/weakref_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/weakref_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/weakref_lib.cpp.o
+.PHONY : src/stdlib/weakref_lib.cpp.o
+
+src/stdlib/weakref_lib.i: src/stdlib/weakref_lib.cpp.i
+.PHONY : src/stdlib/weakref_lib.i
+
+# target to preprocess a source file
+src/stdlib/weakref_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/weakref_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/weakref_lib.cpp.i
+.PHONY : src/stdlib/weakref_lib.cpp.i
+
+src/stdlib/weakref_lib.s: src/stdlib/weakref_lib.cpp.s
+.PHONY : src/stdlib/weakref_lib.s
+
+# target to generate assembly for a file
+src/stdlib/weakref_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/weakref_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/weakref_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/weakref_lib.cpp.s
+.PHONY : src/stdlib/weakref_lib.cpp.s
 
 src/vm/gc.o: src/vm/gc.cpp.o
 .PHONY : src/vm/gc.o
@@ -474,6 +2155,7 @@ src/vm/gc.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/gc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/gc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/gc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/gc.cpp.o
 .PHONY : src/vm/gc.cpp.o
 
 src/vm/gc.i: src/vm/gc.cpp.i
@@ -484,6 +2166,7 @@ src/vm/gc.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/gc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/gc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/gc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/gc.cpp.i
 .PHONY : src/vm/gc.cpp.i
 
 src/vm/gc.s: src/vm/gc.cpp.s
@@ -494,6 +2177,7 @@ src/vm/gc.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/gc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/gc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/gc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/gc.cpp.s
 .PHONY : src/vm/gc.cpp.s
 
 src/vm/value.o: src/vm/value.cpp.o
@@ -504,6 +2188,7 @@ src/vm/value.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/value.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/value.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/value.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/value.cpp.o
 .PHONY : src/vm/value.cpp.o
 
 src/vm/value.i: src/vm/value.cpp.i
@@ -514,6 +2199,7 @@ src/vm/value.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/value.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/value.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/value.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/value.cpp.i
 .PHONY : src/vm/value.cpp.i
 
 src/vm/value.s: src/vm/value.cpp.s
@@ -524,6 +2210,7 @@ src/vm/value.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/value.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/value.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/value.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/value.cpp.s
 .PHONY : src/vm/value.cpp.s
 
 src/vm/vm.o: src/vm/vm.cpp.o
@@ -534,6 +2221,7 @@ src/vm/vm.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/vm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/vm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/vm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/vm.cpp.o
 .PHONY : src/vm/vm.cpp.o
 
 src/vm/vm.i: src/vm/vm.cpp.i
@@ -544,6 +2232,7 @@ src/vm/vm.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/vm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/vm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/vm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/vm.cpp.i
 .PHONY : src/vm/vm.cpp.i
 
 src/vm/vm.s: src/vm/vm.cpp.s
@@ -554,7 +2243,32 @@ src/vm/vm.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/vm/vm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/vm/vm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/vm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/vm.cpp.s
 .PHONY : src/vm/vm.cpp.s
+
+tests/conformance/conformance.o: tests/conformance/conformance.cpp.o
+.PHONY : tests/conformance/conformance.o
+
+# target to build an object file
+tests/conformance/conformance.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/tests/conformance/conformance.cpp.o
+.PHONY : tests/conformance/conformance.cpp.o
+
+tests/conformance/conformance.i: tests/conformance/conformance.cpp.i
+.PHONY : tests/conformance/conformance.i
+
+# target to preprocess a source file
+tests/conformance/conformance.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/tests/conformance/conformance.cpp.i
+.PHONY : tests/conformance/conformance.cpp.i
+
+tests/conformance/conformance.s: tests/conformance/conformance.cpp.s
+.PHONY : tests/conformance/conformance.s
+
+# target to generate assembly for a file
+tests/conformance/conformance.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/tests/conformance/conformance.cpp.s
+.PHONY : tests/conformance/conformance.cpp.s
 
 tests/test_lexer.o: tests/test_lexer.cpp.o
 .PHONY : tests/test_lexer.o
@@ -622,6 +2336,7 @@ help:
 	@echo "... gtest"
 	@echo "... gtest_main"
 	@echo "... lumen"
+	@echo "... test_conformance"
 	@echo "... test_lexer"
 	@echo "... test_parser"
 	@echo "... src/analysis/resolver.o"
@@ -633,6 +2348,39 @@ help:
 	@echo "... src/compiler/disassembler.o"
 	@echo "... src/compiler/disassembler.i"
 	@echo "... src/compiler/disassembler.s"
+	@echo "... src/embed/lumen.o"
+	@echo "... src/embed/lumen.i"
+	@echo "... src/embed/lumen.s"
+	@echo "... src/jit/code_cache.o"
+	@echo "... src/jit/code_cache.i"
+	@echo "... src/jit/code_cache.s"
+	@echo "... src/jit/codegen_x86.o"
+	@echo "... src/jit/codegen_x86.i"
+	@echo "... src/jit/codegen_x86.s"
+	@echo "... src/jit/guard.o"
+	@echo "... src/jit/guard.i"
+	@echo "... src/jit/guard.s"
+	@echo "... src/jit/ir.o"
+	@echo "... src/jit/ir.i"
+	@echo "... src/jit/ir.s"
+	@echo "... src/jit/ir_builder.o"
+	@echo "... src/jit/ir_builder.i"
+	@echo "... src/jit/ir_builder.s"
+	@echo "... src/jit/optimizer.o"
+	@echo "... src/jit/optimizer.i"
+	@echo "... src/jit/optimizer.s"
+	@echo "... src/jit/profiler.o"
+	@echo "... src/jit/profiler.i"
+	@echo "... src/jit/profiler.s"
+	@echo "... src/jit/regalloc.o"
+	@echo "... src/jit/regalloc.i"
+	@echo "... src/jit/regalloc.s"
+	@echo "... src/lang/bytes.o"
+	@echo "... src/lang/bytes.i"
+	@echo "... src/lang/bytes.s"
+	@echo "... src/lang/tail_call.o"
+	@echo "... src/lang/tail_call.i"
+	@echo "... src/lang/tail_call.s"
 	@echo "... src/lexer/lexer.o"
 	@echo "... src/lexer/lexer.i"
 	@echo "... src/lexer/lexer.s"
@@ -645,6 +2393,123 @@ help:
 	@echo "... src/parser/parser.o"
 	@echo "... src/parser/parser.i"
 	@echo "... src/parser/parser.s"
+	@echo "... src/stdlib/atexit_lib.o"
+	@echo "... src/stdlib/atexit_lib.i"
+	@echo "... src/stdlib/atexit_lib.s"
+	@echo "... src/stdlib/audit_lib.o"
+	@echo "... src/stdlib/audit_lib.i"
+	@echo "... src/stdlib/audit_lib.s"
+	@echo "... src/stdlib/buffer_lib.o"
+	@echo "... src/stdlib/buffer_lib.i"
+	@echo "... src/stdlib/buffer_lib.s"
+	@echo "... src/stdlib/copy_lib.o"
+	@echo "... src/stdlib/copy_lib.i"
+	@echo "... src/stdlib/copy_lib.s"
+	@echo "... src/stdlib/forensics_lib.o"
+	@echo "... src/stdlib/forensics_lib.i"
+	@echo "... src/stdlib/forensics_lib.s"
+	@echo "... src/stdlib/hash_lib.o"
+	@echo "... src/stdlib/hash_lib.i"
+	@echo "... src/stdlib/hash_lib.s"
+	@echo "... src/stdlib/icmp_lib.o"
+	@echo "... src/stdlib/icmp_lib.i"
+	@echo "... src/stdlib/icmp_lib.s"
+	@echo "... src/stdlib/imap_lib.o"
+	@echo "... src/stdlib/imap_lib.i"
+	@echo "... src/stdlib/imap_lib.s"
+	@echo "... src/stdlib/inspect_lib.o"
+	@echo "... src/stdlib/inspect_lib.i"
+	@echo "... src/stdlib/inspect_lib.s"
+	@echo "... src/stdlib/ipc_lib.o"
+	@echo "... src/stdlib/ipc_lib.i"
+	@echo "... src/stdlib/ipc_lib.s"
+	@echo "... src/stdlib/pixel-auth.o"
+	@echo "... src/stdlib/pixel-auth.i"
+	@echo "... src/stdlib/pixel-auth.s"
+	@echo "... src/stdlib/pixel-cron.o"
+	@echo "... src/stdlib/pixel-cron.i"
+	@echo "... src/stdlib/pixel-cron.s"
+	@echo "... src/stdlib/pixel-excel.o"
+	@echo "... src/stdlib/pixel-excel.i"
+	@echo "... src/stdlib/pixel-excel.s"
+	@echo "... src/stdlib/pixel-graphql.o"
+	@echo "... src/stdlib/pixel-graphql.i"
+	@echo "... src/stdlib/pixel-graphql.s"
+	@echo "... src/stdlib/pixel-grpc.o"
+	@echo "... src/stdlib/pixel-grpc.i"
+	@echo "... src/stdlib/pixel-grpc.s"
+	@echo "... src/stdlib/pixel-i18n.o"
+	@echo "... src/stdlib/pixel-i18n.i"
+	@echo "... src/stdlib/pixel-i18n.s"
+	@echo "... src/stdlib/pixel-kafka.o"
+	@echo "... src/stdlib/pixel-kafka.i"
+	@echo "... src/stdlib/pixel-kafka.s"
+	@echo "... src/stdlib/pixel-mail.o"
+	@echo "... src/stdlib/pixel-mail.i"
+	@echo "... src/stdlib/pixel-mail.s"
+	@echo "... src/stdlib/pixel-metrics.o"
+	@echo "... src/stdlib/pixel-metrics.i"
+	@echo "... src/stdlib/pixel-metrics.s"
+	@echo "... src/stdlib/pixel-pdf.o"
+	@echo "... src/stdlib/pixel-pdf.i"
+	@echo "... src/stdlib/pixel-pdf.s"
+	@echo "... src/stdlib/pixel-redis.o"
+	@echo "... src/stdlib/pixel-redis.i"
+	@echo "... src/stdlib/pixel-redis.s"
+	@echo "... src/stdlib/pixel-s3.o"
+	@echo "... src/stdlib/pixel-s3.i"
+	@echo "... src/stdlib/pixel-s3.s"
+	@echo "... src/stdlib/pixel-ssh.o"
+	@echo "... src/stdlib/pixel-ssh.i"
+	@echo "... src/stdlib/pixel-ssh.s"
+	@echo "... src/stdlib/plot_lib.o"
+	@echo "... src/stdlib/plot_lib.i"
+	@echo "... src/stdlib/plot_lib.s"
+	@echo "... src/stdlib/sandbox_lib.o"
+	@echo "... src/stdlib/sandbox_lib.i"
+	@echo "... src/stdlib/sandbox_lib.s"
+	@echo "... src/stdlib/serialize_lib.o"
+	@echo "... src/stdlib/serialize_lib.i"
+	@echo "... src/stdlib/serialize_lib.s"
+	@echo "... src/stdlib/signal_lib.o"
+	@echo "... src/stdlib/signal_lib.i"
+	@echo "... src/stdlib/signal_lib.s"
+	@echo "... src/stdlib/smtp_lib.o"
+	@echo "... src/stdlib/smtp_lib.i"
+	@echo "... src/stdlib/smtp_lib.s"
+	@echo "... src/stdlib/ssh_lib.o"
+	@echo "... src/stdlib/ssh_lib.i"
+	@echo "... src/stdlib/ssh_lib.s"
+	@echo "... src/stdlib/steg_lib.o"
+	@echo "... src/stdlib/steg_lib.i"
+	@echo "... src/stdlib/steg_lib.s"
+	@echo "... src/stdlib/struct_lib.o"
+	@echo "... src/stdlib/struct_lib.i"
+	@echo "... src/stdlib/struct_lib.s"
+	@echo "... src/stdlib/sys_lib.o"
+	@echo "... src/stdlib/sys_lib.i"
+	@echo "... src/stdlib/sys_lib.s"
+	@echo "... src/stdlib/table_lib.o"
+	@echo "... src/stdlib/table_lib.i"
+	@echo "... src/stdlib/table_lib.s"
+	@echo "... src/stdlib/template_lib.o"
+	@echo "... src/stdlib/template_lib.i"
+	@echo "... src/stdlib/template_lib.s"
+	@echo "... src/stdlib/timer_lib.o"
+	@echo "... src/stdlib/timer_lib.i"
+	@echo "... src/stdlib/timer_lib.s"
+	@echo "... src/stdlib/traceback_lib.o"
+	@echo "... src/stdlib/traceback_lib.i"
+	@echo "... src/stdlib/traceback_lib.s"
+	@echo "... src/stdlib/uuid_lib.o"
+	@echo "... src/stdlib/uuid_lib.i"
+	@echo "... src/stdlib/uuid_lib.s"
+	@echo "... src/stdlib/warnings_lib.o"
+	@echo "... src/stdlib/warnings_lib.i"
+	@echo "... src/stdlib/warnings_lib.s"
+	@echo "... src/stdlib/weakref_lib.o"
+	@echo "... src/stdlib/weakref_lib.i"
+	@echo "... src/stdlib/weakref_lib.s"
 	@echo "... src/vm/gc.o"
 	@echo "... src/vm/gc.i"
 	@echo "... src/vm/gc.s"
@@ -654,6 +2519,9 @@ help:
 	@echo "... src/vm/vm.o"
 	@echo "... src/vm/vm.i"
 	@echo "... src/vm/vm.s"
+	@echo "... tests/conformance/conformance.o"
+	@echo "... tests/conformance/conformance.i"
+	@echo "... tests/conformance/conformance.s"
 	@echo "... tests/test_lexer.o"
 	@echo "... tests/test_lexer.i"
 	@echo "... tests/test_lexer.s"

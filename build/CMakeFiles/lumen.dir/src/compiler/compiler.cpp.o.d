@@ -2,8 +2,7 @@ CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o: \
  /home/mal4crypt404/lumen/src/compiler/compiler.cpp \
  /usr/include/stdc-predef.h \
  /home/mal4crypt404/lumen/src/compiler/compiler.h \
- /home/mal4crypt404/lumen/src/compiler/../parser/ast.h \
- /home/mal4crypt404/lumen/src/compiler/../parser/../lexer/token.h \
+ /home/mal4crypt404/lumen/src/compiler/../lexer/token.h \
  /usr/include/c++/15/string /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -123,8 +122,9 @@ CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o: \
  /usr/include/c++/15/vector /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
- /usr/include/c++/15/bits/vector.tcc /usr/include/c++/15/memory \
- /usr/include/c++/15/bits/stl_tempbuf.h \
+ /usr/include/c++/15/bits/vector.tcc \
+ /home/mal4crypt404/lumen/src/compiler/../parser/ast.h \
+ /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
  /usr/include/c++/15/bits/shared_ptr.h \
@@ -168,21 +168,25 @@ CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o: \
  /usr/include/c++/15/bits/enable_special_members.h \
  /usr/include/c++/15/variant /usr/include/c++/15/bits/monostate.h \
  /usr/include/c++/15/bits/parse_numbers.h \
- /home/mal4crypt404/lumen/src/compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/compiler/../vm/call_frame.h \
+ /home/mal4crypt404/lumen/src/compiler/../vm/../compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/compiler/../vm/../compiler/../vm/value.h \
  /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/mal4crypt404/lumen/src/compiler/../vm/value.h \
- /home/mal4crypt404/lumen/src/compiler/../vm/call_frame.h \
  /home/mal4crypt404/lumen/src/compiler/../vm/object.h \
- /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
+ /usr/include/c++/15/deque /usr/include/c++/15/bits/stl_deque.h \
+ /usr/include/c++/15/bits/deque.tcc /usr/include/c++/15/map \
+ /usr/include/c++/15/bits/stl_tree.h \
  /usr/include/c++/15/bits/node_handle.h \
  /usr/include/c++/15/bits/stl_map.h \
  /usr/include/c++/15/bits/stl_multimap.h \
- /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/iostream \
- /usr/include/c++/15/ostream /usr/include/c++/15/bits/ostream.h \
- /usr/include/c++/15/ios /usr/include/c++/15/bits/ios_base.h \
+ /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/cstring \
+ /usr/include/string.h /usr/include/strings.h \
+ /usr/include/c++/15/iostream /usr/include/c++/15/ostream \
+ /usr/include/c++/15/bits/ostream.h /usr/include/c++/15/ios \
+ /usr/include/c++/15/bits/ios_base.h \
  /usr/include/c++/15/bits/locale_classes.h \
  /usr/include/c++/15/bits/locale_classes.tcc \
  /usr/include/c++/15/system_error \

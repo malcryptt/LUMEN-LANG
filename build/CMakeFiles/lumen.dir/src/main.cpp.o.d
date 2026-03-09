@@ -169,15 +169,17 @@ CMakeFiles/lumen.dir/src/main.cpp.o: \
  /usr/include/c++/15/variant /usr/include/c++/15/bits/monostate.h \
  /usr/include/c++/15/bits/parse_numbers.h /usr/include/c++/15/stdexcept \
  /home/mal4crypt404/lumen/src/compiler/compiler.h \
- /home/mal4crypt404/lumen/src/compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/compiler/../vm/call_frame.h \
+ /home/mal4crypt404/lumen/src/compiler/../vm/../compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/compiler/../vm/../compiler/../vm/value.h \
  /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/mal4crypt404/lumen/src/compiler/../vm/value.h \
- /home/mal4crypt404/lumen/src/compiler/../vm/call_frame.h \
  /home/mal4crypt404/lumen/src/compiler/../vm/object.h \
- /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
+ /usr/include/c++/15/deque /usr/include/c++/15/bits/stl_deque.h \
+ /usr/include/c++/15/bits/deque.tcc /usr/include/c++/15/map \
+ /usr/include/c++/15/bits/stl_tree.h \
  /usr/include/c++/15/bits/node_handle.h \
  /usr/include/c++/15/bits/stl_map.h \
  /usr/include/c++/15/bits/stl_multimap.h \

@@ -1,0 +1,7 @@
+add_test([=[ConformanceTest.CoreSyntaxOperations]=]  /home/mal4crypt404/lumen/build/test_conformance [==[--gtest_filter=ConformanceTest.CoreSyntaxOperations]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ConformanceTest.CoreSyntaxOperations]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[ConformanceTest.AdvancedV2Features]=]  /home/mal4crypt404/lumen/build/test_conformance [==[--gtest_filter=ConformanceTest.AdvancedV2Features]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ConformanceTest.AdvancedV2Features]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[ConformanceTest.ErrorHandlingOperations]=]  /home/mal4crypt404/lumen/build/test_conformance [==[--gtest_filter=ConformanceTest.ErrorHandlingOperations]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ConformanceTest.ErrorHandlingOperations]=]  PROPERTIES WORKING_DIRECTORY /home/mal4crypt404/lumen/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_conformance_TESTS ConformanceTest.CoreSyntaxOperations ConformanceTest.AdvancedV2Features ConformanceTest.ErrorHandlingOperations)

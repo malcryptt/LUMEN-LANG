@@ -90,6 +90,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/lumen.dir/DependInfo.cmake"
   "CMakeFiles/test_lexer.dir/DependInfo.cmake"
   "CMakeFiles/test_parser.dir/DependInfo.cmake"
+  "CMakeFiles/test_conformance.dir/DependInfo.cmake"
   "tests/vendor/googletest/googlemock/CMakeFiles/gmock.dir/DependInfo.cmake"
   "tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/DependInfo.cmake"
   "tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/DependInfo.cmake"

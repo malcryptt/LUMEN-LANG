@@ -1,57 +1,35 @@
 #pragma once
 
-#include "../compiler/compiler.h"
-#include "../vm/vm.h"
-#include "../lexer/lexer.h"
-#include "../parser/parser.h"
-#include <vector>
+#include <map>
 #include <string>
+#include <vector>
 
 namespace lumen {
 
-class LumenState {
+class VM;
+
+// Structure representing the embedding runtime
+class Runtime {
 public:
-    VM vm;
+  Runtime();
+  ~Runtime();
 
-    InterpretResult exec_string(const std::string& source) {
-        Lexer lexer(source);
-        auto tokens = lexer.tokenize();
-        Parser parser(tokens);
-        auto ast = parser.parse();
-        
-        if (parser.has_error()) return InterpretResult::COMPILE_ERROR;
-        
-        Compiler compiler;
-        ObjFunction* func = compiler.compile(ast);
-        if (func == nullptr) return InterpretResult::COMPILE_ERROR;
-        
-        return vm.interpret(func);
-    }
+  // Execute code block
+  bool execute(const std::string &code);
 
-    InterpretResult exec_file(const std::string& path) {
-        std::ifstream file(path);
-        if (!file.is_open()) return InterpretResult::COMPILE_ERROR;
-        
-        std::stringstream buffer;
-        buffer << file.rdbuf();
-        return exec_string(buffer.str());
-    }
+  // Inject a native function as a global
+  void bind_function(const std::string &name, void *fn_ptr);
 
-    // Call into Lumen explicitly
-    Value call(const std::string& fn_name, std::vector<Value> args) {
-        // Find global by name
-        auto it = vm.globals.find(fn_name);
-        if (it == vm.globals.end()) return NilValue();
-        
-        // This MVP API relies on pushing arguments explicitly which requires deeper VM stack access. 
-        // For now, this is a skeleton matching the spec outline.
-        return NilValue(); 
-    }
+  // Allow or deny capabilities (for sandbox VM)
+  void allow_io(bool allowed);
+  void allow_net(bool allowed);
+  void allow_ffi(bool allowed);
 
-    // Register native extensions
-    void register_fn(const std::string& name, Value (*native_fn)(int arg_count, Value* args)) {
-        vm.register_fn(name, native_fn);
-    }
+private:
+  VM *vm;
+  bool io_enabled = true;
+  bool net_enabled = true;
+  bool ffi_enabled = true;
 };
 
 } // namespace lumen

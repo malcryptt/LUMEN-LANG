@@ -1,7 +1,6 @@
-LexerTest.BasicTokens 1 0.0061499
-LexerTest.Strings 1 0.00418347
-LexerTest.Keywords 1 0.00576563
-ParserTest.BasicLetDecl 1 0.00653991
-ParserTest.BasicFunctionDecl 0 0
+LexerTest.BasicTokens 3 0.0032833
+LexerTest.Strings 3 0.00309789
+LexerTest.Keywords 3 0.00328733
+ParserTest.BasicLetDecl 3 0.00181327
+ParserTest.BasicFunctionDecl 2 0.00431336
 ---
-ParserTest.BasicFunctionDecl

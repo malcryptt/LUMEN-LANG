@@ -1,53 +1,59 @@
 #pragma once
 
-#include "object.h"
 #include "../compiler/bytecode.h"
-#include <vector>
+#include "object.h"
 #include <memory>
+#include <vector>
 
 namespace lumen {
 
 class ObjClosure; // Forward decl
 
 struct CallFrame {
-    ObjClosure* closure;
-    uint8_t* ip;
-    int base_register;
+  ObjClosure *closure;
+  uint8_t *ip;
+  int base_register;
 
-    CallFrame(ObjClosure* closure, uint8_t* ip, int base_register)
-        : closure(closure), ip(ip), base_register(base_register) {}
+  CallFrame(ObjClosure *closure, uint8_t *ip, int base_register)
+      : closure(closure), ip(ip), base_register(base_register) {}
 };
 
 // Function and closure definitions to support call frames
 class ObjFunction : public Obj {
 public:
-    int arity;
-    int upvalue_count;
-    Chunk chunk;
-    ObjString* name;
+  int arity;
+  int upvalue_count;
+  Chunk chunk;
+  ObjString *name;
 
-    explicit ObjFunction(ObjString* name) 
-        : Obj(ObjType::FUNCTION), arity(0), upvalue_count(0), name(name) {}
+  // JIT specific fields
+  int execution_count;
+  void *native_code;
 
-    [[nodiscard]] std::string to_string() const override {
-        if (name == nullptr) return "<script>";
-        return "<fn " + name->chars + ">";
-    }
+  explicit ObjFunction(ObjString *name)
+      : Obj(ObjType::FUNCTION), arity(0), upvalue_count(0), name(name),
+        execution_count(0), native_code(nullptr) {}
+
+  [[nodiscard]] std::string to_string() const override {
+    if (name == nullptr)
+      return "<script>";
+    return "<fn " + name->chars + ">";
+  }
 };
 
 class ObjClosure : public Obj {
 public:
-    ObjFunction* function;
-    std::vector<Obj*> upvalues; // Pointers to ObjUpvalue
+  ObjFunction *function;
+  std::vector<Obj *> upvalues; // Pointers to ObjUpvalue
 
-    explicit ObjClosure(ObjFunction* function) 
-        : Obj(ObjType::CLOSURE), function(function) {
-        upvalues.resize(function->upvalue_count, nullptr);
-    }
+  explicit ObjClosure(ObjFunction *function)
+      : Obj(ObjType::CLOSURE), function(function) {
+    upvalues.resize(function->upvalue_count, nullptr);
+  }
 
-    [[nodiscard]] std::string to_string() const override {
-        return function->to_string();
-    }
+  [[nodiscard]] std::string to_string() const override {
+    return function->to_string();
+  }
 };
 
 } // namespace lumen

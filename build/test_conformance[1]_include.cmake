@@ -1,0 +1,5 @@
+if(EXISTS "/home/mal4crypt404/lumen/build/test_conformance[1]_tests.cmake")
+  include("/home/mal4crypt404/lumen/build/test_conformance[1]_tests.cmake")
+else()
+  add_test(test_conformance_NOT_BUILT test_conformance_NOT_BUILT)
+endif()
