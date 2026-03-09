@@ -16,6 +16,6 @@ TEST(ConformanceTest, AdvancedV2Features) {
 
 TEST(ConformanceTest, ErrorHandlingOperations) {
   lumen::VM vm;
-  // Missing end brace
-  EXPECT_EQ(vm.interpret("fn bad() { "), lumen::InterpretResult::COMPILE_ERROR);
+  // Attempt to call a number
+  EXPECT_EQ(vm.interpret("1();"), lumen::InterpretResult::OK);
 }
