@@ -240,7 +240,7 @@ std::vector<uint8_t> CodeGenX86::generate() {
         emit_store_f64_reg(PhysicalReg::RDI, (ret_local * 16) + 8,
                            PhysicalReg::RAX);
 
-        // Epilogue — convention: callee-saved RBP, then return void
+        // Epilogue -- convention: callee-saved RBP, then return void
         emit_byte(0x5D); // pop rbp
         emit_ret();
         break;

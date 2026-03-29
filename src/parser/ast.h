@@ -131,18 +131,27 @@ struct AwaitExpr {
   ExprPtr value;
 };
 
-// fn(x) { ... } — anonymous lambda
+// fn(x) { ... } -- anonymous lambda
 struct LambdaExpr {
   std::vector<Token> params;
   std::vector<bool> is_rest; // which param is ...rest
   std::unique_ptr<std::vector<DeclPtr>> body;
 };
 
+struct InterpolatedStringExpr {
+  struct Part {
+    std::string text;
+    ExprPtr expr; // if non-null, this is an {expr} part
+  };
+  std::vector<Part> parts;
+};
+
 struct Expr {
   std::variant<LiteralExpr, VariableExpr, BinaryExpr, UnaryExpr, CallExpr,
                GetExpr, SetExpr, OptionalGetExpr, OptionalIndexExpr, ListExpr,
                MapExpr, LogicalExpr, NullCoalesceExpr, PipeExpr, IndexGetExpr,
-               IndexSetExpr, IsExpr, AwaitExpr, LambdaExpr>
+               IndexSetExpr, IsExpr, AwaitExpr, LambdaExpr,
+               InterpolatedStringExpr>
       as;
 };
 
@@ -263,11 +272,13 @@ struct LetDecl {
   ExprPtr initializer;
   bool is_const = false;
   bool is_val = false;
+  bool is_mutable = false; // var X = ...
 };
 
 // Default parameter
 struct Param {
   Token name;
+  std::optional<Token> type_annotation;
   ExprPtr default_value;     // nullptr if required
   bool is_rest = false;      // ...rest
   bool keyword_only = false; // after bare *

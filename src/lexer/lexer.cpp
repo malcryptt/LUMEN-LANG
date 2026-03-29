@@ -330,7 +330,14 @@ TokenType Lexer::identifier_type() {
       }
     break;
   case 'v':
-    return check_keyword(1, 2, "al", TokenType::VAL);
+    if (current - start > 1)
+      switch (source[start + 1]) {
+      case 'a':
+        if (current - start > 2 && source[start + 2] == 'r')
+          return check_keyword(3, 0, "", TokenType::VAR);
+        return check_keyword(2, 1, "l", TokenType::VAL);
+      }
+    break;
   case 'w':
     if (current - start > 1)
       switch (source[start + 1]) {
@@ -379,6 +386,12 @@ Token Lexer::next_token() {
     return make_token(TokenType::_EOF);
 
   char c = advance();
+
+  // f-string f"..." or f'...'
+  if (c == 'f' && (peek() == '"' || peek() == '\'')) {
+    advance();
+    return string_type(TokenType::INTERPOLATED_STRING);
+  }
 
   // raw string r"..." or r"""..."""
   if (c == 'r' && (peek() == '"' || peek() == '\'')) {

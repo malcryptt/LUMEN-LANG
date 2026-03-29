@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/badge/version-0.0.1-blue)](https://marketplace.visualstudio.com/items?itemName=mal4crypt.lumen-lang)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**Lumen** is a fast, secure, multipurpose programming language built to surpass Python — with a JIT compiler, built-in cryptography, first-class anonymity, and a complete AI/ML stack.
+**Lumen** is a fast, secure, multipurpose programming language built to surpass Python -- with a JIT compiler, built-in cryptography, first-class anonymity, and a complete AI/ML stack.
 
 ## What This Extension Provides
 
@@ -74,7 +74,7 @@ print(model.complete("Explain JIT compilation in one sentence."))
 
 Install the extension then install the Lumen language:
 ```bash
-curl -fsSL https://lumen-lang.vercel.app/install.sh | bash
+curl -fsSL https://lumen-platform-beta.vercel.app/install.sh | bash
 ```
 
 ## Performance
@@ -87,13 +87,13 @@ curl -fsSL https://lumen-lang.vercel.app/install.sh | bash
 
 ## Links
 
-- Website: [lumen-lang.vercel.app](https://lumen-lang.vercel.app)
+- Website: [lumen-platform-beta.vercel.app](https://lumen-platform-beta.vercel.app)
 - GitHub: [github.com/mal4crypt/lumen](https://github.com/mal4crypt/lumen)
 - Issues: [github.com/mal4crypt/lumen/issues](https://github.com/mal4crypt/lumen/issues)
 
 ## Author
 
-Built by [mal4crypt](https://github.com/mal4crypt) — Full-Stack Developer and AI Engineer.
+Built by [mal4crypt](https://github.com/mal4crypt) -- Full-Stack Developer and AI Engineer.
 
 ---
 

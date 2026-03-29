@@ -9,7 +9,7 @@
 
 namespace lumen {
 
-class ParseError : std::runtime_error {
+class ParseError : public std::runtime_error {
 public:
   Location loc;
   explicit ParseError(const std::string &msg, Location loc)
@@ -20,12 +20,13 @@ class Parser {
 public:
   explicit Parser(const std::vector<Token> &tokens);
   std::vector<DeclPtr> parse();
-  bool has_error() const { return had_error; }
+  bool has_error() const { return !errors.empty(); }
+  const std::vector<ParseError> &get_errors() const { return errors; }
 
 private:
   std::vector<Token> tokens;
   int current;
-  bool had_error;
+  std::vector<ParseError> errors;
 
   // ---- helpers ----
   Token peek() const;
@@ -45,7 +46,7 @@ private:
   DeclPtr fn_declaration(const std::string &kind, bool is_abstract = false,
                          bool is_static = false, bool is_classmethod = false,
                          std::optional<Token> decorator = std::nullopt);
-  DeclPtr let_declaration(bool is_const, bool is_val);
+  DeclPtr let_declaration(bool is_const, bool is_val, bool is_mutable);
   DeclPtr import_declaration();
 
   // ---- statements ----

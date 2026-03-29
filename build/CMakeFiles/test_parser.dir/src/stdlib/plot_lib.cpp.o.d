@@ -2,7 +2,8 @@ CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: \
  /home/mal4crypt404/lumen/src/stdlib/plot_lib.cpp \
  /usr/include/stdc-predef.h \
  /home/mal4crypt404/lumen/src/stdlib/../vm/vm.h \
- /home/mal4crypt404/lumen/src/stdlib/../vm/value.h \
+ /home/mal4crypt404/lumen/src/stdlib/../vm/../compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/stdlib/../vm/../compiler/../vm/value.h \
  /usr/include/c++/15/string /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -123,24 +124,22 @@ CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: \
  /usr/include/c++/15/bits/enable_special_members.h \
  /usr/include/c++/15/bits/monostate.h \
  /usr/include/c++/15/bits/parse_numbers.h \
- /usr/include/c++/15/ext/aligned_buffer.h \
- /home/mal4crypt404/lumen/src/stdlib/../vm/object.h \
- /usr/include/c++/15/cstdint \
+ /usr/include/c++/15/ext/aligned_buffer.h /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
- /usr/include/c++/15/bits/node_handle.h \
- /usr/include/c++/15/bits/stl_map.h \
- /usr/include/c++/15/bits/stl_multimap.h \
- /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/vector \
- /usr/include/c++/15/bits/stl_uninitialized.h \
+ /usr/include/c++/15/vector /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
  /usr/include/c++/15/bits/vector.tcc \
  /home/mal4crypt404/lumen/src/stdlib/../vm/call_frame.h \
- /home/mal4crypt404/lumen/src/stdlib/../vm/../compiler/bytecode.h \
- /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
+ /home/mal4crypt404/lumen/src/stdlib/../vm/object.h \
+ /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
+ /usr/include/c++/15/bits/node_handle.h \
+ /usr/include/c++/15/bits/stl_map.h \
+ /usr/include/c++/15/bits/stl_multimap.h \
+ /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/memory \
+ /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
  /usr/include/c++/15/bits/shared_ptr.h \
@@ -180,11 +179,14 @@ CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: \
  /usr/include/c++/15/backward/auto_ptr.h \
  /usr/include/c++/15/pstl/glue_memory_defs.h \
  /usr/include/c++/15/pstl/execution_defs.h \
+ /home/mal4crypt404/lumen/src/stdlib/../vm/capabilities.h \
+ /usr/include/c++/15/unordered_set \
+ /usr/include/c++/15/bits/unordered_set.h \
+ /usr/include/c++/15/bits/hashtable.h \
+ /usr/include/c++/15/bits/hashtable_policy.h \
  /home/mal4crypt404/lumen/src/stdlib/../vm/gc.h \
  /usr/include/c++/15/unordered_map \
- /usr/include/c++/15/bits/unordered_map.h \
- /usr/include/c++/15/bits/hashtable.h \
- /usr/include/c++/15/bits/hashtable_policy.h /usr/include/c++/15/fstream \
+ /usr/include/c++/15/bits/unordered_map.h /usr/include/c++/15/fstream \
  /usr/include/c++/15/istream /usr/include/c++/15/ios \
  /usr/include/c++/15/bits/ios_base.h \
  /usr/include/c++/15/bits/locale_classes.h \

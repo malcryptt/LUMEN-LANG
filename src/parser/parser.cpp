@@ -3,8 +3,7 @@
 
 namespace lumen {
 
-Parser::Parser(const std::vector<Token> &tokens)
-    : tokens(tokens), current(0), had_error(false) {}
+Parser::Parser(const std::vector<Token> &tokens) : tokens(tokens), current(0) {}
 
 // =====================================================================
 //  Core Helpers
@@ -41,7 +40,7 @@ Token Parser::consume(TokenType type, const std::string &msg) {
 }
 
 void Parser::error(Token token, const std::string &msg) {
-  had_error = true;
+  errors.emplace_back(msg, token.loc);
   std::cerr << "error: " << msg << "\n"
             << "  --> " << token.loc.line << ":" << token.loc.column << "\n";
 }
@@ -125,11 +124,13 @@ DeclPtr Parser::declaration() {
     return fn_declaration("function", is_abstract, is_static, is_classmethod,
                           decorator);
   if (match({TokenType::LET}))
-    return let_declaration(false, false);
+    return let_declaration(false, false, false); // immutable
   if (match({TokenType::CONST}))
-    return let_declaration(true, false);
+    return let_declaration(true, false, false);
   if (match({TokenType::VAL}))
-    return let_declaration(false, true);
+    return let_declaration(false, true, false);
+  if (match({TokenType::VAR}))
+    return let_declaration(false, false, true); // mutable
   if (match({TokenType::IMPORT}))
     return import_declaration();
 
@@ -221,12 +222,16 @@ std::vector<Param> Parser::parse_params() {
 
       bool is_rest = match({TokenType::DOT_DOT_DOT});
       Token pname = consume(TokenType::IDENTIFIER, "Expect parameter name.");
-      ExprPtr defval;
+      std::optional<Token> ptype;
+      if (match({TokenType::COLON}))
+        ptype = consume(TokenType::IDENTIFIER, "Expect parameter type.");
 
+      ExprPtr defval;
       if (match({TokenType::EQUAL}))
         defval = expression();
 
-      params.push_back(Param{pname, std::move(defval), is_rest, keyword_only});
+      params.push_back(Param{pname, std::move(ptype), std::move(defval),
+                             is_rest, keyword_only});
     } while (match({TokenType::COMMA}));
   }
   return params;
@@ -258,14 +263,18 @@ DeclPtr Parser::fn_declaration(const std::string &kind, bool is_abstract,
   return std::make_unique<Decl>(Decl{std::move(fn)});
 }
 
-// ---- let / const / val ----
-DeclPtr Parser::let_declaration(bool is_const, bool is_val) {
+// ---- let / const / val / var ----
+DeclPtr Parser::let_declaration(bool is_const, bool is_val, bool is_mutable) {
   Token name = consume(TokenType::IDENTIFIER, "Expect variable name.");
+  std::optional<Token> type;
+  if (match({TokenType::COLON}))
+    type = consume(TokenType::IDENTIFIER, "Expect variable type.");
+
   ExprPtr init;
   if (match({TokenType::EQUAL}))
     init = expression();
   match({TokenType::SEMICOLON});
-  LetDecl decl{name, std::move(init), is_const, is_val};
+  LetDecl decl{name, std::move(init), is_const, is_val, is_mutable};
   return std::make_unique<Decl>(Decl{std::move(decl)});
 }
 
@@ -474,7 +483,7 @@ DeclPtr Parser::with_statement() {
 
 DeclPtr Parser::raise_statement() {
   ExprPtr val = expression();
-  // raise Err, cause=e  — check for keyword arg 'cause'
+  // raise Err, cause=e  -- check for keyword arg 'cause'
   ExprPtr cause;
   match({TokenType::SEMICOLON});
   RaiseStmt rs{std::move(val), std::move(cause)};
@@ -496,7 +505,7 @@ DeclPtr Parser::try_statement() {
         clause.type_name = type_name;
         clause.binding = consume(TokenType::IDENTIFIER, "Expect binding name.");
       } else {
-        // No 'as' — the identifier is the binding (catch-all style)
+        // No 'as' -- the identifier is the binding (catch-all style)
         clause.binding = type_name;
       }
     }
@@ -532,7 +541,7 @@ DeclPtr Parser::expression_statement() {
 }
 
 // =====================================================================
-//  Expressions  (precedence from low→high)
+//  Expressions  (precedence from low->high)
 // =====================================================================
 
 ExprPtr Parser::expression() { return assignment(); }
@@ -787,6 +796,42 @@ ExprPtr Parser::primary() {
   if (match({TokenType::IDENTIFIER}))
     return std::make_unique<Expr>(Expr{VariableExpr{previous()}});
 
+  if (match({TokenType::INTERPOLATED_STRING})) {
+    Token t = previous();
+    std::string_view s = t.lexeme;
+    s.remove_prefix(2); // f"
+    s.remove_suffix(1); // "
+
+    InterpolatedStringExpr expr;
+    size_t start = 0;
+    for (size_t i = 0; i < s.length(); ++i) {
+      if (s[i] == '{') {
+        if (i > start) {
+          expr.parts.push_back(
+              {std::string(s.substr(start, i - start)), nullptr});
+        }
+        size_t end = s.find('}', i);
+        if (end == std::string::npos) {
+          error(t, "Unterminated interpolation '{'.");
+          break;
+        }
+        std::string expr_str = std::string(s.substr(i + 1, end - i - 1));
+        Lexer lexer(expr_str);
+        auto tokens = lexer.tokenize();
+        Parser parser(tokens);
+        auto inner_ast = parser.expression();
+        expr.parts.push_back({"", std::move(inner_ast)});
+        i = end;
+        start = end + 1;
+      }
+    }
+    if (start < s.length()) {
+      expr.parts.push_back({std::string(s.substr(start)), nullptr});
+    }
+    return std::make_unique<Expr>(
+        Expr{InterpolatedStringExpr(std::move(expr))});
+  }
+
   // Grouping
   if (match({TokenType::LEFT_PAREN})) {
     ExprPtr expr = expression();
@@ -819,7 +864,7 @@ ExprPtr Parser::primary() {
     if (!check(TokenType::RIGHT_BRACE)) {
       do {
         if (match({TokenType::DOT_DOT_DOT})) {
-          // spread source — store as synthetic "..." key
+          // spread source -- store as synthetic "..." key
           auto src = expression();
           Token spread_tok = previous();
           // Encode as BinaryExpr with op=DOT_DOT_DOT for the compiler

@@ -26,7 +26,10 @@ public:
 
   void start();
   void stop();
-  void push_task(Task task);
+  void push_task(Task task) {
+    std::lock_guard<std::mutex> lock(queue_mutex);
+    queue.push_back(task);
+  }
   Task steal_task();
 
   bool is_busy() const { return busy; }
@@ -50,7 +53,10 @@ public:
 
   void start();
   void stop();
-  void schedule(Task task);
+  void schedule(Task task) {
+    int worker_idx = next_worker.fetch_add(1) % workers.size();
+    workers[worker_idx]->push_task(task);
+  }
 
 private:
   VM *vm;
@@ -59,5 +65,18 @@ private:
 
   friend class Worker;
 };
+
+Value spawn(int arg_count, Value *args) {
+  if (arg_count < 1 || !args[0].is_obj() ||
+      args[0].as_obj()->type != ObjType::CLOSURE) {
+    return NilValue();
+  }
+  ObjClosure *closure = static_cast<ObjClosure *>(args[0].as_obj());
+  std::vector<Value> fargs;
+  for (int i = 1; i < arg_count; ++i)
+    fargs.push_back(args[i]);
+  // vm->scheduler->schedule({closure, fargs});
+  return NilValue(); // Placeholder for actual schedule
+}
 
 } // namespace lumen

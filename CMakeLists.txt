@@ -64,11 +64,16 @@ set(LUMEN_SOURCES
     src/stdlib/pixel-redis.cpp
     src/stdlib/pixel-s3.cpp
     src/stdlib/pixel-ssh.cpp
+    src/stdlib/ffi_lib.cpp
+    src/stdlib/io_lib.cpp
+    src/stdlib/http_lib.cpp
+    src/stdlib/ml_lib.cpp
     src/embed/lumen.cpp
 )
 
 # Main executable (temporarily just a dummy or lexer test driver until repl is built)
 add_executable(lumen src/main.cpp ${LUMEN_SOURCES})
+target_link_libraries(lumen PRIVATE dl)
 
 # For Windows: Prevent overriding the parent project's compiler/linker settings
 set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
@@ -98,3 +103,8 @@ if (CMAKE_CXX_COMPILER_ID MATCHES "Clang")
     target_compile_options(lumen_fuzzer PRIVATE -fsanitize=fuzzer,address,undefined)
     target_link_options(lumen_fuzzer PRIVATE -fsanitize=fuzzer,address,undefined)
 endif()
+
+# LSP Analyzer
+add_executable(lumen-analyzer tools/lsp/lumen-analyzer.cpp ${LUMEN_SOURCES})
+
+add_executable(lumen-fmt tools/fmt/lumen-fmt.cpp ${LUMEN_SOURCES})

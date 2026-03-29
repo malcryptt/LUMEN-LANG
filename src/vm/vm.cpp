@@ -7,6 +7,9 @@
 #include <iostream>
 
 namespace lumen {
+namespace stdlib {
+void register_ffi(VM &vm);
+}
 
 static thread_local VM *active_vm = nullptr;
 
@@ -14,16 +17,17 @@ VM::VM() : gc(this) {
   frames.reserve(64);
   registers.reserve(256 * 64);
   caps.grant_all(); // Grant all by default
+  stdlib::register_ffi(*this);
 }
 
 VM *VM::get_active() { return active_vm; }
 
 VM::~VM() { gc.free_objects(); }
 
-void VM::runtime_error(const std::string &format, ...) {
+void VM::runtime_error(const char *format, ...) {
   va_list args;
   va_start(args, format);
-  vfprintf(stderr, format.c_str(), args);
+  vfprintf(stderr, format, args);
   va_end(args);
   fputs("\n", stderr);
 
@@ -197,11 +201,30 @@ op_define_global: {
 op_store_global: {
   ObjString *name = as_string(READ_CONSTANT());
   uint8_t reg = READ_BYTE();
+  if (immutable_globals.count(name->chars)) {
+    runtime_error("Cannot reassign immutable global '%s'.",
+                  name->chars.c_str());
+    return InterpretResult::RUNTIME_ERROR;
+  }
   if (globals.find(name->chars) == globals.end()) {
     runtime_error("Undefined variable '%s'.", name->chars.c_str());
     return InterpretResult::RUNTIME_ERROR;
   }
   globals[name->chars] = registers[register_base + reg];
+  DISPATCH();
+}
+op_const_define: {
+  ObjString *name = as_string(READ_CONSTANT());
+  uint8_t reg = READ_BYTE();
+  globals[name->chars] = registers[register_base + reg];
+  immutable_globals.insert(name->chars);
+  DISPATCH();
+}
+op_val_define: {
+  ObjString *name = as_string(READ_CONSTANT());
+  uint8_t reg = READ_BYTE();
+  globals[name->chars] = registers[register_base + reg];
+  immutable_globals.insert(name->chars);
   DISPATCH();
 }
 op_load_upval: {
@@ -441,20 +464,14 @@ op_return: {
   uint8_t ret_reg = READ_BYTE();
   Value result = registers[register_base + ret_reg];
 
-  CallFrame current_frame = frames.back();
+  int callee_base = frames.back().base_register;
   frames.pop_back();
 
   if (frames.empty()) {
     return InterpretResult::OK;
   }
 
-  // In our register encoding, the return value goes back into somewhat
-  // predictable base regs, or we implicitly trust `ret_reg` is translated
-  // inside `call`. Actually `call` specified `ret_reg`. Wait, `op_call` doesn't
-  // pass downstream where to put it. We'll simplify this for now: When
-  // returning, we write the result to the CallFrame's base_register (where the
-  // callee sat).
-  registers[current_frame.base_register] = result;
+  registers[callee_base] = result;
 
   current_closure = frames.back().closure;
   ip = frames.back().ip;
@@ -710,17 +727,49 @@ op_operator: { DISPATCH(); }
 op_raise: {
   uint8_t err_reg = READ_BYTE();
   Value err_val = registers[register_base + err_reg];
+  exception_object = err_val;
+
+  // Search for handler in current and caller frames
+  while (!frames.empty()) {
+    CallFrame &frame = frames.back();
+    if (!frame.handler_stack.empty()) {
+      ExceptionHandler handler = frame.handler_stack.back();
+      frame.handler_stack.pop_back();
+
+      // Unwind stack: restore frame context
+      current_closure = frame.closure;
+      register_base = frame.base_register;
+      ip = handler.handler_ip;
+
+      DISPATCH();
+    }
+    frames.pop_back();
+  }
+
   runtime_error("Unhandled exception: %s", err_val.to_string().c_str());
   return InterpretResult::RUNTIME_ERROR;
 }
+
 op_try_begin: {
-  // Catch IP is ignored in MVP stub
-  READ_SHORT();
+  uint16_t offset = READ_SHORT();
+  uint8_t *handler_ip = ip + offset;
+  frames.back().handler_stack.push_back({handler_ip, register_base});
   DISPATCH();
 }
-op_try_end: { DISPATCH(); }
+
+op_try_end: {
+  if (!frames.back().handler_stack.empty()) {
+    frames.back().handler_stack.pop_back();
+  }
+  DISPATCH();
+}
+
 op_catch: {
-  READ_BYTE();
+  uint8_t dst_reg = READ_BYTE();
+  uint8_t type_const = READ_BYTE();
+  // If type_const is 255, it's a catch-all
+  // For now, always catch (MVP simplification, we can add type checks later)
+  registers[register_base + dst_reg] = exception_object;
   DISPATCH();
 }
 op_finally: { DISPATCH(); }

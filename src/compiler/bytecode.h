@@ -49,8 +49,8 @@ enum OpCode : uint8_t {
   OP_POWER,  // **
 
   // ---- v2.0 data structures ----
-  OP_BUILD_LIST,  // [1,2,3] — operand = count
-  OP_BUILD_MAP,   // {k:v,...} — operand = pair_count
+  OP_BUILD_LIST,  // [1,2,3] -- operand = count
+  OP_BUILD_MAP,   // {k:v,...} -- operand = pair_count
   OP_BUILD_BYTES, // bytes([...])
   OP_INDEX_GET,   // obj[key]
   OP_INDEX_SET,   // obj[key] = val
@@ -58,20 +58,20 @@ enum OpCode : uint8_t {
 
   // ---- v2.0 control flow ----
   OP_JUMP_IF_NIL,   // for optional chaining ?.
-  OP_NULL_COALESCE, // ?? — if TOS is nil, replace with next
+  OP_NULL_COALESCE, // ?? -- if TOS is nil, replace with next
   OP_PIPE,          // |> (call forwarding; rewritten by compiler)
   OP_TAIL_CALL,     // tail-call-optimised OP_CALL
 
   // ---- v2.0 bindings ----
-  OP_CONST_DEFINE, // const — compiles like DEFINE_GLOBAL but flagged immutable
-  OP_VAL_DEFINE,   // val   — define deep-immutable binding
+  OP_CONST_DEFINE, // const -- compiles like DEFINE_GLOBAL but flagged immutable
+  OP_VAL_DEFINE,   // val   -- define deep-immutable binding
   OP_IMPORT,       // import module
   OP_IMPORT_FROM,  // import { X, Y } from module
   OP_EXPORT,       // export { X }
 
   // ---- v2.0 OOP ----
   OP_GET_SUPER_METHOD, // super.method lookup with MRO
-  OP_INTERFACE_CHECK,  // expr is Interface — structural type check
+  OP_INTERFACE_CHECK,  // expr is Interface -- structural type check
   OP_OPERATOR,         // dispatch overloaded operator method
 
   // ---- v2.0 exceptions ----

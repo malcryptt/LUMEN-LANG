@@ -62,8 +62,9 @@ enum class TokenType {
   STRING,
   NUMBER,
   REGEX,
-  TRIPLE_STRING, // """..."""
-  RAW_STRING,    // r"..." or r"""..."""
+  TRIPLE_STRING,       // """..."""
+  RAW_STRING,          // r"..." or r"""..."""
+  INTERPOLATED_STRING, // f"..."
 
   // --- Keywords ---
   // Control flow
@@ -93,6 +94,7 @@ enum class TokenType {
   // New v2.0 keywords
   CONST,      // const X = ...
   VAL,        // val X = ...  (deep immutable)
+  VAR,        // var X = ...  (mutable)
   WITH,       // with expr as X { }
   DEFER,      // defer expr
   GUARD,      // guard cond else { }

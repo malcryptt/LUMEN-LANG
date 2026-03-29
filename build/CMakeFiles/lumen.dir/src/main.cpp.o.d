@@ -1,8 +1,8 @@
 CMakeFiles/lumen.dir/src/main.cpp.o: \
  /home/mal4crypt404/lumen/src/main.cpp /usr/include/stdc-predef.h \
- /home/mal4crypt404/lumen/src/lexer/lexer.h \
- /home/mal4crypt404/lumen/src/lexer/token.h /usr/include/c++/15/string \
- /usr/include/c++/15/bits/requires_hosted.h \
+ /home/mal4crypt404/lumen/src/compiler/compiler.h \
+ /home/mal4crypt404/lumen/src/compiler/../lexer/token.h \
+ /usr/include/c++/15/string /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -122,9 +122,8 @@ CMakeFiles/lumen.dir/src/main.cpp.o: \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
  /usr/include/c++/15/bits/vector.tcc \
- /home/mal4crypt404/lumen/src/parser/parser.h \
- /home/mal4crypt404/lumen/src/parser/ast.h /usr/include/c++/15/memory \
- /usr/include/c++/15/bits/stl_tempbuf.h \
+ /home/mal4crypt404/lumen/src/compiler/../parser/ast.h \
+ /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
  /usr/include/c++/15/bits/shared_ptr.h \
@@ -167,8 +166,7 @@ CMakeFiles/lumen.dir/src/main.cpp.o: \
  /usr/include/c++/15/pstl/execution_defs.h /usr/include/c++/15/optional \
  /usr/include/c++/15/bits/enable_special_members.h \
  /usr/include/c++/15/variant /usr/include/c++/15/bits/monostate.h \
- /usr/include/c++/15/bits/parse_numbers.h /usr/include/c++/15/stdexcept \
- /home/mal4crypt404/lumen/src/compiler/compiler.h \
+ /usr/include/c++/15/bits/parse_numbers.h \
  /home/mal4crypt404/lumen/src/compiler/../vm/call_frame.h \
  /home/mal4crypt404/lumen/src/compiler/../vm/../compiler/bytecode.h \
  /home/mal4crypt404/lumen/src/compiler/../vm/../compiler/../vm/value.h \
@@ -183,13 +181,19 @@ CMakeFiles/lumen.dir/src/main.cpp.o: \
  /usr/include/c++/15/bits/stl_multimap.h \
  /usr/include/c++/15/bits/erase_if.h /usr/include/c++/15/deque \
  /usr/include/c++/15/bits/stl_deque.h /usr/include/c++/15/bits/deque.tcc \
- /home/mal4crypt404/lumen/src/vm/vm.h \
- /home/mal4crypt404/lumen/src/vm/gc.h /usr/include/c++/15/unordered_map \
- /usr/include/c++/15/bits/unordered_map.h \
+ /home/mal4crypt404/lumen/src/lang/tail_call.h \
+ /home/mal4crypt404/lumen/src/lexer/lexer.h \
+ /home/mal4crypt404/lumen/src/parser/parser.h \
+ /usr/include/c++/15/stdexcept /home/mal4crypt404/lumen/src/vm/vm.h \
+ /home/mal4crypt404/lumen/src/vm/capabilities.h \
+ /usr/include/c++/15/unordered_set \
+ /usr/include/c++/15/bits/unordered_set.h \
  /usr/include/c++/15/bits/hashtable.h \
- /usr/include/c++/15/bits/hashtable_policy.h /usr/include/c++/15/iostream \
- /usr/include/c++/15/ostream /usr/include/c++/15/bits/ostream.h \
- /usr/include/c++/15/ios /usr/include/c++/15/bits/ios_base.h \
+ /usr/include/c++/15/bits/hashtable_policy.h \
+ /home/mal4crypt404/lumen/src/vm/gc.h /usr/include/c++/15/unordered_map \
+ /usr/include/c++/15/bits/unordered_map.h /usr/include/c++/15/fstream \
+ /usr/include/c++/15/istream /usr/include/c++/15/ios \
+ /usr/include/c++/15/bits/ios_base.h \
  /usr/include/c++/15/bits/locale_classes.h \
  /usr/include/c++/15/bits/locale_classes.tcc \
  /usr/include/c++/15/system_error \
@@ -202,11 +206,10 @@ CMakeFiles/lumen.dir/src/main.cpp.o: \
  /usr/include/c++/15/bits/streambuf_iterator.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/ctype_inline.h \
  /usr/include/c++/15/bits/locale_facets.tcc \
- /usr/include/c++/15/bits/basic_ios.tcc \
- /usr/include/c++/15/bits/ostream.tcc /usr/include/c++/15/istream \
- /usr/include/c++/15/bits/istream.tcc /usr/include/c++/15/fstream \
- /usr/include/c++/15/bits/codecvt.h \
+ /usr/include/c++/15/bits/basic_ios.tcc /usr/include/c++/15/ostream \
+ /usr/include/c++/15/bits/ostream.h /usr/include/c++/15/bits/ostream.tcc \
+ /usr/include/c++/15/bits/istream.tcc /usr/include/c++/15/bits/codecvt.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h \
- /usr/include/c++/15/bits/fstream.tcc /usr/include/c++/15/sstream \
- /usr/include/c++/15/bits/sstream.tcc
+ /usr/include/c++/15/bits/fstream.tcc /usr/include/c++/15/iostream \
+ /usr/include/c++/15/sstream /usr/include/c++/15/bits/sstream.tcc

@@ -20,7 +20,9 @@ enum class ObjType {
   BOUND_METHOD,
   NATIVE_FN,
   BYTES,
-  REGEX
+  REGEX,
+  POINTER,
+  TENSOR
 };
 
 class Obj {
@@ -34,6 +36,17 @@ public:
 
   [[nodiscard]] virtual std::string to_string() const = 0;
 };
+
+class ObjPointer : public Obj {
+public:
+  void *ptr;
+  explicit ObjPointer(void *ptr) : Obj(ObjType::POINTER), ptr(ptr) {}
+  [[nodiscard]] std::string to_string() const override { return "<ptr>"; }
+};
+
+static inline void *as_ptr(Value val) {
+  return static_cast<ObjPointer *>(val.as_obj())->ptr;
+}
 
 class ObjString : public Obj {
 public:

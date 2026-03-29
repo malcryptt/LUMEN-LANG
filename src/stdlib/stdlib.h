@@ -46,6 +46,9 @@ void register_pixel_pdf(VM &vm);
 void register_pixel_redis(VM &vm);
 void register_pixel_s3(VM &vm);
 void register_pixel_ssh(VM &vm);
+void register_io_lib(VM &vm);
+void register_http_lib(VM &vm);
+void register_ml_lib(VM &vm);
 
 inline void register_all_stdlib(VM &vm) {
   register_struct_lib(vm);
@@ -89,6 +92,9 @@ inline void register_all_stdlib(VM &vm) {
   register_pixel_redis(vm);
   register_pixel_s3(vm);
   register_pixel_ssh(vm);
+  register_io_lib(vm);
+  register_http_lib(vm);
+  register_ml_lib(vm);
 }
 
 } // namespace stdlib

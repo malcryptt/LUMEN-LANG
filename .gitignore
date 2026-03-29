@@ -1,0 +1,16 @@
+build/
+bin/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+lumen
+lumen-analyzer
+lumen-fmt
+.vs/
+.vscode/
+node_modules/
+dist/
+out/
+*.vsix

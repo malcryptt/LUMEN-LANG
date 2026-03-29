@@ -1,0 +1,29 @@
+-- Simple Lumen Backend Server Example
+-- demonstrating http, io, and pattern matching
+
+fn start_server(port: i32) {
+    print f"Starting server on port {port}..."
+    
+    -- In a real scenario, this would loop and await connections
+    -- For this demo, we simulate a request handler
+    var request_path = "/api/data"
+    
+    match request_path {
+        "/" -> {
+            let html = io_read("assets/index.html")
+            print "Serving index.html"
+            return html
+        }
+        "/api/data" -> {
+            let data = { "status": "ok", "version": "3.0.0" }
+            print "Serving JSON data"
+            return data
+        }
+        _ -> {
+            print "404 Not Found"
+            return "Not Found"
+        }
+    }
+}
+
+start_server(8080)

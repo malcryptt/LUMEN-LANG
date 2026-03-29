@@ -724,11 +724,12 @@ CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.o: /home/mal4crypt404/l
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/embed/lumen.cpp.o: /home/mal4crypt404/lumen/src/embed/lumen.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /home/mal4crypt404/lumen/src/stdlib/stdlib.h \
   /home/mal4crypt404/lumen/src/embed/lumen.h \
@@ -806,6 +807,7 @@ CMakeFiles/test_parser.dir/src/embed/lumen.cpp.o: /home/mal4crypt404/lumen/src/e
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -844,6 +846,7 @@ CMakeFiles/test_parser.dir/src/embed/lumen.cpp.o: /home/mal4crypt404/lumen/src/e
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -1388,11 +1391,12 @@ CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/jit/guard.cpp.o: /home/mal4crypt404/lumen/src/jit/guard.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /home/mal4crypt404/lumen/src/jit/code_cache.h \
   /home/mal4crypt404/lumen/src/jit/codegen_x86.h \
@@ -1488,6 +1492,7 @@ CMakeFiles/test_parser.dir/src/jit/guard.cpp.o: /home/mal4crypt404/lumen/src/jit
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -1534,6 +1539,7 @@ CMakeFiles/test_parser.dir/src/jit/guard.cpp.o: /home/mal4crypt404/lumen/src/jit
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -3708,11 +3714,12 @@ CMakeFiles/test_parser.dir/src/parser/parser.cpp.o: /home/mal4crypt404/lumen/src
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/atexit_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -3788,6 +3795,7 @@ CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -3826,6 +3834,7 @@ CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -3931,11 +3940,12 @@ CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/audit_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -4023,6 +4033,7 @@ CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -4069,6 +4080,7 @@ CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -4180,11 +4192,12 @@ CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.o: /home/mal4crypt404/lumen/
 
 CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/buffer_lib.cpp \
   /home/mal4crypt404/lumen/src/lang/bytes.h \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -4260,6 +4273,7 @@ CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -4299,6 +4313,7 @@ CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -4404,11 +4419,12 @@ CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/copy_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -4484,6 +4500,7 @@ CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -4522,6 +4539,7 @@ CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -4627,11 +4645,12 @@ CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/forensics_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -4722,6 +4741,7 @@ CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -4782,6 +4802,7 @@ CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -4905,11 +4926,12 @@ CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.o: /home/mal4crypt404/lu
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/hash_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -4985,6 +5007,7 @@ CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -5023,6 +5046,7 @@ CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -5128,11 +5152,12 @@ CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/icmp_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -5208,6 +5233,7 @@ CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -5246,6 +5272,7 @@ CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -5351,11 +5378,12 @@ CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/imap_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -5443,6 +5471,7 @@ CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -5489,6 +5518,7 @@ CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -5599,11 +5629,12 @@ CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/inspect_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -5679,6 +5710,7 @@ CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -5717,6 +5749,7 @@ CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -5822,11 +5855,12 @@ CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.o: /home/mal4crypt404/lume
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/ipc_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -5902,6 +5936,7 @@ CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -5940,6 +5975,7 @@ CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -6072,11 +6108,12 @@ CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-auth.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -6164,6 +6201,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -6210,6 +6248,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -6320,11 +6359,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-cron.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -6412,6 +6452,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -6458,6 +6499,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -6568,11 +6610,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-excel.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -6660,6 +6703,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -6706,6 +6750,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -6816,11 +6861,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.o: /home/mal4crypt404/lume
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-graphql.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -6908,6 +6954,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -6954,6 +7001,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -7064,11 +7112,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.o: /home/mal4crypt404/lu
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-grpc.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -7156,6 +7205,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -7202,6 +7252,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -7312,11 +7363,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-i18n.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -7404,6 +7456,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -7450,6 +7503,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -7560,11 +7614,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-kafka.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -7652,6 +7707,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -7698,6 +7754,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -7808,11 +7865,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.o: /home/mal4crypt404/lume
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-mail.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -7900,6 +7958,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -7946,6 +8005,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -8056,11 +8116,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-metrics.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -8148,6 +8209,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -8194,6 +8256,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -8304,11 +8367,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.o: /home/mal4crypt404/lu
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-pdf.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -8396,6 +8460,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -8442,6 +8507,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -8552,11 +8618,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.o: /home/mal4crypt404/lumen/
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-redis.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -8644,6 +8711,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -8690,6 +8758,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -8800,11 +8869,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o: /home/mal4crypt404/lume
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-s3.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -8892,6 +8962,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -8938,6 +9009,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -9048,11 +9120,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.o: /home/mal4crypt404/lumen/src/stdlib/pixel-ssh.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -9140,6 +9213,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -9186,6 +9260,7 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -9296,11 +9371,12 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.o: /home/mal4crypt404/lumen/
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/plot_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -9390,6 +9466,7 @@ CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -9436,6 +9513,7 @@ CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -9548,11 +9626,12 @@ CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/sandbox_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -9628,6 +9707,7 @@ CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -9666,6 +9746,7 @@ CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -9771,11 +9852,12 @@ CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.o: /home/mal4crypt404/lume
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/serialize_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -9851,6 +9933,7 @@ CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -9889,6 +9972,7 @@ CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -9994,11 +10078,12 @@ CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.o: /home/mal4crypt404/lu
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/signal_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -10074,6 +10159,7 @@ CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -10113,6 +10199,7 @@ CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -10248,11 +10335,12 @@ CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/smtp_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -10340,6 +10428,7 @@ CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -10386,6 +10475,7 @@ CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -10496,11 +10586,12 @@ CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/ssh_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -10588,6 +10679,7 @@ CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -10634,6 +10726,7 @@ CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -10744,11 +10837,12 @@ CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/steg_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -10824,6 +10918,7 @@ CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -10862,6 +10957,7 @@ CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -10968,11 +11064,12 @@ CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.o: /home/mal4crypt404/lumen/s
 
 CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/struct_lib.cpp \
   /home/mal4crypt404/lumen/src/lang/bytes.h \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -11048,6 +11145,7 @@ CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -11088,6 +11186,7 @@ CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -11195,11 +11294,12 @@ CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.o: /home/mal4crypt404/lumen
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/sys_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -11275,6 +11375,7 @@ CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -11313,6 +11414,7 @@ CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -11418,11 +11520,12 @@ CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.o: /home/mal4crypt404/lumen/sr
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/table_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -11498,6 +11601,7 @@ CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -11536,6 +11640,7 @@ CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -11641,11 +11746,12 @@ CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/template_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -11721,6 +11827,7 @@ CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.o: /home/mal4crypt404/lum
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -11759,6 +11866,7 @@ CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.o: /home/mal4crypt404/lum
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -11864,11 +11972,12 @@ CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.o: /home/mal4crypt404/lum
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/timer_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -11947,6 +12056,7 @@ CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/bits/this_thread_sleep.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -11990,6 +12100,7 @@ CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -12095,11 +12206,12 @@ CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.o: /home/mal4crypt404/lumen/
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/traceback_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -12175,6 +12287,7 @@ CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -12213,6 +12326,7 @@ CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.o: /home/mal4crypt404/lu
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -12318,11 +12432,12 @@ CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.o: /home/mal4crypt404/lu
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/uuid_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -12421,6 +12536,7 @@ CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/bits/uniform_int_dist.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -12487,6 +12603,7 @@ CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -12612,11 +12729,12 @@ CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.o: /home/mal4crypt404/lumen/s
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/warnings_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -12704,6 +12822,7 @@ CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.o: /home/mal4crypt404/lum
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -12750,6 +12869,7 @@ CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.o: /home/mal4crypt404/lum
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -12860,11 +12980,12 @@ CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.o: /home/mal4crypt404/lum
   /usr/lib/linux/uapi/x86/asm/types.h
 
 CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.o: /home/mal4crypt404/lumen/src/stdlib/weakref_lib.cpp \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -12940,6 +13061,7 @@ CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -12978,6 +13100,7 @@ CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.o: /home/mal4crypt404/lume
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -13085,6 +13208,7 @@ CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.o: /home/mal4crypt404/lume
 CMakeFiles/test_parser.dir/src/vm/gc.cpp.o: /home/mal4crypt404/lumen/src/vm/gc.cpp \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
   /home/mal4crypt404/lumen/src/vm/value.h \
@@ -13175,6 +13299,7 @@ CMakeFiles/test_parser.dir/src/vm/gc.cpp.o: /home/mal4crypt404/lumen/src/vm/gc.c
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -13221,6 +13346,7 @@ CMakeFiles/test_parser.dir/src/vm/gc.cpp.o: /home/mal4crypt404/lumen/src/vm/gc.c
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -13559,15 +13685,16 @@ CMakeFiles/test_parser.dir/src/vm/value.cpp.o: /home/mal4crypt404/lumen/src/vm/v
 CMakeFiles/test_parser.dir/src/vm/vm.cpp.o: /home/mal4crypt404/lumen/src/vm/vm.cpp \
   /home/mal4crypt404/lumen/src/lexer/token.h \
   /home/mal4crypt404/lumen/src/parser/ast.h \
+  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/compiler/bytecode.h \
   /home/mal4crypt404/lumen/src/compiler/compiler.h \
   /home/mal4crypt404/lumen/src/jit/guard.h \
   /home/mal4crypt404/lumen/src/jit/ir.h \
   /home/mal4crypt404/lumen/src/jit/profiler.h \
   /home/mal4crypt404/lumen/src/vm/call_frame.h \
+  /home/mal4crypt404/lumen/src/vm/capabilities.h \
   /home/mal4crypt404/lumen/src/vm/gc.h \
   /home/mal4crypt404/lumen/src/vm/object.h \
-  /home/mal4crypt404/lumen/src/vm/value.h \
   /home/mal4crypt404/lumen/src/vm/vm.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -13658,6 +13785,7 @@ CMakeFiles/test_parser.dir/src/vm/vm.cpp.o: /home/mal4crypt404/lumen/src/vm/vm.c
   /usr/include/c++/15/bits/stringfwd.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
+  /usr/include/c++/15/bits/unordered_set.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
@@ -13721,6 +13849,7 @@ CMakeFiles/test_parser.dir/src/vm/vm.cpp.o: /home/mal4crypt404/lumen/src/vm/vm.c
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/unordered_set \
   /usr/include/c++/15/variant \
   /usr/include/c++/15/vector \
   /usr/include/ctype.h \
@@ -14951,6 +15080,8 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/messages_members.h:
 
+/home/mal4crypt404/lumen/src/vm/capabilities.h:
+
 /home/mal4crypt404/lumen/src/vm/gc.h:
 
 /home/mal4crypt404/lumen/src/vm/vm.h:
@@ -14966,6 +15097,16 @@ CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o:
 /home/mal4crypt404/lumen/src/embed/lumen.h:
 
 /usr/include/c++/15/bits/hashtable.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+/usr/include/c++/15/bits/unordered_set.h:
+
+/usr/include/c++/15/unordered_set:
+
+/home/mal4crypt404/lumen/src/parser/ast.h:
+
+/usr/include/c++/15/tr1/beta_function.tcc:
 
 /usr/include/x86_64-linux-gnu/bits/mman-map-flags-generic.h:
 
@@ -14996,16 +15137,6 @@ CMakeFiles/test_parser.dir/src/jit/profiler.cpp.o:
 /home/mal4crypt404/lumen/src/parser/parser.h:
 
 /usr/include/linux/stat.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
-
-/usr/include/c++/15/bits/unordered_set.h:
-
-/usr/include/c++/15/unordered_set:
-
-/home/mal4crypt404/lumen/src/parser/ast.h:
-
-/usr/include/c++/15/tr1/beta_function.tcc:
 
 /usr/include/c++/15/bits/this_thread_sleep.h:
 

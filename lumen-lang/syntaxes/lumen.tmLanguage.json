@@ -3,15 +3,33 @@
   "name": "Lumen",
   "scopeName": "source.lumen",
   "patterns": [
-    { "include": "#comments" },
-    { "include": "#strings" },
-    { "include": "#keywords" },
-    { "include": "#types" },
-    { "include": "#constants" },
-    { "include": "#functions" },
-    { "include": "#variables" },
-    { "include": "#operators" },
-    { "include": "#numbers" }
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#types"
+    },
+    {
+      "include": "#constants"
+    },
+    {
+      "include": "#functions"
+    },
+    {
+      "include": "#variables"
+    },
+    {
+      "include": "#operators"
+    },
+    {
+      "include": "#numbers"
+    }
   ],
   "repository": {
     "comments": {
@@ -34,7 +52,23 @@
           "begin": "\"\"\"",
           "end": "\"\"\"",
           "patterns": [
-            { "include": "#interpolation" }
+            {
+              "include": "#interpolation"
+            }
+          ]
+        },
+        {
+          "name": "string.quoted.fstring.lumen",
+          "begin": "f\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "include": "#interpolation"
+            },
+            {
+              "name": "constant.character.escape.lumen",
+              "match": "\\\\."
+            }
           ]
         },
         {
@@ -42,7 +76,6 @@
           "begin": "\"",
           "end": "\"",
           "patterns": [
-            { "include": "#interpolation" },
             {
               "name": "constant.character.escape.lumen",
               "match": "\\\\."
@@ -61,13 +94,19 @@
       "begin": "\\{",
       "end": "\\}",
       "beginCaptures": {
-        "0": { "name": "punctuation.interpolation.begin.lumen" }
+        "0": {
+          "name": "punctuation.interpolation.begin.lumen"
+        }
       },
       "endCaptures": {
-        "0": { "name": "punctuation.interpolation.end.lumen" }
+        "0": {
+          "name": "punctuation.interpolation.end.lumen"
+        }
       },
       "patterns": [
-        { "include": "$self" }
+        {
+          "include": "$self"
+        }
       ]
     },
     "keywords": {
@@ -78,7 +117,7 @@
         },
         {
           "name": "keyword.declaration.lumen",
-          "match": "\\b(fn|let|val|const|class|abstract|interface|import|export|from)\\b"
+          "match": "\\b(fn|let|var|val|const|class|abstract|interface|import|export|from)\\b"
         },
         {
           "name": "keyword.operator.lumen",
@@ -91,8 +130,27 @@
       ]
     },
     "types": {
-      "name": "entity.name.type.lumen",
-      "match": "\\b(Int|Float|String|Bool|List|Map|Nil|Any|Result|Option|bytes)\\b"
+      "patterns": [
+        {
+          "name": "entity.name.type.lumen",
+          "match": "\\b(Int|Float|String|Bool|List|Map|Nil|Any|Result|Option|bytes|f64|i32|u8)\\b"
+        },
+        {
+          "name": "meta.type.annotation.lumen",
+          "begin": "(:|->)\\s*",
+          "beginCaptures": {
+            "1": {
+              "name": "keyword.operator.lumen"
+            }
+          },
+          "end": "(?=[,)=\\s{;])",
+          "patterns": [
+            {
+              "include": "#types"
+            }
+          ]
+        }
+      ]
     },
     "constants": {
       "patterns": [

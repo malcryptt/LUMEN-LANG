@@ -22,6 +22,7 @@ private:
     bool is_captured;
     bool is_const = false;
     bool is_val = false;
+    bool is_mutable = false;
   };
 
   struct DeferEntry {
@@ -61,11 +62,11 @@ private:
   void begin_scope();
   void end_scope();
   void declare_variable(const Token &name, bool is_const = false,
-                        bool is_val = false);
+                        bool is_val = false, bool is_mutable = false);
   void mark_initialized();
   void resolve_local(CompilerState *state, const Token &name, int &index);
   uint8_t parse_variable(const Token &name, bool is_const = false,
-                         bool is_val = false);
+                         bool is_val = false, bool is_mutable = false);
   void define_variable(uint8_t global, int line);
 
   // ---- declaration compilers ----
@@ -112,6 +113,7 @@ private:
   void compile_is(const IsExpr &expr);
   void compile_await(const AwaitExpr &expr);
   void compile_lambda(const LambdaExpr &expr);
+  void compile_interpolated_string(const InterpolatedStringExpr &expr);
 };
 
 } // namespace lumen

@@ -21,7 +21,7 @@ private:
   int line;
   int column;
   int start_column;
-  // Ring buffer for last 3 token types — used for regex disambiguation
+  // Ring buffer for last 3 token types -- used for regex disambiguation
   std::vector<TokenType> last_tokens;
 
   bool is_at_end() const;

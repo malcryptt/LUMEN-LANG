@@ -8,6 +8,7 @@
 #include "value.h"
 #include <string>
 #include <unordered_map>
+#include <unordered_set>
 #include <vector>
 
 namespace lumen {
@@ -26,6 +27,7 @@ public:
   GC gc;
   CapabilityManager caps;
   std::unordered_map<std::string, Value> globals;
+  std::unordered_set<std::string> immutable_globals;
 
   // Extensibility logic
   void register_fn(const std::string &name,
@@ -42,8 +44,16 @@ private:
   uint8_t *ip;
   int register_base; // Offset into `registers` for the current frame
 
+  ObjString *read_string();
+  void runtime_error(const char *format, ...);
+
+  Value exception_object;
+
+  bool is_falsy(Value value) const {
+    return value.is_nil() || (value.is_bool() && !value.as_bool());
+  }
+
   InterpretResult run();
-  void runtime_error(const std::string &format, ...);
 };
 
 // Builtin helper functions can declare extern signature wrapper

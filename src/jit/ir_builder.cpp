@@ -304,7 +304,7 @@ std::unique_ptr<IRFunction> IRBuilder::build() {
       emit(IROp::JUMP, IRType::NONE);
       break;
     }
-    // Skip unknown / unimplemented opcodes — they fall through to the
+    // Skip unknown / unimplemented opcodes -- they fall through to the
     // interpreter
     default:
       break;

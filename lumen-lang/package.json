@@ -2,7 +2,7 @@
   "name": "lumen-lang",
   "displayName": "Lumen PL",
   "description": "Syntax highlighting, file icons, and language support for the Lumen programming language",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "mal4crypt",
   "author": {
     "name": "mal4crypt"
@@ -32,9 +32,18 @@
     "languages": [
       {
         "id": "lumen",
-        "aliases": ["Lumen", "lumen"],
-        "extensions": [".lm"],
-        "filenames": ["lumen.toml", "lumen.lock", ".lumenrc"],
+        "aliases": [
+          "Lumen",
+          "lumen"
+        ],
+        "extensions": [
+          ".lm"
+        ],
+        "filenames": [
+          "lumen.toml",
+          "lumen.lock",
+          ".lumenrc"
+        ],
         "configuration": "./language-configuration.json"
       }
     ],

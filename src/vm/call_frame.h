@@ -9,10 +9,16 @@ namespace lumen {
 
 class ObjClosure; // Forward decl
 
+struct ExceptionHandler {
+  uint8_t *handler_ip;
+  int stack_top; // Registry base at time of try
+};
+
 struct CallFrame {
   ObjClosure *closure;
   uint8_t *ip;
   int base_register;
+  std::vector<ExceptionHandler> handler_stack;
 
   CallFrame(ObjClosure *closure, uint8_t *ip, int base_register)
       : closure(closure), ip(ip), base_register(base_register) {}

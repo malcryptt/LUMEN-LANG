@@ -27,6 +27,54 @@ Lumen ships with a massive native standard library tailored for systems programm
 *   **Security & Fuzzing**: Forensics extensions, Steganography extractors, Tamper-evident Audit logging, and Sandboxed contexts.
 *   **Networking & Systems**: SMTP, IMAP, SSH, generic TCP/UDP, ICMP implementations. 
 
+## Editor Integration
+
+### Universal Editor Support (LSP)
+Lumen provides a standard **Language Server Protocol (LSP)** server, making it compatible with almost every modern code editor.
+The server binary is located at: `build/lumen-analyzer`.
+
+#### **Neovim (nvim-lspconfig)**
+Add this to your `init.lua`:
+```lua
+local configs = require('lspconfig.configs')
+configs.lumen = {
+  default_config = {
+    cmd = {'lumen-analyzer'},
+    filetypes = {'lumen'},
+    root_dir = require('lspconfig.util').root_pattern('lumen.toml', '.git'),
+    settings = {},
+  }
+}
+require('lspconfig').lumen.setup{}
+```
+
+#### **Sublime Text (LSP Package)**
+1. Install the `LSP` package.
+2. In `LSP Settings > Clients`, add:
+```json
+{
+  "lumen": {
+    "command": ["lumen-analyzer"],
+    "enabled": true,
+    "selector": "source.lumen"
+  }
+}
+```
+
+#### **Emacs (lsp-mode / eglot)**
+Configure your LSP client to point to the `lumen-analyzer` executable for `.lm` files.
+
+### VS Code
+Lumen files (`.lm`) are fully supported:
+1.  Navigate to `lumen-lang/` and run `npm install && npm run compile`.
+2.  Open the folder in VS Code and press `F5` to test.
+3.  Commands: `Lumen: Run` and `Lumen: Check`.
+
+### Build System Manual Support
+All editors can run Lumen via the CLI:
+*   **Execute**: `lumen "$FILENAME"`
+*   **Linter/Diagnostic**: `lumen -c "$FILENAME"`
+
 ## Tooling
 
 *   **LSP Server**: Provides structural autocomplete and diagnostics via `tools/lsp/lumen-analyzer`.
@@ -35,6 +83,8 @@ Lumen ships with a massive native standard library tailored for systems programm
 
 ## Installation
 
+Lumen integrates deeply with the Linux ecosystem. Ensure `lumen` is in your `$PATH`.
+
 ```bash
 ./install.sh
 ```
@@ -42,6 +92,7 @@ Lumen ships with a massive native standard library tailored for systems programm
 ## Usage
 
 ```lumen
+#!/usr/bin/lumen
 import { math, io } from "std";
 
 fn calculate(x) {

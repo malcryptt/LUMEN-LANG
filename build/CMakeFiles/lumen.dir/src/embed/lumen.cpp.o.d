@@ -127,18 +127,17 @@ CMakeFiles/lumen.dir/src/embed/lumen.cpp.o: \
  /usr/include/c++/15/bits/vector.tcc \
  /home/mal4crypt404/lumen/src/embed/../stdlib/stdlib.h \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/vm.h \
- /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/value.h \
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/../compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/../compiler/../vm/value.h \
  /usr/include/c++/15/variant \
  /usr/include/c++/15/bits/enable_special_members.h \
  /usr/include/c++/15/bits/monostate.h \
- /usr/include/c++/15/bits/parse_numbers.h \
- /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/object.h \
- /usr/include/c++/15/cstdint \
+ /usr/include/c++/15/bits/parse_numbers.h /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/call_frame.h \
- /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/../compiler/bytecode.h \
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/object.h \
  /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
@@ -179,8 +178,11 @@ CMakeFiles/lumen.dir/src/embed/lumen.cpp.o: \
  /usr/include/c++/15/backward/auto_ptr.h \
  /usr/include/c++/15/pstl/glue_memory_defs.h \
  /usr/include/c++/15/pstl/execution_defs.h \
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/capabilities.h \
+ /usr/include/c++/15/unordered_set \
+ /usr/include/c++/15/bits/unordered_set.h \
+ /usr/include/c++/15/bits/hashtable.h \
+ /usr/include/c++/15/bits/hashtable_policy.h \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/gc.h \
  /usr/include/c++/15/unordered_map \
- /usr/include/c++/15/bits/unordered_map.h \
- /usr/include/c++/15/bits/hashtable.h \
- /usr/include/c++/15/bits/hashtable_policy.h
+ /usr/include/c++/15/bits/unordered_map.h

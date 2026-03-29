@@ -106,10 +106,11 @@ void Compiler::end_scope() {
   }
 }
 
-void Compiler::declare_variable(const Token &name, bool is_const, bool is_val) {
+void Compiler::declare_variable(const Token &name, bool is_const, bool is_val,
+                                bool is_mutable) {
   if (current->scope_depth == 0)
     return;
-  current->locals.push_back({name, -1, false, is_const, is_val});
+  current->locals.push_back({name, -1, false, is_const, is_val, is_mutable});
 }
 void Compiler::mark_initialized() {
   if (current->scope_depth == 0)
@@ -126,9 +127,9 @@ void Compiler::resolve_local(CompilerState *state, const Token &name,
   }
   index = -1;
 }
-uint8_t Compiler::parse_variable(const Token &name, bool is_const,
-                                 bool is_val) {
-  declare_variable(name, is_const, is_val);
+uint8_t Compiler::parse_variable(const Token &name, bool is_const, bool is_val,
+                                 bool is_mutable) {
+  declare_variable(name, is_const, is_val, is_mutable);
   if (current->scope_depth > 0)
     return 0;
   return make_constant(ObjValue(new ObjString(std::string(name.lexeme))));
@@ -160,16 +161,19 @@ void Compiler::compile_decl(const DeclPtr &decl) {
 }
 
 void Compiler::compile_let_decl(const LetDecl &decl) {
-  uint8_t global = parse_variable(decl.name, decl.is_const, decl.is_val);
+  uint8_t global =
+      parse_variable(decl.name, decl.is_const, decl.is_val, decl.is_mutable);
   if (decl.initializer) {
     compile_expr(decl.initializer);
   } else {
     int reg = next_reg();
     emit_bytes(OP_NIL, reg, decl.name.loc.line);
   }
-  uint8_t op = decl.is_const ? OP_CONST_DEFINE
-               : decl.is_val ? OP_VAL_DEFINE
-                             : OP_DEFINE_GLOBAL;
+  uint8_t op =
+      decl.is_mutable
+          ? OP_DEFINE_GLOBAL
+          : (decl.is_const ? OP_CONST_DEFINE
+                           : (decl.is_val ? OP_VAL_DEFINE : OP_DEFINE_GLOBAL));
   if (current->scope_depth > 0) {
     mark_initialized();
     return;
@@ -373,7 +377,7 @@ void Compiler::compile_for_stmt(const ForStmt &stmt) {
   int iter_reg = current_reg - 1;
   int loop_start = (int)current->function->chunk.code.size();
 
-  // __next(iter_reg) → next value or nil
+  // __next(iter_reg) -> next value or nil
   int val_reg = next_reg();
   emit_bytes(OP_LOAD_LOCAL, val_reg, stmt.var_name.loc.line);
   emit_byte(iter_reg, stmt.var_name.loc.line);
@@ -439,7 +443,7 @@ void Compiler::compile_defer_stmt(const DeferStmt &stmt) {
   compile_expr(stmt.expr);
   int r = current_reg - 1;
   current->defers.push_back({r});
-  // Do NOT free reg — must live until scope exit
+  // Do NOT free reg -- must live until scope exit
 }
 
 void Compiler::compile_guard_stmt(const GuardStmt &stmt) {
@@ -511,20 +515,24 @@ void Compiler::compile_try_stmt(const TryStmt &stmt) {
   patch_jump(try_begin);
 
   for (const auto &c : stmt.catches) {
-    // OP_CATCH checks if current exception matches type
-    emit_byte(OP_CATCH, 0);
+    // OP_CATCH dst_reg, type_const
+    uint8_t dst_reg = 255;
+    if (c.binding) {
+      declare_variable(*c.binding, false, false,
+                       true); // mutable exception binding
+      mark_initialized();
+      dst_reg = next_reg();
+    }
+
+    emit_bytes(OP_CATCH, dst_reg, 0);
     if (c.type_name)
       emit_byte(make_constant(
                     ObjValue(new ObjString(std::string(c.type_name->lexeme)))),
                 0);
     else
       emit_byte(255, 0); // catch-all
+
     begin_scope();
-    if (c.binding) {
-      declare_variable(*c.binding);
-      mark_initialized();
-      next_reg();
-    }
     if (c.body)
       compile_block_stmt(*c.body);
     end_scope();
@@ -625,8 +633,39 @@ void Compiler::compile_expr(const ExprPtr &expr) {
           compile_await(e);
         else if constexpr (std::is_same_v<T, LambdaExpr>)
           compile_lambda(e);
+        else if constexpr (std::is_same_v<T, InterpolatedStringExpr>)
+          compile_interpolated_string(e);
       },
       expr->as);
+}
+
+void Compiler::compile_interpolated_string(const InterpolatedStringExpr &expr) {
+  if (expr.parts.empty()) {
+    emit_constant(ObjValue(new ObjString("")), 0);
+    return;
+  }
+
+  // To build the final string, we'll keep adding parts to the first part
+  bool first = true;
+  for (const auto &part : expr.parts) {
+    if (part.expr) {
+      compile_expr(part.expr);
+      // Ensure it's a string (implicit call to to_string)
+      // For now, we reuse OP_ADD which handles string + unknown
+    } else {
+      emit_constant(ObjValue(new ObjString(part.text)), 0);
+    }
+
+    if (!first) {
+      int rhs = current_reg - 1, lhs = current_reg - 2;
+      emit_bytes(OP_ADD, lhs, 0); // we assume OP_ADD takes results in regs
+      emit_byte(lhs, 0);
+      emit_byte(lhs, 0);
+      emit_byte(rhs, 0);
+      free_reg(); // pop rhs
+    }
+    first = false;
+  }
 }
 
 void Compiler::compile_literal(const LiteralExpr &expr) {
@@ -657,7 +696,7 @@ void Compiler::compile_literal(const LiteralExpr &expr) {
     emit_constant(ObjValue(new ObjString(std::string(expr.token.lexeme))),
                   line);
     emit_bytes(OP_REGEX_MATCH, reg,
-               line); // placeholder — runtime creates ObjRegex
+               line); // placeholder -- runtime creates ObjRegex
     break;
   }
   case TokenType::TRUE:
@@ -855,6 +894,11 @@ void Compiler::compile_set(const SetExpr &expr) {
     int local_idx = -1;
     resolve_local(current, expr.name, local_idx);
     if (local_idx != -1) {
+      if (!current->locals[local_idx].is_mutable) {
+        error(expr.name, "Cannot assign to immutable variable '" +
+                             std::string(expr.name.lexeme) +
+                             "'. Use 'var' for mutable bindings.");
+      }
       emit_bytes(OP_STORE_LOCAL, (uint8_t)local_idx, line);
       emit_byte((uint8_t)val_reg, line);
     } else {
@@ -867,7 +911,7 @@ void Compiler::compile_set(const SetExpr &expr) {
 }
 
 void Compiler::compile_optional_get(const OptionalGetExpr &expr) {
-  // obj?.name  →  if obj is nil then nil else obj.name
+  // obj?.name  ->  if obj is nil then nil else obj.name
   compile_expr(expr.object);
   int obj_reg = current_reg - 1;
   int nil_jump = emit_jump(OP_JUMP_IF_NIL, expr.name.loc.line);
@@ -937,7 +981,7 @@ void Compiler::compile_null_coalesce(const NullCoalesceExpr &expr) {
   int lhs = current_reg - 1;
   int nil_jump = emit_jump(OP_JUMP_IF_NIL, 0);
   emit_byte(lhs, 0);
-  // Not nil — already in lhs, skip rhs
+  // Not nil -- already in lhs, skip rhs
   int end_jump = emit_jump(OP_JUMP, 0);
   patch_jump(nil_jump);
   free_reg();
@@ -1007,7 +1051,7 @@ void Compiler::compile_await(const AwaitExpr &expr) {
 }
 
 void Compiler::compile_lambda(const LambdaExpr &expr) {
-  // Anonymous fn — synthetic name
+  // Anonymous fn -- synthetic name
   ObjFunction *func = new ObjFunction(new ObjString("<lambda>"));
   func->arity = 0;
   for (size_t i = 0; i < expr.params.size(); ++i)
