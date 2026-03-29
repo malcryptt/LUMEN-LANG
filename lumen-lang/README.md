@@ -26,48 +26,35 @@
 ## Language Features
 ```lumen
 -- Variables
-let name   = "Mayor"
-val frozen = [1, 2, 3]
-const PI   = 3.14159
+let pi: f64 = 3.14159   -- Immutable
+var score: i32 = 0     -- Mutable
+const PLATFORM = "Lumen" -- Constant
 
--- Functions
-fn greet(name, greeting="Hello") {
-    return "{greeting}, {name}!"
+-- String Interpolation (f-strings)
+let greeting = f"Welcome to {PLATFORM}! Current score: {score}"
+
+-- Pattern Matching with types
+match score {
+    0       -> print("Beginner")
+    1..=100 -> print("Advanced")
+    _       -> print("Legendary")
 }
 
--- Classes
-class User {
-    fn init(name, email) {
-        self.name  = name
-        self.email = email
+-- Functions with type hints and error handling
+fn process_payment(amount: f64) -> Result {
+    try {
+        if (amount < 0) raise Error("Invalid amount")
+        print f"Processing ${amount}..."
+        return Ok(true)
+    } catch Error as e {
+        return Err(e.message)
     }
-    fn to_string() { return "User({self.name})" }
 }
 
--- Async
-async fn fetch_data(url) {
-    let res = await http.get(url)
-    return res.json()
-}
-
--- Pattern matching
-match status {
-    200       -> print("OK")
-    404       -> print("Not Found")
-    500..=599 -> print("Server Error")
-    _         -> print("Unknown")
-}
-
--- Anonymous request via Tor
-import ghost
-ghost.enable()
-let res = ghost.get("https://check.torproject.org/api/ip")
-print(res.body)    -- {"IsTor": true}
-
--- Local LLM inference
-import ml
-let model = ml.llm.load("mistral-7b-q4.gguf")
-print(model.complete("Explain JIT compilation in one sentence."))
+-- Call with Flow multicore scheduler
+spawn(fn() {
+  process_payment(100.0)
+})
 ```
 
 ## Installation
@@ -93,7 +80,7 @@ curl -fsSL https://lumen-platform-beta.vercel.app/install.sh | bash
 
 ## Author
 
-Built by [mal4crypt](https://github.com/mal4crypt) -- Full-Stack Developer and AI Engineer.
+Built by [mal4crypt](https://github.com/mal4crypt) -- Full-Stack Developer,Red Teamer  and AI Engineer.
 
 ---
 
