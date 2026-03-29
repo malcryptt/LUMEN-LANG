@@ -16,6 +16,7 @@ private:
 
   bool run_constant_folding();
   bool run_dead_code_elimination();
+  bool run_escape_analysis();
 };
 
 } // namespace lumen

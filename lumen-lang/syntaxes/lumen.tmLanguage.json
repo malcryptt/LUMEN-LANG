@@ -1,0 +1,150 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Lumen",
+  "scopeName": "source.lumen",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+    { "include": "#constants" },
+    { "include": "#functions" },
+    { "include": "#variables" },
+    { "include": "#operators" },
+    { "include": "#numbers" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.lumen",
+          "match": "--.*$"
+        },
+        {
+          "name": "comment.block.lumen",
+          "begin": "--\\[\\[",
+          "end": "\\]\\]"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.triple.lumen",
+          "begin": "\"\"\"",
+          "end": "\"\"\"",
+          "patterns": [
+            { "include": "#interpolation" }
+          ]
+        },
+        {
+          "name": "string.quoted.double.lumen",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            { "include": "#interpolation" },
+            {
+              "name": "constant.character.escape.lumen",
+              "match": "\\\\."
+            }
+          ]
+        },
+        {
+          "name": "string.quoted.raw.lumen",
+          "begin": "r\"",
+          "end": "\""
+        }
+      ]
+    },
+    "interpolation": {
+      "name": "meta.interpolation.lumen",
+      "begin": "\\{",
+      "end": "\\}",
+      "beginCaptures": {
+        "0": { "name": "punctuation.interpolation.begin.lumen" }
+      },
+      "endCaptures": {
+        "0": { "name": "punctuation.interpolation.end.lumen" }
+      },
+      "patterns": [
+        { "include": "$self" }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.lumen",
+          "match": "\\b(if|else|while|for|in|return|break|continue|match|try|catch|finally|raise|yield|await|async|guard|defer|with|as)\\b"
+        },
+        {
+          "name": "keyword.declaration.lumen",
+          "match": "\\b(fn|let|val|const|class|abstract|interface|import|export|from)\\b"
+        },
+        {
+          "name": "keyword.operator.lumen",
+          "match": "\\b(and|or|not|is|in)\\b"
+        },
+        {
+          "name": "keyword.other.lumen",
+          "match": "\\b(self|super|nil|true|false|static|return)\\b"
+        }
+      ]
+    },
+    "types": {
+      "name": "entity.name.type.lumen",
+      "match": "\\b(Int|Float|String|Bool|List|Map|Nil|Any|Result|Option|bytes)\\b"
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.lumen",
+          "match": "\\b(true|false|nil)\\b"
+        }
+      ]
+    },
+    "functions": {
+      "patterns": [
+        {
+          "name": "entity.name.function.lumen",
+          "match": "\\b([a-zA-Z_][a-zA-Z0-9_]*)(?=\\s*\\()"
+        },
+        {
+          "name": "entity.name.function.definition.lumen",
+          "match": "(?<=fn\\s)[a-zA-Z_][a-zA-Z0-9_]*"
+        }
+      ]
+    },
+    "variables": {
+      "patterns": [
+        {
+          "name": "entity.name.class.lumen",
+          "match": "(?<=class\\s)[A-Z][a-zA-Z0-9_]*"
+        },
+        {
+          "name": "variable.other.lumen",
+          "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
+        }
+      ]
+    },
+    "operators": {
+      "name": "keyword.operator.lumen",
+      "match": "(\\+|-|\\*|/|%|\\*\\*|==|!=|<=|>=|<|>|=|\\+=|-=|\\*=|/=|\\|>|\\?\\.|\\?\\?|\\?\\?=|\\.\\.\\.)"
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.hex.lumen",
+          "match": "\\b0x[0-9a-fA-F]+"
+        },
+        {
+          "name": "constant.numeric.float.lumen",
+          "match": "\\b[0-9]+\\.[0-9]+"
+        },
+        {
+          "name": "constant.numeric.integer.lumen",
+          "match": "\\b[0-9]+"
+        }
+      ]
+    }
+  }
+}

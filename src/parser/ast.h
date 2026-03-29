@@ -53,6 +53,7 @@ struct CallExpr {
   ExprPtr callee;
   Token paren;
   std::vector<Argument> args;
+  bool is_tail_call = false; // Tagged by TailCallFixer
 };
 
 struct GetExpr {

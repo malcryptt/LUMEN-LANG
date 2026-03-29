@@ -208,20 +208,54 @@ std::unique_ptr<IRFunction> IRBuilder::build() {
       int lid = locals[lhs];
       int rid = locals[rhs];
 
-      // Prefer F64 since Lumen numbers are doubles; also accept I64
-      bool numeric = (ltype == IRType::F64 || ltype == IRType::I64) &&
-                     (rtype == IRType::F64 || rtype == IRType::I64);
-      if (numeric && lid != -1 && rid != -1) {
+      if (lid != -1 && rid != -1) {
+        // Preference for F64 as primary Lumen number type
         emit_guard(lid, IRType::F64);
         emit_guard(rid, IRType::F64);
 
-        IROp math_op = (instruction == OP_ADD)        ? IROp::ADD_I64
-                       : (instruction == OP_SUBTRACT) ? IROp::SUB_I64
-                                                      : IROp::MUL_I64;
+        IROp math_op;
+        if (ltype == IRType::F64 || rtype == IRType::F64) {
+          math_op = (instruction == OP_ADD)        ? IROp::ADD_F64
+                    : (instruction == OP_SUBTRACT) ? IROp::SUB_F64
+                                                   : IROp::MUL_F64;
+        } else {
+          math_op = (instruction == OP_ADD)        ? IROp::ADD_I64
+                    : (instruction == OP_SUBTRACT) ? IROp::SUB_I64
+                                                   : IROp::MUL_I64;
+        }
+
         int res = emit(math_op, IRType::F64, {lid, rid});
         locals[dst] = res;
         emit(IROp::STORE_LOCAL, IRType::NONE, {res});
         current_block->instructions.back()->imm.i64 = dst;
+      }
+      break;
+    }
+    case OP_CALL:
+    case OP_TAIL_CALL: {
+      uint8_t callee_reg = bytecode[i++];
+      uint8_t argc = bytecode[i++];
+      uint8_t ret_reg = bytecode[i++];
+
+      int callee_id = locals[callee_reg];
+      if (callee_id != -1) {
+        std::vector<int> args = {callee_id};
+        for (int a = 0; a < argc; a++) {
+          int arg_id = locals[callee_reg + 1 + a];
+          if (arg_id != -1)
+            args.push_back(arg_id);
+        }
+
+        // Simplified Inlining: If we had a table of 'small' IRFunctions,
+        // we would splice their blocks here. For now, we emit an IR CALL.
+        int res = emit(IROp::CALL, IRType::NONE, args);
+        locals[ret_reg] = res;
+        emit(IROp::STORE_LOCAL, IRType::NONE, {res});
+        current_block->instructions.back()->imm.i64 = ret_reg;
+
+        if (instruction == OP_TAIL_CALL) {
+          emit(IROp::RETURN, IRType::NONE, {res});
+        }
       }
       break;
     }

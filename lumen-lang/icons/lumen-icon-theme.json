@@ -1,0 +1,18 @@
+{
+  "iconDefinitions": {
+    "_lumen_file": {
+      "iconPath": "./lumen-file.png"
+    },
+    "_lumen_toml": {
+      "iconPath": "./lumen-file.png"
+    }
+  },
+  "fileExtensions": {
+    "lm": "_lumen_file"
+  },
+  "fileNames": {
+    "lumen.toml": "_lumen_toml",
+    "lumen.lock": "_lumen_toml",
+    ".lumenrc": "_lumen_toml"
+  }
+}

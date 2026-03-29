@@ -8,10 +8,15 @@
 
 namespace lumen {
 
+static thread_local VM *active_vm = nullptr;
+
 VM::VM() : gc(this) {
   frames.reserve(64);
-  registers.reserve(256 * 64); // Pre-allocate ample register space
+  registers.reserve(256 * 64);
+  caps.grant_all(); // Grant all by default
 }
+
+VM *VM::get_active() { return active_vm; }
 
 VM::~VM() { gc.free_objects(); }
 
@@ -414,6 +419,7 @@ op_call: {
     }
     Value result =
         native->function(arg_count, &registers[register_base + callee_reg + 1]);
+    active_vm = this; // Restore just in case it was changed
     registers[register_base + ret_reg] = result;
   } else {
     runtime_error("Can only call functions and classes.");
@@ -627,7 +633,45 @@ op_null_coalesce: {
   DISPATCH();
 }
 op_pipe: { DISPATCH(); }
-op_tail_call: { DISPATCH(); }
+op_tail_call: {
+  uint8_t callee_reg = READ_BYTE();
+  uint8_t arg_count = READ_BYTE();
+  uint8_t ret_reg = READ_BYTE(); // ignored for tail call, but present in opcode
+  Value callee = registers[register_base + callee_reg];
+
+  if (callee.is_obj() && callee.as_obj()->type == ObjType::CLOSURE) {
+    ObjClosure *closure = static_cast<ObjClosure *>(callee.as_obj());
+
+    // Tail call optimization: replace current frame
+    // Shift arguments down to the start of the current frame (register_base)
+    for (int i = 0; i < arg_count; i++) {
+      registers[register_base + i + 1] =
+          registers[register_base + callee_reg + 1 + i];
+    }
+    registers[register_base] = callee; // reg 0 is the callee closure
+
+    // Update the current frame in-place instead of popping/pushing
+    frames.back().closure = closure;
+    frames.back().ip = closure->function->chunk.code.data();
+
+    current_closure = closure;
+    ip = frames.back().ip;
+
+    DISPATCH();
+  } else if (callee.is_obj() && callee.as_obj()->type == ObjType::NATIVE_FN) {
+    // Treat native tail call as a normal call followed by a return
+    ObjNative *native = as_native(callee);
+    Value result =
+        native->function(arg_count, &registers[register_base + callee_reg + 1]);
+    registers[register_base + ret_reg] = result;
+    // ... skip op_return logic here, it will follow in bytecode if compiler
+    // emitted it ...
+    DISPATCH();
+  } else {
+    runtime_error("Can only tail-call functions.");
+    return InterpretResult::RUNTIME_ERROR;
+  }
+}
 op_const_define: {
   ObjString *name = as_string(READ_CONSTANT());
   uint8_t reg = READ_BYTE();

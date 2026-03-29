@@ -23,11 +23,18 @@ enum class IROp {
   SUB_I64,
   MUL_I64,
   DIV_I64, // Needs zero-check trap
+  ADD_F64,
+  SUB_F64,
+  MUL_F64,
+  DIV_F64,
 
   // Comparison
   CMP_EQ_I64,
   CMP_LT_I64,
   CMP_GT_I64,
+  CMP_EQ_F64,
+  CMP_LT_F64,
+  CMP_GT_F64,
 
   // Runtime interactions
   PARAM,  // Function parameter (Input)

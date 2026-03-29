@@ -1,0 +1,74 @@
+{
+  "name": "lumen-lang",
+  "displayName": "Lumen PL",
+  "description": "Syntax highlighting, file icons, and language support for the Lumen programming language",
+  "version": "0.0.2",
+  "publisher": "mal4crypt",
+  "author": {
+    "name": "mal4crypt"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mal4crypt/lumen"
+  },
+  "icon": "icons/lumen-marketplace.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Themes"
+  ],
+  "keywords": [
+    "lumen",
+    "lm",
+    "programming language",
+    "syntax highlighting"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "lumen",
+        "aliases": ["Lumen", "lumen"],
+        "extensions": [".lm"],
+        "filenames": ["lumen.toml", "lumen.lock", ".lumenrc"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "lumen",
+        "scopeName": "source.lumen",
+        "path": "./syntaxes/lumen.tmLanguage.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "lumen-icons",
+        "label": "Lumen Icons",
+        "path": "./icons/lumen-icon-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.56.1",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}

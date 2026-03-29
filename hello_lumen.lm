@@ -1,0 +1,31 @@
+// hello_lumen.lm
+// A simple demonstration of Lumen PL features
+
+import { math, crypto } from "std";
+
+fn main() {
+    // 1. Variable declaration
+    var greeting = "Hello, Lumen!";
+    
+    // 2. First-class function and pipelining
+    fn process_data(value) {
+        return value ** 2 |> math.sqrt |> math.round;
+    }
+
+    // 3. Security-oriented features (SHA256)
+    var data = "Important Security Data";
+    var hash = crypto.sha256(data);
+
+    // 4. Output with some formatting
+    print("Greeting: " + greeting);
+    print("Processed Result: " + process_data(16.5).to_string());
+    print("SHA256 Hash: " + hash);
+
+    // 5. Capability-based checks (Standard Library logic)
+    if (capability.supports("net")) {
+        print("Network module is enabled.");
+    }
+}
+
+// Invoke the main function
+main();

@@ -819,7 +819,7 @@ void Compiler::compile_call(const CallExpr &expr) {
     }
   }
   int line = expr.paren.loc.line;
-  emit_byte(OP_CALL, line);
+  emit_byte(expr.is_tail_call ? OP_TAIL_CALL : OP_CALL, line);
   emit_byte(callee_reg, line);
   emit_byte((uint8_t)expr.args.size(), line);
   emit_byte(callee_reg, line);
