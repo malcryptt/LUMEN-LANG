@@ -22,6 +22,9 @@ void register_uuid_lib(VM &vm);
 void register_plot_lib(VM &vm);
 void register_table_lib(VM &vm);
 void register_weakref_lib(VM &vm);
+void register_math_lib(VM &vm);
+void register_simd_lib(VM &vm);
+void register_capability_lib(VM &vm);
 
 void register_forensics_lib(VM &vm);
 void register_steg_lib(VM &vm);
@@ -68,6 +71,9 @@ inline void register_all_stdlib(VM &vm) {
   register_plot_lib(vm);
   register_table_lib(vm);
   register_weakref_lib(vm);
+  register_math_lib(vm);
+  register_simd_lib(vm);
+  register_capability_lib(vm);
 
   register_forensics_lib(vm);
   register_steg_lib(vm);

@@ -13,10 +13,21 @@ namespace lumen {
 
 class VM;
 
+struct TaskGroup {
+  std::atomic<int> pending_tasks{0};
+  std::mutex mutex;
+  std::condition_variable cv;
+
+  void wait() {
+    std::unique_lock<std::mutex> lock(mutex);
+    cv.wait(lock, [this] { return pending_tasks.load() == 0; });
+  }
+};
+
 struct Task {
   ObjClosure *closure;
   std::vector<Value> args;
-  // Continuation or fiber state could go here for suspension
+  TaskGroup *group = nullptr;
 };
 
 class Worker {

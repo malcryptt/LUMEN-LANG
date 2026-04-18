@@ -4,6 +4,7 @@
 #include <string>
 
 namespace lumen {
+namespace stdlib {
 
 Value io_read(int arg_count, Value *args) {
   if (arg_count < 1 || !args[0].is_obj() ||
@@ -36,9 +37,21 @@ Value io_write(int arg_count, Value *args) {
   return BoolValue(true);
 }
 
-void register_io_lib(VM *vm) {
-  vm->register_fn("io_read", io_read);
-  vm->register_fn("io_write", io_write);
+Value io_println(int arg_count, Value *args) {
+  for (int i = 0; i < arg_count; i++) {
+    std::cout << args[i].to_string();
+    if (i < arg_count - 1)
+      std::cout << " ";
+  }
+  std::cout << std::endl;
+  return NilValue();
 }
 
+void register_io_lib(VM &vm) {
+  vm.register_fn("io_read", io_read);
+  vm.register_fn("io_write", io_write);
+  vm.register_fn("io_println", io_println);
+}
+
+} // namespace stdlib
 } // namespace lumen

@@ -138,14 +138,17 @@ CMakeFiles/lumen.dir/src/jit/profiler.cpp.o: \
  /usr/include/c++/15/bits/vector.tcc \
  /home/mal4crypt404/lumen/src/jit/../vm/call_frame.h \
  /home/mal4crypt404/lumen/src/jit/../vm/../compiler/bytecode.h \
- /home/mal4crypt404/lumen/src/jit/../vm/object.h /usr/include/c++/15/map \
+ /home/mal4crypt404/lumen/src/jit/../vm/object.h \
+ /usr/include/c++/15/functional /usr/include/c++/15/bits/std_function.h \
+ /usr/include/c++/15/typeinfo /usr/include/c++/15/array \
+ /usr/include/c++/15/compare /usr/include/c++/15/map \
  /usr/include/c++/15/bits/stl_tree.h /usr/include/c++/15/bits/stl_map.h \
  /usr/include/c++/15/bits/stl_multimap.h /usr/include/c++/15/memory \
  /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
  /usr/include/c++/15/bits/shared_ptr.h \
- /usr/include/c++/15/bits/shared_ptr_base.h /usr/include/c++/15/typeinfo \
+ /usr/include/c++/15/bits/shared_ptr_base.h \
  /usr/include/c++/15/bits/allocated_ptr.h \
  /usr/include/c++/15/ext/atomicity.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/gthr.h \

@@ -5,6 +5,7 @@
 #include <vector>
 
 namespace lumen {
+namespace stdlib {
 
 struct ObjTensor : public Obj {
   std::vector<double> data;
@@ -36,9 +37,10 @@ Value ml_linear_fit(int arg_count, Value *args) {
   return ObjValue(new ObjString(res));
 }
 
-void register_ml_lib(VM *vm) {
-  vm->register_fn("ml_fit", ml_linear_fit);
-  vm->register_fn("ml_tensor", ml_tensor_create);
+void register_ml_lib(VM &vm) {
+  vm.register_fn("ml_fit", ml_linear_fit);
+  vm.register_fn("ml_tensor", ml_tensor_create);
 }
 
+} // namespace stdlib
 } // namespace lumen

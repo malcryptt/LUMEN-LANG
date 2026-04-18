@@ -1,7 +1,7 @@
 // hello_lumen.lm
 // A simple demonstration of Lumen PL features
 
-import { math, crypto } from "std";
+import { math, crypto, capability } from "std";
 
 fn main() {
     // 1. Variable declaration
@@ -19,7 +19,7 @@ fn main() {
     // 4. Output with some formatting
     print("Greeting: " + greeting);
     print("Processed Result: " + process_data(16.5).to_string());
-    print("SHA256 Hash: " + hash);
+    print("SHA256 Hash: " + hash.to_string());
 
     // 5. Capability-based checks (Standard Library logic)
     if (capability.supports("net")) {

@@ -72,6 +72,7 @@ private:
   void resolve_expr(const IsExpr &, const ExprPtr &);
   void resolve_expr(const AwaitExpr &, const ExprPtr &);
   void resolve_expr(const LambdaExpr &, const ExprPtr &);
+  void resolve_expr(const InterpolatedStringExpr &, const ExprPtr &);
 };
 
 } // namespace lumen

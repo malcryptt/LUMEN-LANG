@@ -1,0 +1,13 @@
+// Module Tests
+import { math, crypto, capability } from "std";
+
+print("Math module:");
+print(math.sqrt(25));
+print(math.round(16.8));
+
+print("Crypto module:");
+var h = crypto.sha256("test");
+print(h.to_string());
+
+print("Capability module:");
+print(capability.supports("net"));

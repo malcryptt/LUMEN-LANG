@@ -32,8 +32,13 @@ bool Value::operator==(const Value &other) const {
     return as.boolean == other.as.boolean;
   case ValueType::NUMBER:
     return as.number == other.as.number;
-  case ValueType::OBJ:
-    return as.obj == other.as.obj; // Reference equality for now.
+  case ValueType::OBJ: {
+    if (as.obj->type == ObjType::STRING &&
+        other.as.obj->type == ObjType::STRING) {
+      return as_string(*this)->chars == as_string(other)->chars;
+    }
+    return as.obj == other.as.obj; // Reference equality for others.
+  }
   default:
     return false;
   }
@@ -49,8 +54,14 @@ bool Value::operator<(const Value &other) const {
     return as.boolean < other.as.boolean;
   case ValueType::NUMBER:
     return as.number < other.as.number;
-  case ValueType::OBJ:
+  case ValueType::OBJ: {
+    if (as.obj->type != other.as.obj->type)
+      return as.obj->type < other.as.obj->type;
+    if (as.obj->type == ObjType::STRING) {
+      return as_string(*this)->chars < as_string(other)->chars;
+    }
     return as.obj < other.as.obj;
+  }
   default:
     return false;
   }

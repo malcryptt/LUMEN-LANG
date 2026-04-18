@@ -1,0 +1,17 @@
+// Variable Tests
+var a = 10;
+let b = 20;
+
+print("Initial values:");
+print(a);
+print(b);
+
+a = 30; // var is mutable
+print("Updated a:");
+print(a);
+
+{
+    var c = a + b;
+    print("Nested scope c:");
+    print(c);
+}

@@ -237,6 +237,45 @@ lumen-analyzer/fast:
 .PHONY : lumen-analyzer/fast
 
 #=============================================================================
+# Target rules for targets named lumen-fmt
+
+# Build rule for target.
+lumen-fmt: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lumen-fmt
+.PHONY : lumen-fmt
+
+# fast build rule for target.
+lumen-fmt/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/build
+.PHONY : lumen-fmt/fast
+
+#=============================================================================
+# Target rules for targets named lumen-install
+
+# Build rule for target.
+lumen-install: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lumen-install
+.PHONY : lumen-install
+
+# fast build rule for target.
+lumen-install/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/build
+.PHONY : lumen-install/fast
+
+#=============================================================================
+# Target rules for targets named lumen-docs
+
+# Build rule for target.
+lumen-docs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lumen-docs
+.PHONY : lumen-docs
+
+# fast build rule for target.
+lumen-docs/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/build
+.PHONY : lumen-docs/fast
+
+#=============================================================================
 # Target rules for targets named gmock
 
 # Build rule for target.
@@ -298,6 +337,9 @@ src/analysis/resolver.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/analysis/resolver.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/analysis/resolver.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/analysis/resolver.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/analysis/resolver.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/analysis/resolver.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/analysis/resolver.cpp.o
 .PHONY : src/analysis/resolver.cpp.o
 
 src/analysis/resolver.i: src/analysis/resolver.cpp.i
@@ -310,6 +352,9 @@ src/analysis/resolver.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/analysis/resolver.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/analysis/resolver.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/analysis/resolver.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/analysis/resolver.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/analysis/resolver.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/analysis/resolver.cpp.i
 .PHONY : src/analysis/resolver.cpp.i
 
 src/analysis/resolver.s: src/analysis/resolver.cpp.s
@@ -322,7 +367,55 @@ src/analysis/resolver.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/analysis/resolver.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/analysis/resolver.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/analysis/resolver.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/analysis/resolver.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/analysis/resolver.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/analysis/resolver.cpp.s
 .PHONY : src/analysis/resolver.cpp.s
+
+src/compiler/aot.o: src/compiler/aot.cpp.o
+.PHONY : src/compiler/aot.o
+
+# target to build an object file
+src/compiler/aot.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/aot.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/aot.cpp.o
+.PHONY : src/compiler/aot.cpp.o
+
+src/compiler/aot.i: src/compiler/aot.cpp.i
+.PHONY : src/compiler/aot.i
+
+# target to preprocess a source file
+src/compiler/aot.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/aot.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/aot.cpp.i
+.PHONY : src/compiler/aot.cpp.i
+
+src/compiler/aot.s: src/compiler/aot.cpp.s
+.PHONY : src/compiler/aot.s
+
+# target to generate assembly for a file
+src/compiler/aot.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/aot.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/aot.cpp.s
+.PHONY : src/compiler/aot.cpp.s
 
 src/compiler/compiler.o: src/compiler/compiler.cpp.o
 .PHONY : src/compiler/compiler.o
@@ -334,6 +427,9 @@ src/compiler/compiler.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/compiler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/compiler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/compiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/compiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/compiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/compiler.cpp.o
 .PHONY : src/compiler/compiler.cpp.o
 
 src/compiler/compiler.i: src/compiler/compiler.cpp.i
@@ -346,6 +442,9 @@ src/compiler/compiler.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/compiler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/compiler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/compiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/compiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/compiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/compiler.cpp.i
 .PHONY : src/compiler/compiler.cpp.i
 
 src/compiler/compiler.s: src/compiler/compiler.cpp.s
@@ -358,6 +457,9 @@ src/compiler/compiler.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/compiler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/compiler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/compiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/compiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/compiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/compiler.cpp.s
 .PHONY : src/compiler/compiler.cpp.s
 
 src/compiler/disassembler.o: src/compiler/disassembler.cpp.o
@@ -370,6 +472,9 @@ src/compiler/disassembler.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/disassembler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/disassembler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/disassembler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/disassembler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/disassembler.cpp.o
 .PHONY : src/compiler/disassembler.cpp.o
 
 src/compiler/disassembler.i: src/compiler/disassembler.cpp.i
@@ -382,6 +487,9 @@ src/compiler/disassembler.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/disassembler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/disassembler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/disassembler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/disassembler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/disassembler.cpp.i
 .PHONY : src/compiler/disassembler.cpp.i
 
 src/compiler/disassembler.s: src/compiler/disassembler.cpp.s
@@ -394,6 +502,9 @@ src/compiler/disassembler.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/compiler/disassembler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/compiler/disassembler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/compiler/disassembler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/compiler/disassembler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/compiler/disassembler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/compiler/disassembler.cpp.s
 .PHONY : src/compiler/disassembler.cpp.s
 
 src/embed/lumen.o: src/embed/lumen.cpp.o
@@ -406,6 +517,9 @@ src/embed/lumen.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/embed/lumen.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/embed/lumen.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/embed/lumen.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/embed/lumen.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/embed/lumen.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/embed/lumen.cpp.o
 .PHONY : src/embed/lumen.cpp.o
 
 src/embed/lumen.i: src/embed/lumen.cpp.i
@@ -418,6 +532,9 @@ src/embed/lumen.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/embed/lumen.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/embed/lumen.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/embed/lumen.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/embed/lumen.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/embed/lumen.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/embed/lumen.cpp.i
 .PHONY : src/embed/lumen.cpp.i
 
 src/embed/lumen.s: src/embed/lumen.cpp.s
@@ -430,6 +547,9 @@ src/embed/lumen.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/embed/lumen.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/embed/lumen.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/embed/lumen.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/embed/lumen.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/embed/lumen.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/embed/lumen.cpp.s
 .PHONY : src/embed/lumen.cpp.s
 
 src/jit/code_cache.o: src/jit/code_cache.cpp.o
@@ -442,6 +562,9 @@ src/jit/code_cache.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/code_cache.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/code_cache.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/code_cache.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/code_cache.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/code_cache.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/code_cache.cpp.o
 .PHONY : src/jit/code_cache.cpp.o
 
 src/jit/code_cache.i: src/jit/code_cache.cpp.i
@@ -454,6 +577,9 @@ src/jit/code_cache.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/code_cache.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/code_cache.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/code_cache.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/code_cache.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/code_cache.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/code_cache.cpp.i
 .PHONY : src/jit/code_cache.cpp.i
 
 src/jit/code_cache.s: src/jit/code_cache.cpp.s
@@ -466,6 +592,9 @@ src/jit/code_cache.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/code_cache.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/code_cache.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/code_cache.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/code_cache.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/code_cache.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/code_cache.cpp.s
 .PHONY : src/jit/code_cache.cpp.s
 
 src/jit/codegen_x86.o: src/jit/codegen_x86.cpp.o
@@ -478,6 +607,9 @@ src/jit/codegen_x86.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/codegen_x86.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/codegen_x86.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/codegen_x86.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/codegen_x86.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/codegen_x86.cpp.o
 .PHONY : src/jit/codegen_x86.cpp.o
 
 src/jit/codegen_x86.i: src/jit/codegen_x86.cpp.i
@@ -490,6 +622,9 @@ src/jit/codegen_x86.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/codegen_x86.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/codegen_x86.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/codegen_x86.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/codegen_x86.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/codegen_x86.cpp.i
 .PHONY : src/jit/codegen_x86.cpp.i
 
 src/jit/codegen_x86.s: src/jit/codegen_x86.cpp.s
@@ -502,6 +637,9 @@ src/jit/codegen_x86.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/codegen_x86.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/codegen_x86.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/codegen_x86.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/codegen_x86.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/codegen_x86.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/codegen_x86.cpp.s
 .PHONY : src/jit/codegen_x86.cpp.s
 
 src/jit/guard.o: src/jit/guard.cpp.o
@@ -514,6 +652,9 @@ src/jit/guard.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/guard.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/guard.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/guard.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/guard.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/guard.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/guard.cpp.o
 .PHONY : src/jit/guard.cpp.o
 
 src/jit/guard.i: src/jit/guard.cpp.i
@@ -526,6 +667,9 @@ src/jit/guard.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/guard.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/guard.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/guard.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/guard.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/guard.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/guard.cpp.i
 .PHONY : src/jit/guard.cpp.i
 
 src/jit/guard.s: src/jit/guard.cpp.s
@@ -538,6 +682,9 @@ src/jit/guard.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/guard.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/guard.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/guard.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/guard.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/guard.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/guard.cpp.s
 .PHONY : src/jit/guard.cpp.s
 
 src/jit/ir.o: src/jit/ir.cpp.o
@@ -550,6 +697,9 @@ src/jit/ir.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/ir.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/ir.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/ir.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/ir.cpp.o
 .PHONY : src/jit/ir.cpp.o
 
 src/jit/ir.i: src/jit/ir.cpp.i
@@ -562,6 +712,9 @@ src/jit/ir.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/ir.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/ir.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/ir.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/ir.cpp.i
 .PHONY : src/jit/ir.cpp.i
 
 src/jit/ir.s: src/jit/ir.cpp.s
@@ -574,6 +727,9 @@ src/jit/ir.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/ir.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/ir.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/ir.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/ir.cpp.s
 .PHONY : src/jit/ir.cpp.s
 
 src/jit/ir_builder.o: src/jit/ir_builder.cpp.o
@@ -586,6 +742,9 @@ src/jit/ir_builder.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir_builder.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir_builder.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/ir_builder.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/ir_builder.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/ir_builder.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/ir_builder.cpp.o
 .PHONY : src/jit/ir_builder.cpp.o
 
 src/jit/ir_builder.i: src/jit/ir_builder.cpp.i
@@ -598,6 +757,9 @@ src/jit/ir_builder.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir_builder.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir_builder.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/ir_builder.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/ir_builder.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/ir_builder.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/ir_builder.cpp.i
 .PHONY : src/jit/ir_builder.cpp.i
 
 src/jit/ir_builder.s: src/jit/ir_builder.cpp.s
@@ -610,6 +772,9 @@ src/jit/ir_builder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/ir_builder.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/ir_builder.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/ir_builder.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/ir_builder.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/ir_builder.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/ir_builder.cpp.s
 .PHONY : src/jit/ir_builder.cpp.s
 
 src/jit/optimizer.o: src/jit/optimizer.cpp.o
@@ -622,6 +787,9 @@ src/jit/optimizer.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/optimizer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/optimizer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/optimizer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/optimizer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/optimizer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/optimizer.cpp.o
 .PHONY : src/jit/optimizer.cpp.o
 
 src/jit/optimizer.i: src/jit/optimizer.cpp.i
@@ -634,6 +802,9 @@ src/jit/optimizer.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/optimizer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/optimizer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/optimizer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/optimizer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/optimizer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/optimizer.cpp.i
 .PHONY : src/jit/optimizer.cpp.i
 
 src/jit/optimizer.s: src/jit/optimizer.cpp.s
@@ -646,6 +817,9 @@ src/jit/optimizer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/optimizer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/optimizer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/optimizer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/optimizer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/optimizer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/optimizer.cpp.s
 .PHONY : src/jit/optimizer.cpp.s
 
 src/jit/profiler.o: src/jit/profiler.cpp.o
@@ -658,6 +832,9 @@ src/jit/profiler.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/profiler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/profiler.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/profiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/profiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/profiler.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/profiler.cpp.o
 .PHONY : src/jit/profiler.cpp.o
 
 src/jit/profiler.i: src/jit/profiler.cpp.i
@@ -670,6 +847,9 @@ src/jit/profiler.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/profiler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/profiler.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/profiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/profiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/profiler.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/profiler.cpp.i
 .PHONY : src/jit/profiler.cpp.i
 
 src/jit/profiler.s: src/jit/profiler.cpp.s
@@ -682,6 +862,9 @@ src/jit/profiler.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/profiler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/profiler.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/profiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/profiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/profiler.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/profiler.cpp.s
 .PHONY : src/jit/profiler.cpp.s
 
 src/jit/regalloc.o: src/jit/regalloc.cpp.o
@@ -694,6 +877,9 @@ src/jit/regalloc.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/regalloc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/regalloc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/regalloc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/regalloc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/regalloc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/regalloc.cpp.o
 .PHONY : src/jit/regalloc.cpp.o
 
 src/jit/regalloc.i: src/jit/regalloc.cpp.i
@@ -706,6 +892,9 @@ src/jit/regalloc.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/regalloc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/regalloc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/regalloc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/regalloc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/regalloc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/regalloc.cpp.i
 .PHONY : src/jit/regalloc.cpp.i
 
 src/jit/regalloc.s: src/jit/regalloc.cpp.s
@@ -718,6 +907,9 @@ src/jit/regalloc.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/jit/regalloc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/jit/regalloc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/jit/regalloc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/jit/regalloc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/jit/regalloc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/jit/regalloc.cpp.s
 .PHONY : src/jit/regalloc.cpp.s
 
 src/lang/bytes.o: src/lang/bytes.cpp.o
@@ -730,6 +922,9 @@ src/lang/bytes.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/bytes.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/bytes.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lang/bytes.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lang/bytes.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lang/bytes.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lang/bytes.cpp.o
 .PHONY : src/lang/bytes.cpp.o
 
 src/lang/bytes.i: src/lang/bytes.cpp.i
@@ -742,6 +937,9 @@ src/lang/bytes.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/bytes.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/bytes.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lang/bytes.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lang/bytes.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lang/bytes.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lang/bytes.cpp.i
 .PHONY : src/lang/bytes.cpp.i
 
 src/lang/bytes.s: src/lang/bytes.cpp.s
@@ -754,6 +952,9 @@ src/lang/bytes.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/bytes.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/bytes.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lang/bytes.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lang/bytes.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lang/bytes.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lang/bytes.cpp.s
 .PHONY : src/lang/bytes.cpp.s
 
 src/lang/tail_call.o: src/lang/tail_call.cpp.o
@@ -766,6 +967,9 @@ src/lang/tail_call.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/tail_call.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/tail_call.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lang/tail_call.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lang/tail_call.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lang/tail_call.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lang/tail_call.cpp.o
 .PHONY : src/lang/tail_call.cpp.o
 
 src/lang/tail_call.i: src/lang/tail_call.cpp.i
@@ -778,6 +982,9 @@ src/lang/tail_call.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/tail_call.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/tail_call.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lang/tail_call.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lang/tail_call.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lang/tail_call.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lang/tail_call.cpp.i
 .PHONY : src/lang/tail_call.cpp.i
 
 src/lang/tail_call.s: src/lang/tail_call.cpp.s
@@ -790,6 +997,9 @@ src/lang/tail_call.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lang/tail_call.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lang/tail_call.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lang/tail_call.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lang/tail_call.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lang/tail_call.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lang/tail_call.cpp.s
 .PHONY : src/lang/tail_call.cpp.s
 
 src/lexer/lexer.o: src/lexer/lexer.cpp.o
@@ -802,6 +1012,9 @@ src/lexer/lexer.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/lexer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/lexer.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lexer/lexer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lexer/lexer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lexer/lexer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lexer/lexer.cpp.o
 .PHONY : src/lexer/lexer.cpp.o
 
 src/lexer/lexer.i: src/lexer/lexer.cpp.i
@@ -814,6 +1027,9 @@ src/lexer/lexer.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/lexer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/lexer.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lexer/lexer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lexer/lexer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lexer/lexer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lexer/lexer.cpp.i
 .PHONY : src/lexer/lexer.cpp.i
 
 src/lexer/lexer.s: src/lexer/lexer.cpp.s
@@ -826,6 +1042,9 @@ src/lexer/lexer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/lexer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/lexer.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lexer/lexer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lexer/lexer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lexer/lexer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lexer/lexer.cpp.s
 .PHONY : src/lexer/lexer.cpp.s
 
 src/lexer/token.o: src/lexer/token.cpp.o
@@ -838,6 +1057,9 @@ src/lexer/token.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/token.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/token.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lexer/token.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lexer/token.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lexer/token.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lexer/token.cpp.o
 .PHONY : src/lexer/token.cpp.o
 
 src/lexer/token.i: src/lexer/token.cpp.i
@@ -850,6 +1072,9 @@ src/lexer/token.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/token.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/token.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lexer/token.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lexer/token.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lexer/token.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lexer/token.cpp.i
 .PHONY : src/lexer/token.cpp.i
 
 src/lexer/token.s: src/lexer/token.cpp.s
@@ -862,6 +1087,9 @@ src/lexer/token.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/lexer/token.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/lexer/token.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/lexer/token.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/lexer/token.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/lexer/token.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/lexer/token.cpp.s
 .PHONY : src/lexer/token.cpp.s
 
 src/main.o: src/main.cpp.o
@@ -898,6 +1126,9 @@ src/parser/parser.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/parser/parser.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/parser/parser.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/parser/parser.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/parser/parser.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/parser/parser.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/parser/parser.cpp.o
 .PHONY : src/parser/parser.cpp.o
 
 src/parser/parser.i: src/parser/parser.cpp.i
@@ -910,6 +1141,9 @@ src/parser/parser.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/parser/parser.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/parser/parser.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/parser/parser.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/parser/parser.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/parser/parser.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/parser/parser.cpp.i
 .PHONY : src/parser/parser.cpp.i
 
 src/parser/parser.s: src/parser/parser.cpp.s
@@ -922,6 +1156,9 @@ src/parser/parser.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/parser/parser.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/parser/parser.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/parser/parser.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/parser/parser.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/parser/parser.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/parser/parser.cpp.s
 .PHONY : src/parser/parser.cpp.s
 
 src/stdlib/atexit_lib.o: src/stdlib/atexit_lib.cpp.o
@@ -934,6 +1171,9 @@ src/stdlib/atexit_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/atexit_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/atexit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/atexit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/atexit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/atexit_lib.cpp.o
 .PHONY : src/stdlib/atexit_lib.cpp.o
 
 src/stdlib/atexit_lib.i: src/stdlib/atexit_lib.cpp.i
@@ -946,6 +1186,9 @@ src/stdlib/atexit_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/atexit_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/atexit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/atexit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/atexit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/atexit_lib.cpp.i
 .PHONY : src/stdlib/atexit_lib.cpp.i
 
 src/stdlib/atexit_lib.s: src/stdlib/atexit_lib.cpp.s
@@ -958,6 +1201,9 @@ src/stdlib/atexit_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/atexit_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/atexit_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/atexit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/atexit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/atexit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/atexit_lib.cpp.s
 .PHONY : src/stdlib/atexit_lib.cpp.s
 
 src/stdlib/audit_lib.o: src/stdlib/audit_lib.cpp.o
@@ -970,6 +1216,9 @@ src/stdlib/audit_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/audit_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/audit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/audit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/audit_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/audit_lib.cpp.o
 .PHONY : src/stdlib/audit_lib.cpp.o
 
 src/stdlib/audit_lib.i: src/stdlib/audit_lib.cpp.i
@@ -982,6 +1231,9 @@ src/stdlib/audit_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/audit_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/audit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/audit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/audit_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/audit_lib.cpp.i
 .PHONY : src/stdlib/audit_lib.cpp.i
 
 src/stdlib/audit_lib.s: src/stdlib/audit_lib.cpp.s
@@ -994,6 +1246,9 @@ src/stdlib/audit_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/audit_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/audit_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/audit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/audit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/audit_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/audit_lib.cpp.s
 .PHONY : src/stdlib/audit_lib.cpp.s
 
 src/stdlib/buffer_lib.o: src/stdlib/buffer_lib.cpp.o
@@ -1006,6 +1261,9 @@ src/stdlib/buffer_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/buffer_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/buffer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/buffer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/buffer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/buffer_lib.cpp.o
 .PHONY : src/stdlib/buffer_lib.cpp.o
 
 src/stdlib/buffer_lib.i: src/stdlib/buffer_lib.cpp.i
@@ -1018,6 +1276,9 @@ src/stdlib/buffer_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/buffer_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/buffer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/buffer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/buffer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/buffer_lib.cpp.i
 .PHONY : src/stdlib/buffer_lib.cpp.i
 
 src/stdlib/buffer_lib.s: src/stdlib/buffer_lib.cpp.s
@@ -1030,7 +1291,55 @@ src/stdlib/buffer_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/buffer_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/buffer_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/buffer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/buffer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/buffer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/buffer_lib.cpp.s
 .PHONY : src/stdlib/buffer_lib.cpp.s
+
+src/stdlib/capability_lib.o: src/stdlib/capability_lib.cpp.o
+.PHONY : src/stdlib/capability_lib.o
+
+# target to build an object file
+src/stdlib/capability_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/capability_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/capability_lib.cpp.o
+.PHONY : src/stdlib/capability_lib.cpp.o
+
+src/stdlib/capability_lib.i: src/stdlib/capability_lib.cpp.i
+.PHONY : src/stdlib/capability_lib.i
+
+# target to preprocess a source file
+src/stdlib/capability_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/capability_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/capability_lib.cpp.i
+.PHONY : src/stdlib/capability_lib.cpp.i
+
+src/stdlib/capability_lib.s: src/stdlib/capability_lib.cpp.s
+.PHONY : src/stdlib/capability_lib.s
+
+# target to generate assembly for a file
+src/stdlib/capability_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/capability_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/capability_lib.cpp.s
+.PHONY : src/stdlib/capability_lib.cpp.s
 
 src/stdlib/copy_lib.o: src/stdlib/copy_lib.cpp.o
 .PHONY : src/stdlib/copy_lib.o
@@ -1042,6 +1351,9 @@ src/stdlib/copy_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/copy_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/copy_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/copy_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/copy_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/copy_lib.cpp.o
 .PHONY : src/stdlib/copy_lib.cpp.o
 
 src/stdlib/copy_lib.i: src/stdlib/copy_lib.cpp.i
@@ -1054,6 +1366,9 @@ src/stdlib/copy_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/copy_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/copy_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/copy_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/copy_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/copy_lib.cpp.i
 .PHONY : src/stdlib/copy_lib.cpp.i
 
 src/stdlib/copy_lib.s: src/stdlib/copy_lib.cpp.s
@@ -1066,7 +1381,55 @@ src/stdlib/copy_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/copy_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/copy_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/copy_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/copy_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/copy_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/copy_lib.cpp.s
 .PHONY : src/stdlib/copy_lib.cpp.s
+
+src/stdlib/ffi_lib.o: src/stdlib/ffi_lib.cpp.o
+.PHONY : src/stdlib/ffi_lib.o
+
+# target to build an object file
+src/stdlib/ffi_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ffi_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ffi_lib.cpp.o
+.PHONY : src/stdlib/ffi_lib.cpp.o
+
+src/stdlib/ffi_lib.i: src/stdlib/ffi_lib.cpp.i
+.PHONY : src/stdlib/ffi_lib.i
+
+# target to preprocess a source file
+src/stdlib/ffi_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ffi_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ffi_lib.cpp.i
+.PHONY : src/stdlib/ffi_lib.cpp.i
+
+src/stdlib/ffi_lib.s: src/stdlib/ffi_lib.cpp.s
+.PHONY : src/stdlib/ffi_lib.s
+
+# target to generate assembly for a file
+src/stdlib/ffi_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ffi_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ffi_lib.cpp.s
+.PHONY : src/stdlib/ffi_lib.cpp.s
 
 src/stdlib/forensics_lib.o: src/stdlib/forensics_lib.cpp.o
 .PHONY : src/stdlib/forensics_lib.o
@@ -1078,6 +1441,9 @@ src/stdlib/forensics_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/forensics_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/forensics_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/forensics_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/forensics_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/forensics_lib.cpp.o
 .PHONY : src/stdlib/forensics_lib.cpp.o
 
 src/stdlib/forensics_lib.i: src/stdlib/forensics_lib.cpp.i
@@ -1090,6 +1456,9 @@ src/stdlib/forensics_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/forensics_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/forensics_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/forensics_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/forensics_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/forensics_lib.cpp.i
 .PHONY : src/stdlib/forensics_lib.cpp.i
 
 src/stdlib/forensics_lib.s: src/stdlib/forensics_lib.cpp.s
@@ -1102,6 +1471,9 @@ src/stdlib/forensics_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/forensics_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/forensics_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/forensics_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/forensics_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/forensics_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/forensics_lib.cpp.s
 .PHONY : src/stdlib/forensics_lib.cpp.s
 
 src/stdlib/hash_lib.o: src/stdlib/hash_lib.cpp.o
@@ -1114,6 +1486,9 @@ src/stdlib/hash_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/hash_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/hash_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/hash_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/hash_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/hash_lib.cpp.o
 .PHONY : src/stdlib/hash_lib.cpp.o
 
 src/stdlib/hash_lib.i: src/stdlib/hash_lib.cpp.i
@@ -1126,6 +1501,9 @@ src/stdlib/hash_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/hash_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/hash_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/hash_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/hash_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/hash_lib.cpp.i
 .PHONY : src/stdlib/hash_lib.cpp.i
 
 src/stdlib/hash_lib.s: src/stdlib/hash_lib.cpp.s
@@ -1138,7 +1516,55 @@ src/stdlib/hash_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/hash_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/hash_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/hash_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/hash_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/hash_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/hash_lib.cpp.s
 .PHONY : src/stdlib/hash_lib.cpp.s
+
+src/stdlib/http_lib.o: src/stdlib/http_lib.cpp.o
+.PHONY : src/stdlib/http_lib.o
+
+# target to build an object file
+src/stdlib/http_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/http_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/http_lib.cpp.o
+.PHONY : src/stdlib/http_lib.cpp.o
+
+src/stdlib/http_lib.i: src/stdlib/http_lib.cpp.i
+.PHONY : src/stdlib/http_lib.i
+
+# target to preprocess a source file
+src/stdlib/http_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/http_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/http_lib.cpp.i
+.PHONY : src/stdlib/http_lib.cpp.i
+
+src/stdlib/http_lib.s: src/stdlib/http_lib.cpp.s
+.PHONY : src/stdlib/http_lib.s
+
+# target to generate assembly for a file
+src/stdlib/http_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/http_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/http_lib.cpp.s
+.PHONY : src/stdlib/http_lib.cpp.s
 
 src/stdlib/icmp_lib.o: src/stdlib/icmp_lib.cpp.o
 .PHONY : src/stdlib/icmp_lib.o
@@ -1150,6 +1576,9 @@ src/stdlib/icmp_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/icmp_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/icmp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/icmp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/icmp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/icmp_lib.cpp.o
 .PHONY : src/stdlib/icmp_lib.cpp.o
 
 src/stdlib/icmp_lib.i: src/stdlib/icmp_lib.cpp.i
@@ -1162,6 +1591,9 @@ src/stdlib/icmp_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/icmp_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/icmp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/icmp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/icmp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/icmp_lib.cpp.i
 .PHONY : src/stdlib/icmp_lib.cpp.i
 
 src/stdlib/icmp_lib.s: src/stdlib/icmp_lib.cpp.s
@@ -1174,6 +1606,9 @@ src/stdlib/icmp_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/icmp_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/icmp_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/icmp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/icmp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/icmp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/icmp_lib.cpp.s
 .PHONY : src/stdlib/icmp_lib.cpp.s
 
 src/stdlib/imap_lib.o: src/stdlib/imap_lib.cpp.o
@@ -1186,6 +1621,9 @@ src/stdlib/imap_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/imap_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/imap_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/imap_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/imap_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/imap_lib.cpp.o
 .PHONY : src/stdlib/imap_lib.cpp.o
 
 src/stdlib/imap_lib.i: src/stdlib/imap_lib.cpp.i
@@ -1198,6 +1636,9 @@ src/stdlib/imap_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/imap_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/imap_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/imap_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/imap_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/imap_lib.cpp.i
 .PHONY : src/stdlib/imap_lib.cpp.i
 
 src/stdlib/imap_lib.s: src/stdlib/imap_lib.cpp.s
@@ -1210,6 +1651,9 @@ src/stdlib/imap_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/imap_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/imap_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/imap_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/imap_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/imap_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/imap_lib.cpp.s
 .PHONY : src/stdlib/imap_lib.cpp.s
 
 src/stdlib/inspect_lib.o: src/stdlib/inspect_lib.cpp.o
@@ -1222,6 +1666,9 @@ src/stdlib/inspect_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/inspect_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/inspect_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/inspect_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/inspect_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/inspect_lib.cpp.o
 .PHONY : src/stdlib/inspect_lib.cpp.o
 
 src/stdlib/inspect_lib.i: src/stdlib/inspect_lib.cpp.i
@@ -1234,6 +1681,9 @@ src/stdlib/inspect_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/inspect_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/inspect_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/inspect_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/inspect_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/inspect_lib.cpp.i
 .PHONY : src/stdlib/inspect_lib.cpp.i
 
 src/stdlib/inspect_lib.s: src/stdlib/inspect_lib.cpp.s
@@ -1246,7 +1696,55 @@ src/stdlib/inspect_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/inspect_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/inspect_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/inspect_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/inspect_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/inspect_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/inspect_lib.cpp.s
 .PHONY : src/stdlib/inspect_lib.cpp.s
+
+src/stdlib/io_lib.o: src/stdlib/io_lib.cpp.o
+.PHONY : src/stdlib/io_lib.o
+
+# target to build an object file
+src/stdlib/io_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/io_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/io_lib.cpp.o
+.PHONY : src/stdlib/io_lib.cpp.o
+
+src/stdlib/io_lib.i: src/stdlib/io_lib.cpp.i
+.PHONY : src/stdlib/io_lib.i
+
+# target to preprocess a source file
+src/stdlib/io_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/io_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/io_lib.cpp.i
+.PHONY : src/stdlib/io_lib.cpp.i
+
+src/stdlib/io_lib.s: src/stdlib/io_lib.cpp.s
+.PHONY : src/stdlib/io_lib.s
+
+# target to generate assembly for a file
+src/stdlib/io_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/io_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/io_lib.cpp.s
+.PHONY : src/stdlib/io_lib.cpp.s
 
 src/stdlib/ipc_lib.o: src/stdlib/ipc_lib.cpp.o
 .PHONY : src/stdlib/ipc_lib.o
@@ -1258,6 +1756,9 @@ src/stdlib/ipc_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ipc_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ipc_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ipc_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ipc_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ipc_lib.cpp.o
 .PHONY : src/stdlib/ipc_lib.cpp.o
 
 src/stdlib/ipc_lib.i: src/stdlib/ipc_lib.cpp.i
@@ -1270,6 +1771,9 @@ src/stdlib/ipc_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ipc_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ipc_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ipc_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ipc_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ipc_lib.cpp.i
 .PHONY : src/stdlib/ipc_lib.cpp.i
 
 src/stdlib/ipc_lib.s: src/stdlib/ipc_lib.cpp.s
@@ -1282,7 +1786,100 @@ src/stdlib/ipc_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ipc_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ipc_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ipc_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ipc_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ipc_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ipc_lib.cpp.s
 .PHONY : src/stdlib/ipc_lib.cpp.s
+
+src/stdlib/math.o: src/stdlib/math.cpp.o
+.PHONY : src/stdlib/math.o
+
+# target to build an object file
+src/stdlib/math.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/math.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/math.cpp.o
+.PHONY : src/stdlib/math.cpp.o
+
+src/stdlib/math.i: src/stdlib/math.cpp.i
+.PHONY : src/stdlib/math.i
+
+# target to preprocess a source file
+src/stdlib/math.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/math.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/math.cpp.i
+.PHONY : src/stdlib/math.cpp.i
+
+src/stdlib/math.s: src/stdlib/math.cpp.s
+.PHONY : src/stdlib/math.s
+
+# target to generate assembly for a file
+src/stdlib/math.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/math.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/math.cpp.s
+.PHONY : src/stdlib/math.cpp.s
+
+src/stdlib/ml_lib.o: src/stdlib/ml_lib.cpp.o
+.PHONY : src/stdlib/ml_lib.o
+
+# target to build an object file
+src/stdlib/ml_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ml_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ml_lib.cpp.o
+.PHONY : src/stdlib/ml_lib.cpp.o
+
+src/stdlib/ml_lib.i: src/stdlib/ml_lib.cpp.i
+.PHONY : src/stdlib/ml_lib.i
+
+# target to preprocess a source file
+src/stdlib/ml_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ml_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ml_lib.cpp.i
+.PHONY : src/stdlib/ml_lib.cpp.i
+
+src/stdlib/ml_lib.s: src/stdlib/ml_lib.cpp.s
+.PHONY : src/stdlib/ml_lib.s
+
+# target to generate assembly for a file
+src/stdlib/ml_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ml_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ml_lib.cpp.s
+.PHONY : src/stdlib/ml_lib.cpp.s
 
 src/stdlib/pixel-auth.o: src/stdlib/pixel-auth.cpp.o
 .PHONY : src/stdlib/pixel-auth.o
@@ -1294,6 +1891,9 @@ src/stdlib/pixel-auth.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-auth.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-auth.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-auth.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-auth.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-auth.cpp.o
 .PHONY : src/stdlib/pixel-auth.cpp.o
 
 src/stdlib/pixel-auth.i: src/stdlib/pixel-auth.cpp.i
@@ -1306,6 +1906,9 @@ src/stdlib/pixel-auth.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-auth.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-auth.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-auth.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-auth.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-auth.cpp.i
 .PHONY : src/stdlib/pixel-auth.cpp.i
 
 src/stdlib/pixel-auth.s: src/stdlib/pixel-auth.cpp.s
@@ -1318,6 +1921,9 @@ src/stdlib/pixel-auth.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-auth.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-auth.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-auth.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-auth.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-auth.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-auth.cpp.s
 .PHONY : src/stdlib/pixel-auth.cpp.s
 
 src/stdlib/pixel-cron.o: src/stdlib/pixel-cron.cpp.o
@@ -1330,6 +1936,9 @@ src/stdlib/pixel-cron.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-cron.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-cron.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-cron.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-cron.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-cron.cpp.o
 .PHONY : src/stdlib/pixel-cron.cpp.o
 
 src/stdlib/pixel-cron.i: src/stdlib/pixel-cron.cpp.i
@@ -1342,6 +1951,9 @@ src/stdlib/pixel-cron.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-cron.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-cron.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-cron.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-cron.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-cron.cpp.i
 .PHONY : src/stdlib/pixel-cron.cpp.i
 
 src/stdlib/pixel-cron.s: src/stdlib/pixel-cron.cpp.s
@@ -1354,6 +1966,9 @@ src/stdlib/pixel-cron.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-cron.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-cron.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-cron.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-cron.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-cron.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-cron.cpp.s
 .PHONY : src/stdlib/pixel-cron.cpp.s
 
 src/stdlib/pixel-excel.o: src/stdlib/pixel-excel.cpp.o
@@ -1366,6 +1981,9 @@ src/stdlib/pixel-excel.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-excel.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-excel.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-excel.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-excel.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-excel.cpp.o
 .PHONY : src/stdlib/pixel-excel.cpp.o
 
 src/stdlib/pixel-excel.i: src/stdlib/pixel-excel.cpp.i
@@ -1378,6 +1996,9 @@ src/stdlib/pixel-excel.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-excel.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-excel.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-excel.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-excel.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-excel.cpp.i
 .PHONY : src/stdlib/pixel-excel.cpp.i
 
 src/stdlib/pixel-excel.s: src/stdlib/pixel-excel.cpp.s
@@ -1390,6 +2011,9 @@ src/stdlib/pixel-excel.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-excel.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-excel.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-excel.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-excel.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-excel.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-excel.cpp.s
 .PHONY : src/stdlib/pixel-excel.cpp.s
 
 src/stdlib/pixel-graphql.o: src/stdlib/pixel-graphql.cpp.o
@@ -1402,6 +2026,9 @@ src/stdlib/pixel-graphql.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-graphql.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-graphql.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-graphql.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-graphql.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-graphql.cpp.o
 .PHONY : src/stdlib/pixel-graphql.cpp.o
 
 src/stdlib/pixel-graphql.i: src/stdlib/pixel-graphql.cpp.i
@@ -1414,6 +2041,9 @@ src/stdlib/pixel-graphql.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-graphql.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-graphql.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-graphql.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-graphql.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-graphql.cpp.i
 .PHONY : src/stdlib/pixel-graphql.cpp.i
 
 src/stdlib/pixel-graphql.s: src/stdlib/pixel-graphql.cpp.s
@@ -1426,6 +2056,9 @@ src/stdlib/pixel-graphql.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-graphql.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-graphql.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-graphql.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-graphql.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-graphql.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-graphql.cpp.s
 .PHONY : src/stdlib/pixel-graphql.cpp.s
 
 src/stdlib/pixel-grpc.o: src/stdlib/pixel-grpc.cpp.o
@@ -1438,6 +2071,9 @@ src/stdlib/pixel-grpc.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-grpc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-grpc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-grpc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-grpc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-grpc.cpp.o
 .PHONY : src/stdlib/pixel-grpc.cpp.o
 
 src/stdlib/pixel-grpc.i: src/stdlib/pixel-grpc.cpp.i
@@ -1450,6 +2086,9 @@ src/stdlib/pixel-grpc.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-grpc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-grpc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-grpc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-grpc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-grpc.cpp.i
 .PHONY : src/stdlib/pixel-grpc.cpp.i
 
 src/stdlib/pixel-grpc.s: src/stdlib/pixel-grpc.cpp.s
@@ -1462,6 +2101,9 @@ src/stdlib/pixel-grpc.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-grpc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-grpc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-grpc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-grpc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-grpc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-grpc.cpp.s
 .PHONY : src/stdlib/pixel-grpc.cpp.s
 
 src/stdlib/pixel-i18n.o: src/stdlib/pixel-i18n.cpp.o
@@ -1474,6 +2116,9 @@ src/stdlib/pixel-i18n.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-i18n.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-i18n.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-i18n.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-i18n.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-i18n.cpp.o
 .PHONY : src/stdlib/pixel-i18n.cpp.o
 
 src/stdlib/pixel-i18n.i: src/stdlib/pixel-i18n.cpp.i
@@ -1486,6 +2131,9 @@ src/stdlib/pixel-i18n.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-i18n.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-i18n.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-i18n.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-i18n.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-i18n.cpp.i
 .PHONY : src/stdlib/pixel-i18n.cpp.i
 
 src/stdlib/pixel-i18n.s: src/stdlib/pixel-i18n.cpp.s
@@ -1498,6 +2146,9 @@ src/stdlib/pixel-i18n.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-i18n.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-i18n.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-i18n.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-i18n.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-i18n.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-i18n.cpp.s
 .PHONY : src/stdlib/pixel-i18n.cpp.s
 
 src/stdlib/pixel-kafka.o: src/stdlib/pixel-kafka.cpp.o
@@ -1510,6 +2161,9 @@ src/stdlib/pixel-kafka.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-kafka.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-kafka.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-kafka.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-kafka.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-kafka.cpp.o
 .PHONY : src/stdlib/pixel-kafka.cpp.o
 
 src/stdlib/pixel-kafka.i: src/stdlib/pixel-kafka.cpp.i
@@ -1522,6 +2176,9 @@ src/stdlib/pixel-kafka.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-kafka.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-kafka.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-kafka.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-kafka.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-kafka.cpp.i
 .PHONY : src/stdlib/pixel-kafka.cpp.i
 
 src/stdlib/pixel-kafka.s: src/stdlib/pixel-kafka.cpp.s
@@ -1534,6 +2191,9 @@ src/stdlib/pixel-kafka.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-kafka.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-kafka.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-kafka.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-kafka.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-kafka.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-kafka.cpp.s
 .PHONY : src/stdlib/pixel-kafka.cpp.s
 
 src/stdlib/pixel-mail.o: src/stdlib/pixel-mail.cpp.o
@@ -1546,6 +2206,9 @@ src/stdlib/pixel-mail.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-mail.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-mail.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-mail.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-mail.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-mail.cpp.o
 .PHONY : src/stdlib/pixel-mail.cpp.o
 
 src/stdlib/pixel-mail.i: src/stdlib/pixel-mail.cpp.i
@@ -1558,6 +2221,9 @@ src/stdlib/pixel-mail.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-mail.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-mail.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-mail.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-mail.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-mail.cpp.i
 .PHONY : src/stdlib/pixel-mail.cpp.i
 
 src/stdlib/pixel-mail.s: src/stdlib/pixel-mail.cpp.s
@@ -1570,6 +2236,9 @@ src/stdlib/pixel-mail.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-mail.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-mail.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-mail.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-mail.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-mail.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-mail.cpp.s
 .PHONY : src/stdlib/pixel-mail.cpp.s
 
 src/stdlib/pixel-metrics.o: src/stdlib/pixel-metrics.cpp.o
@@ -1582,6 +2251,9 @@ src/stdlib/pixel-metrics.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-metrics.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-metrics.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-metrics.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-metrics.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-metrics.cpp.o
 .PHONY : src/stdlib/pixel-metrics.cpp.o
 
 src/stdlib/pixel-metrics.i: src/stdlib/pixel-metrics.cpp.i
@@ -1594,6 +2266,9 @@ src/stdlib/pixel-metrics.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-metrics.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-metrics.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-metrics.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-metrics.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-metrics.cpp.i
 .PHONY : src/stdlib/pixel-metrics.cpp.i
 
 src/stdlib/pixel-metrics.s: src/stdlib/pixel-metrics.cpp.s
@@ -1606,6 +2281,9 @@ src/stdlib/pixel-metrics.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-metrics.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-metrics.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-metrics.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-metrics.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-metrics.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-metrics.cpp.s
 .PHONY : src/stdlib/pixel-metrics.cpp.s
 
 src/stdlib/pixel-pdf.o: src/stdlib/pixel-pdf.cpp.o
@@ -1618,6 +2296,9 @@ src/stdlib/pixel-pdf.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-pdf.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-pdf.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-pdf.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-pdf.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-pdf.cpp.o
 .PHONY : src/stdlib/pixel-pdf.cpp.o
 
 src/stdlib/pixel-pdf.i: src/stdlib/pixel-pdf.cpp.i
@@ -1630,6 +2311,9 @@ src/stdlib/pixel-pdf.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-pdf.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-pdf.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-pdf.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-pdf.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-pdf.cpp.i
 .PHONY : src/stdlib/pixel-pdf.cpp.i
 
 src/stdlib/pixel-pdf.s: src/stdlib/pixel-pdf.cpp.s
@@ -1642,6 +2326,9 @@ src/stdlib/pixel-pdf.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-pdf.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-pdf.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-pdf.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-pdf.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-pdf.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-pdf.cpp.s
 .PHONY : src/stdlib/pixel-pdf.cpp.s
 
 src/stdlib/pixel-redis.o: src/stdlib/pixel-redis.cpp.o
@@ -1654,6 +2341,9 @@ src/stdlib/pixel-redis.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-redis.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-redis.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-redis.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-redis.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-redis.cpp.o
 .PHONY : src/stdlib/pixel-redis.cpp.o
 
 src/stdlib/pixel-redis.i: src/stdlib/pixel-redis.cpp.i
@@ -1666,6 +2356,9 @@ src/stdlib/pixel-redis.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-redis.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-redis.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-redis.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-redis.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-redis.cpp.i
 .PHONY : src/stdlib/pixel-redis.cpp.i
 
 src/stdlib/pixel-redis.s: src/stdlib/pixel-redis.cpp.s
@@ -1678,6 +2371,9 @@ src/stdlib/pixel-redis.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-redis.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-redis.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-redis.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-redis.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-redis.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-redis.cpp.s
 .PHONY : src/stdlib/pixel-redis.cpp.s
 
 src/stdlib/pixel-s3.o: src/stdlib/pixel-s3.cpp.o
@@ -1690,6 +2386,9 @@ src/stdlib/pixel-s3.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-s3.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-s3.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-s3.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-s3.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-s3.cpp.o
 .PHONY : src/stdlib/pixel-s3.cpp.o
 
 src/stdlib/pixel-s3.i: src/stdlib/pixel-s3.cpp.i
@@ -1702,6 +2401,9 @@ src/stdlib/pixel-s3.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-s3.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-s3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-s3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-s3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-s3.cpp.i
 .PHONY : src/stdlib/pixel-s3.cpp.i
 
 src/stdlib/pixel-s3.s: src/stdlib/pixel-s3.cpp.s
@@ -1714,6 +2416,9 @@ src/stdlib/pixel-s3.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-s3.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-s3.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-s3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-s3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-s3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-s3.cpp.s
 .PHONY : src/stdlib/pixel-s3.cpp.s
 
 src/stdlib/pixel-ssh.o: src/stdlib/pixel-ssh.cpp.o
@@ -1726,6 +2431,9 @@ src/stdlib/pixel-ssh.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-ssh.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-ssh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-ssh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-ssh.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-ssh.cpp.o
 .PHONY : src/stdlib/pixel-ssh.cpp.o
 
 src/stdlib/pixel-ssh.i: src/stdlib/pixel-ssh.cpp.i
@@ -1738,6 +2446,9 @@ src/stdlib/pixel-ssh.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-ssh.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-ssh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-ssh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-ssh.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-ssh.cpp.i
 .PHONY : src/stdlib/pixel-ssh.cpp.i
 
 src/stdlib/pixel-ssh.s: src/stdlib/pixel-ssh.cpp.s
@@ -1750,6 +2461,9 @@ src/stdlib/pixel-ssh.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/pixel-ssh.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/pixel-ssh.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/pixel-ssh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/pixel-ssh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/pixel-ssh.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/pixel-ssh.cpp.s
 .PHONY : src/stdlib/pixel-ssh.cpp.s
 
 src/stdlib/plot_lib.o: src/stdlib/plot_lib.cpp.o
@@ -1762,6 +2476,9 @@ src/stdlib/plot_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/plot_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/plot_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/plot_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/plot_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/plot_lib.cpp.o
 .PHONY : src/stdlib/plot_lib.cpp.o
 
 src/stdlib/plot_lib.i: src/stdlib/plot_lib.cpp.i
@@ -1774,6 +2491,9 @@ src/stdlib/plot_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/plot_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/plot_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/plot_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/plot_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/plot_lib.cpp.i
 .PHONY : src/stdlib/plot_lib.cpp.i
 
 src/stdlib/plot_lib.s: src/stdlib/plot_lib.cpp.s
@@ -1786,6 +2506,9 @@ src/stdlib/plot_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/plot_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/plot_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/plot_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/plot_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/plot_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/plot_lib.cpp.s
 .PHONY : src/stdlib/plot_lib.cpp.s
 
 src/stdlib/sandbox_lib.o: src/stdlib/sandbox_lib.cpp.o
@@ -1798,6 +2521,9 @@ src/stdlib/sandbox_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sandbox_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/sandbox_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/sandbox_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/sandbox_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/sandbox_lib.cpp.o
 .PHONY : src/stdlib/sandbox_lib.cpp.o
 
 src/stdlib/sandbox_lib.i: src/stdlib/sandbox_lib.cpp.i
@@ -1810,6 +2536,9 @@ src/stdlib/sandbox_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sandbox_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/sandbox_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/sandbox_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/sandbox_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/sandbox_lib.cpp.i
 .PHONY : src/stdlib/sandbox_lib.cpp.i
 
 src/stdlib/sandbox_lib.s: src/stdlib/sandbox_lib.cpp.s
@@ -1822,6 +2551,9 @@ src/stdlib/sandbox_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sandbox_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sandbox_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/sandbox_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/sandbox_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/sandbox_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/sandbox_lib.cpp.s
 .PHONY : src/stdlib/sandbox_lib.cpp.s
 
 src/stdlib/serialize_lib.o: src/stdlib/serialize_lib.cpp.o
@@ -1834,6 +2566,9 @@ src/stdlib/serialize_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/serialize_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/serialize_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/serialize_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/serialize_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/serialize_lib.cpp.o
 .PHONY : src/stdlib/serialize_lib.cpp.o
 
 src/stdlib/serialize_lib.i: src/stdlib/serialize_lib.cpp.i
@@ -1846,6 +2581,9 @@ src/stdlib/serialize_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/serialize_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/serialize_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/serialize_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/serialize_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/serialize_lib.cpp.i
 .PHONY : src/stdlib/serialize_lib.cpp.i
 
 src/stdlib/serialize_lib.s: src/stdlib/serialize_lib.cpp.s
@@ -1858,6 +2596,9 @@ src/stdlib/serialize_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/serialize_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/serialize_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/serialize_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/serialize_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/serialize_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/serialize_lib.cpp.s
 .PHONY : src/stdlib/serialize_lib.cpp.s
 
 src/stdlib/signal_lib.o: src/stdlib/signal_lib.cpp.o
@@ -1870,6 +2611,9 @@ src/stdlib/signal_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/signal_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/signal_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/signal_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/signal_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/signal_lib.cpp.o
 .PHONY : src/stdlib/signal_lib.cpp.o
 
 src/stdlib/signal_lib.i: src/stdlib/signal_lib.cpp.i
@@ -1882,6 +2626,9 @@ src/stdlib/signal_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/signal_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/signal_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/signal_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/signal_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/signal_lib.cpp.i
 .PHONY : src/stdlib/signal_lib.cpp.i
 
 src/stdlib/signal_lib.s: src/stdlib/signal_lib.cpp.s
@@ -1894,7 +2641,55 @@ src/stdlib/signal_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/signal_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/signal_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/signal_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/signal_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/signal_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/signal_lib.cpp.s
 .PHONY : src/stdlib/signal_lib.cpp.s
+
+src/stdlib/simd_lib.o: src/stdlib/simd_lib.cpp.o
+.PHONY : src/stdlib/simd_lib.o
+
+# target to build an object file
+src/stdlib/simd_lib.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/simd_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/simd_lib.cpp.o
+.PHONY : src/stdlib/simd_lib.cpp.o
+
+src/stdlib/simd_lib.i: src/stdlib/simd_lib.cpp.i
+.PHONY : src/stdlib/simd_lib.i
+
+# target to preprocess a source file
+src/stdlib/simd_lib.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/simd_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/simd_lib.cpp.i
+.PHONY : src/stdlib/simd_lib.cpp.i
+
+src/stdlib/simd_lib.s: src/stdlib/simd_lib.cpp.s
+.PHONY : src/stdlib/simd_lib.s
+
+# target to generate assembly for a file
+src/stdlib/simd_lib.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/simd_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/simd_lib.cpp.s
+.PHONY : src/stdlib/simd_lib.cpp.s
 
 src/stdlib/smtp_lib.o: src/stdlib/smtp_lib.cpp.o
 .PHONY : src/stdlib/smtp_lib.o
@@ -1906,6 +2701,9 @@ src/stdlib/smtp_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/smtp_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/smtp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/smtp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/smtp_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/smtp_lib.cpp.o
 .PHONY : src/stdlib/smtp_lib.cpp.o
 
 src/stdlib/smtp_lib.i: src/stdlib/smtp_lib.cpp.i
@@ -1918,6 +2716,9 @@ src/stdlib/smtp_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/smtp_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/smtp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/smtp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/smtp_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/smtp_lib.cpp.i
 .PHONY : src/stdlib/smtp_lib.cpp.i
 
 src/stdlib/smtp_lib.s: src/stdlib/smtp_lib.cpp.s
@@ -1930,6 +2731,9 @@ src/stdlib/smtp_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/smtp_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/smtp_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/smtp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/smtp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/smtp_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/smtp_lib.cpp.s
 .PHONY : src/stdlib/smtp_lib.cpp.s
 
 src/stdlib/ssh_lib.o: src/stdlib/ssh_lib.cpp.o
@@ -1942,6 +2746,9 @@ src/stdlib/ssh_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ssh_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ssh_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ssh_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ssh_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ssh_lib.cpp.o
 .PHONY : src/stdlib/ssh_lib.cpp.o
 
 src/stdlib/ssh_lib.i: src/stdlib/ssh_lib.cpp.i
@@ -1954,6 +2761,9 @@ src/stdlib/ssh_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ssh_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ssh_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ssh_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ssh_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ssh_lib.cpp.i
 .PHONY : src/stdlib/ssh_lib.cpp.i
 
 src/stdlib/ssh_lib.s: src/stdlib/ssh_lib.cpp.s
@@ -1966,6 +2776,9 @@ src/stdlib/ssh_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/ssh_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/ssh_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/ssh_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/ssh_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/ssh_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/ssh_lib.cpp.s
 .PHONY : src/stdlib/ssh_lib.cpp.s
 
 src/stdlib/steg_lib.o: src/stdlib/steg_lib.cpp.o
@@ -1978,6 +2791,9 @@ src/stdlib/steg_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/steg_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/steg_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/steg_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/steg_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/steg_lib.cpp.o
 .PHONY : src/stdlib/steg_lib.cpp.o
 
 src/stdlib/steg_lib.i: src/stdlib/steg_lib.cpp.i
@@ -1990,6 +2806,9 @@ src/stdlib/steg_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/steg_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/steg_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/steg_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/steg_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/steg_lib.cpp.i
 .PHONY : src/stdlib/steg_lib.cpp.i
 
 src/stdlib/steg_lib.s: src/stdlib/steg_lib.cpp.s
@@ -2002,6 +2821,9 @@ src/stdlib/steg_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/steg_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/steg_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/steg_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/steg_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/steg_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/steg_lib.cpp.s
 .PHONY : src/stdlib/steg_lib.cpp.s
 
 src/stdlib/struct_lib.o: src/stdlib/struct_lib.cpp.o
@@ -2014,6 +2836,9 @@ src/stdlib/struct_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/struct_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/struct_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/struct_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/struct_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/struct_lib.cpp.o
 .PHONY : src/stdlib/struct_lib.cpp.o
 
 src/stdlib/struct_lib.i: src/stdlib/struct_lib.cpp.i
@@ -2026,6 +2851,9 @@ src/stdlib/struct_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/struct_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/struct_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/struct_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/struct_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/struct_lib.cpp.i
 .PHONY : src/stdlib/struct_lib.cpp.i
 
 src/stdlib/struct_lib.s: src/stdlib/struct_lib.cpp.s
@@ -2038,6 +2866,9 @@ src/stdlib/struct_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/struct_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/struct_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/struct_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/struct_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/struct_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/struct_lib.cpp.s
 .PHONY : src/stdlib/struct_lib.cpp.s
 
 src/stdlib/sys_lib.o: src/stdlib/sys_lib.cpp.o
@@ -2050,6 +2881,9 @@ src/stdlib/sys_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sys_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/sys_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/sys_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/sys_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/sys_lib.cpp.o
 .PHONY : src/stdlib/sys_lib.cpp.o
 
 src/stdlib/sys_lib.i: src/stdlib/sys_lib.cpp.i
@@ -2062,6 +2896,9 @@ src/stdlib/sys_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sys_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/sys_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/sys_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/sys_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/sys_lib.cpp.i
 .PHONY : src/stdlib/sys_lib.cpp.i
 
 src/stdlib/sys_lib.s: src/stdlib/sys_lib.cpp.s
@@ -2074,6 +2911,9 @@ src/stdlib/sys_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/sys_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/sys_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/sys_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/sys_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/sys_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/sys_lib.cpp.s
 .PHONY : src/stdlib/sys_lib.cpp.s
 
 src/stdlib/table_lib.o: src/stdlib/table_lib.cpp.o
@@ -2086,6 +2926,9 @@ src/stdlib/table_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/table_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/table_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/table_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/table_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/table_lib.cpp.o
 .PHONY : src/stdlib/table_lib.cpp.o
 
 src/stdlib/table_lib.i: src/stdlib/table_lib.cpp.i
@@ -2098,6 +2941,9 @@ src/stdlib/table_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/table_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/table_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/table_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/table_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/table_lib.cpp.i
 .PHONY : src/stdlib/table_lib.cpp.i
 
 src/stdlib/table_lib.s: src/stdlib/table_lib.cpp.s
@@ -2110,6 +2956,9 @@ src/stdlib/table_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/table_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/table_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/table_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/table_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/table_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/table_lib.cpp.s
 .PHONY : src/stdlib/table_lib.cpp.s
 
 src/stdlib/template_lib.o: src/stdlib/template_lib.cpp.o
@@ -2122,6 +2971,9 @@ src/stdlib/template_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/template_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/template_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/template_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/template_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/template_lib.cpp.o
 .PHONY : src/stdlib/template_lib.cpp.o
 
 src/stdlib/template_lib.i: src/stdlib/template_lib.cpp.i
@@ -2134,6 +2986,9 @@ src/stdlib/template_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/template_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/template_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/template_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/template_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/template_lib.cpp.i
 .PHONY : src/stdlib/template_lib.cpp.i
 
 src/stdlib/template_lib.s: src/stdlib/template_lib.cpp.s
@@ -2146,6 +3001,9 @@ src/stdlib/template_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/template_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/template_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/template_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/template_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/template_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/template_lib.cpp.s
 .PHONY : src/stdlib/template_lib.cpp.s
 
 src/stdlib/timer_lib.o: src/stdlib/timer_lib.cpp.o
@@ -2158,6 +3016,9 @@ src/stdlib/timer_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/timer_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/timer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/timer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/timer_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/timer_lib.cpp.o
 .PHONY : src/stdlib/timer_lib.cpp.o
 
 src/stdlib/timer_lib.i: src/stdlib/timer_lib.cpp.i
@@ -2170,6 +3031,9 @@ src/stdlib/timer_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/timer_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/timer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/timer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/timer_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/timer_lib.cpp.i
 .PHONY : src/stdlib/timer_lib.cpp.i
 
 src/stdlib/timer_lib.s: src/stdlib/timer_lib.cpp.s
@@ -2182,6 +3046,9 @@ src/stdlib/timer_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/timer_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/timer_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/timer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/timer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/timer_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/timer_lib.cpp.s
 .PHONY : src/stdlib/timer_lib.cpp.s
 
 src/stdlib/traceback_lib.o: src/stdlib/traceback_lib.cpp.o
@@ -2194,6 +3061,9 @@ src/stdlib/traceback_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/traceback_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/traceback_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/traceback_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/traceback_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/traceback_lib.cpp.o
 .PHONY : src/stdlib/traceback_lib.cpp.o
 
 src/stdlib/traceback_lib.i: src/stdlib/traceback_lib.cpp.i
@@ -2206,6 +3076,9 @@ src/stdlib/traceback_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/traceback_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/traceback_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/traceback_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/traceback_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/traceback_lib.cpp.i
 .PHONY : src/stdlib/traceback_lib.cpp.i
 
 src/stdlib/traceback_lib.s: src/stdlib/traceback_lib.cpp.s
@@ -2218,6 +3091,9 @@ src/stdlib/traceback_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/traceback_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/traceback_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/traceback_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/traceback_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/traceback_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/traceback_lib.cpp.s
 .PHONY : src/stdlib/traceback_lib.cpp.s
 
 src/stdlib/uuid_lib.o: src/stdlib/uuid_lib.cpp.o
@@ -2230,6 +3106,9 @@ src/stdlib/uuid_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/uuid_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/uuid_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/uuid_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/uuid_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/uuid_lib.cpp.o
 .PHONY : src/stdlib/uuid_lib.cpp.o
 
 src/stdlib/uuid_lib.i: src/stdlib/uuid_lib.cpp.i
@@ -2242,6 +3121,9 @@ src/stdlib/uuid_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/uuid_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/uuid_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/uuid_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/uuid_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/uuid_lib.cpp.i
 .PHONY : src/stdlib/uuid_lib.cpp.i
 
 src/stdlib/uuid_lib.s: src/stdlib/uuid_lib.cpp.s
@@ -2254,6 +3136,9 @@ src/stdlib/uuid_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/uuid_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/uuid_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/uuid_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/uuid_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/uuid_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/uuid_lib.cpp.s
 .PHONY : src/stdlib/uuid_lib.cpp.s
 
 src/stdlib/warnings_lib.o: src/stdlib/warnings_lib.cpp.o
@@ -2266,6 +3151,9 @@ src/stdlib/warnings_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/warnings_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/warnings_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/warnings_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/warnings_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/warnings_lib.cpp.o
 .PHONY : src/stdlib/warnings_lib.cpp.o
 
 src/stdlib/warnings_lib.i: src/stdlib/warnings_lib.cpp.i
@@ -2278,6 +3166,9 @@ src/stdlib/warnings_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/warnings_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/warnings_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/warnings_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/warnings_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/warnings_lib.cpp.i
 .PHONY : src/stdlib/warnings_lib.cpp.i
 
 src/stdlib/warnings_lib.s: src/stdlib/warnings_lib.cpp.s
@@ -2290,6 +3181,9 @@ src/stdlib/warnings_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/warnings_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/warnings_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/warnings_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/warnings_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/warnings_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/warnings_lib.cpp.s
 .PHONY : src/stdlib/warnings_lib.cpp.s
 
 src/stdlib/weakref_lib.o: src/stdlib/weakref_lib.cpp.o
@@ -2302,6 +3196,9 @@ src/stdlib/weakref_lib.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/weakref_lib.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/weakref_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/weakref_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/weakref_lib.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/weakref_lib.cpp.o
 .PHONY : src/stdlib/weakref_lib.cpp.o
 
 src/stdlib/weakref_lib.i: src/stdlib/weakref_lib.cpp.i
@@ -2314,6 +3211,9 @@ src/stdlib/weakref_lib.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/weakref_lib.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/weakref_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/weakref_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/weakref_lib.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/weakref_lib.cpp.i
 .PHONY : src/stdlib/weakref_lib.cpp.i
 
 src/stdlib/weakref_lib.s: src/stdlib/weakref_lib.cpp.s
@@ -2326,6 +3226,9 @@ src/stdlib/weakref_lib.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/stdlib/weakref_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/stdlib/weakref_lib.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/stdlib/weakref_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/stdlib/weakref_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/stdlib/weakref_lib.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/stdlib/weakref_lib.cpp.s
 .PHONY : src/stdlib/weakref_lib.cpp.s
 
 src/vm/gc.o: src/vm/gc.cpp.o
@@ -2338,6 +3241,9 @@ src/vm/gc.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/gc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/gc.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/gc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/gc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/gc.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/gc.cpp.o
 .PHONY : src/vm/gc.cpp.o
 
 src/vm/gc.i: src/vm/gc.cpp.i
@@ -2350,6 +3256,9 @@ src/vm/gc.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/gc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/gc.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/gc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/gc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/gc.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/gc.cpp.i
 .PHONY : src/vm/gc.cpp.i
 
 src/vm/gc.s: src/vm/gc.cpp.s
@@ -2362,6 +3271,9 @@ src/vm/gc.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/gc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/gc.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/gc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/gc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/gc.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/gc.cpp.s
 .PHONY : src/vm/gc.cpp.s
 
 src/vm/value.o: src/vm/value.cpp.o
@@ -2374,6 +3286,9 @@ src/vm/value.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/value.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/value.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/value.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/value.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/value.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/value.cpp.o
 .PHONY : src/vm/value.cpp.o
 
 src/vm/value.i: src/vm/value.cpp.i
@@ -2386,6 +3301,9 @@ src/vm/value.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/value.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/value.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/value.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/value.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/value.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/value.cpp.i
 .PHONY : src/vm/value.cpp.i
 
 src/vm/value.s: src/vm/value.cpp.s
@@ -2398,6 +3316,9 @@ src/vm/value.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/value.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/value.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/value.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/value.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/value.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/value.cpp.s
 .PHONY : src/vm/value.cpp.s
 
 src/vm/vm.o: src/vm/vm.cpp.o
@@ -2410,6 +3331,9 @@ src/vm/vm.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/vm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/vm.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/vm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/vm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/vm.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/vm.cpp.o
 .PHONY : src/vm/vm.cpp.o
 
 src/vm/vm.i: src/vm/vm.cpp.i
@@ -2422,6 +3346,9 @@ src/vm/vm.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/vm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/vm.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/vm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/vm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/vm.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/vm.cpp.i
 .PHONY : src/vm/vm.cpp.i
 
 src/vm/vm.s: src/vm/vm.cpp.s
@@ -2434,6 +3361,9 @@ src/vm/vm.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/src/vm/vm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/src/vm/vm.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/src/vm/vm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/src/vm/vm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/src/vm/vm.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/src/vm/vm.cpp.s
 .PHONY : src/vm/vm.cpp.s
 
 tests/conformance/conformance.o: tests/conformance/conformance.cpp.o
@@ -2508,6 +3438,54 @@ tests/test_parser.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/tests/test_parser.cpp.s
 .PHONY : tests/test_parser.cpp.s
 
+tools/docs/lumen-docs.o: tools/docs/lumen-docs.cpp.o
+.PHONY : tools/docs/lumen-docs.o
+
+# target to build an object file
+tools/docs/lumen-docs.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/tools/docs/lumen-docs.cpp.o
+.PHONY : tools/docs/lumen-docs.cpp.o
+
+tools/docs/lumen-docs.i: tools/docs/lumen-docs.cpp.i
+.PHONY : tools/docs/lumen-docs.i
+
+# target to preprocess a source file
+tools/docs/lumen-docs.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/tools/docs/lumen-docs.cpp.i
+.PHONY : tools/docs/lumen-docs.cpp.i
+
+tools/docs/lumen-docs.s: tools/docs/lumen-docs.cpp.s
+.PHONY : tools/docs/lumen-docs.s
+
+# target to generate assembly for a file
+tools/docs/lumen-docs.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/tools/docs/lumen-docs.cpp.s
+.PHONY : tools/docs/lumen-docs.cpp.s
+
+tools/fmt/lumen-fmt.o: tools/fmt/lumen-fmt.cpp.o
+.PHONY : tools/fmt/lumen-fmt.o
+
+# target to build an object file
+tools/fmt/lumen-fmt.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/tools/fmt/lumen-fmt.cpp.o
+.PHONY : tools/fmt/lumen-fmt.cpp.o
+
+tools/fmt/lumen-fmt.i: tools/fmt/lumen-fmt.cpp.i
+.PHONY : tools/fmt/lumen-fmt.i
+
+# target to preprocess a source file
+tools/fmt/lumen-fmt.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/tools/fmt/lumen-fmt.cpp.i
+.PHONY : tools/fmt/lumen-fmt.cpp.i
+
+tools/fmt/lumen-fmt.s: tools/fmt/lumen-fmt.cpp.s
+.PHONY : tools/fmt/lumen-fmt.s
+
+# target to generate assembly for a file
+tools/fmt/lumen-fmt.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/tools/fmt/lumen-fmt.cpp.s
+.PHONY : tools/fmt/lumen-fmt.cpp.s
+
 tools/lsp/lumen-analyzer.o: tools/lsp/lumen-analyzer.cpp.o
 .PHONY : tools/lsp/lumen-analyzer.o
 
@@ -2532,6 +3510,30 @@ tools/lsp/lumen-analyzer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/tools/lsp/lumen-analyzer.cpp.s
 .PHONY : tools/lsp/lumen-analyzer.cpp.s
 
+tools/pkg/lumen-install.o: tools/pkg/lumen-install.cpp.o
+.PHONY : tools/pkg/lumen-install.o
+
+# target to build an object file
+tools/pkg/lumen-install.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/tools/pkg/lumen-install.cpp.o
+.PHONY : tools/pkg/lumen-install.cpp.o
+
+tools/pkg/lumen-install.i: tools/pkg/lumen-install.cpp.i
+.PHONY : tools/pkg/lumen-install.i
+
+# target to preprocess a source file
+tools/pkg/lumen-install.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/tools/pkg/lumen-install.cpp.i
+.PHONY : tools/pkg/lumen-install.cpp.i
+
+tools/pkg/lumen-install.s: tools/pkg/lumen-install.cpp.s
+.PHONY : tools/pkg/lumen-install.s
+
+# target to generate assembly for a file
+tools/pkg/lumen-install.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/tools/pkg/lumen-install.cpp.s
+.PHONY : tools/pkg/lumen-install.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -2551,12 +3553,18 @@ help:
 	@echo "... gtest_main"
 	@echo "... lumen"
 	@echo "... lumen-analyzer"
+	@echo "... lumen-docs"
+	@echo "... lumen-fmt"
+	@echo "... lumen-install"
 	@echo "... test_conformance"
 	@echo "... test_lexer"
 	@echo "... test_parser"
 	@echo "... src/analysis/resolver.o"
 	@echo "... src/analysis/resolver.i"
 	@echo "... src/analysis/resolver.s"
+	@echo "... src/compiler/aot.o"
+	@echo "... src/compiler/aot.i"
+	@echo "... src/compiler/aot.s"
 	@echo "... src/compiler/compiler.o"
 	@echo "... src/compiler/compiler.i"
 	@echo "... src/compiler/compiler.s"
@@ -2617,15 +3625,24 @@ help:
 	@echo "... src/stdlib/buffer_lib.o"
 	@echo "... src/stdlib/buffer_lib.i"
 	@echo "... src/stdlib/buffer_lib.s"
+	@echo "... src/stdlib/capability_lib.o"
+	@echo "... src/stdlib/capability_lib.i"
+	@echo "... src/stdlib/capability_lib.s"
 	@echo "... src/stdlib/copy_lib.o"
 	@echo "... src/stdlib/copy_lib.i"
 	@echo "... src/stdlib/copy_lib.s"
+	@echo "... src/stdlib/ffi_lib.o"
+	@echo "... src/stdlib/ffi_lib.i"
+	@echo "... src/stdlib/ffi_lib.s"
 	@echo "... src/stdlib/forensics_lib.o"
 	@echo "... src/stdlib/forensics_lib.i"
 	@echo "... src/stdlib/forensics_lib.s"
 	@echo "... src/stdlib/hash_lib.o"
 	@echo "... src/stdlib/hash_lib.i"
 	@echo "... src/stdlib/hash_lib.s"
+	@echo "... src/stdlib/http_lib.o"
+	@echo "... src/stdlib/http_lib.i"
+	@echo "... src/stdlib/http_lib.s"
 	@echo "... src/stdlib/icmp_lib.o"
 	@echo "... src/stdlib/icmp_lib.i"
 	@echo "... src/stdlib/icmp_lib.s"
@@ -2635,9 +3652,18 @@ help:
 	@echo "... src/stdlib/inspect_lib.o"
 	@echo "... src/stdlib/inspect_lib.i"
 	@echo "... src/stdlib/inspect_lib.s"
+	@echo "... src/stdlib/io_lib.o"
+	@echo "... src/stdlib/io_lib.i"
+	@echo "... src/stdlib/io_lib.s"
 	@echo "... src/stdlib/ipc_lib.o"
 	@echo "... src/stdlib/ipc_lib.i"
 	@echo "... src/stdlib/ipc_lib.s"
+	@echo "... src/stdlib/math.o"
+	@echo "... src/stdlib/math.i"
+	@echo "... src/stdlib/math.s"
+	@echo "... src/stdlib/ml_lib.o"
+	@echo "... src/stdlib/ml_lib.i"
+	@echo "... src/stdlib/ml_lib.s"
 	@echo "... src/stdlib/pixel-auth.o"
 	@echo "... src/stdlib/pixel-auth.i"
 	@echo "... src/stdlib/pixel-auth.s"
@@ -2689,6 +3715,9 @@ help:
 	@echo "... src/stdlib/signal_lib.o"
 	@echo "... src/stdlib/signal_lib.i"
 	@echo "... src/stdlib/signal_lib.s"
+	@echo "... src/stdlib/simd_lib.o"
+	@echo "... src/stdlib/simd_lib.i"
+	@echo "... src/stdlib/simd_lib.s"
 	@echo "... src/stdlib/smtp_lib.o"
 	@echo "... src/stdlib/smtp_lib.i"
 	@echo "... src/stdlib/smtp_lib.s"
@@ -2743,9 +3772,18 @@ help:
 	@echo "... tests/test_parser.o"
 	@echo "... tests/test_parser.i"
 	@echo "... tests/test_parser.s"
+	@echo "... tools/docs/lumen-docs.o"
+	@echo "... tools/docs/lumen-docs.i"
+	@echo "... tools/docs/lumen-docs.s"
+	@echo "... tools/fmt/lumen-fmt.o"
+	@echo "... tools/fmt/lumen-fmt.i"
+	@echo "... tools/fmt/lumen-fmt.s"
 	@echo "... tools/lsp/lumen-analyzer.o"
 	@echo "... tools/lsp/lumen-analyzer.i"
 	@echo "... tools/lsp/lumen-analyzer.s"
+	@echo "... tools/pkg/lumen-install.o"
+	@echo "... tools/pkg/lumen-install.i"
+	@echo "... tools/pkg/lumen-install.s"
 .PHONY : help
 
 

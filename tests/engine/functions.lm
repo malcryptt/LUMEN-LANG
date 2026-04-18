@@ -1,0 +1,16 @@
+// Function and Recursion Tests
+fn fib(n) {
+    if (n < 2) { return n; }
+    return fib(n - 1) + fib(n - 2);
+}
+
+print("Recursion (Fibonacci 7):");
+print(fib(7)); // 13
+
+fn factorial(n) {
+    if (n == 0) { return 1; }
+    return n * factorial(n - 1);
+}
+
+print("Recursion (Factorial 5):");
+print(factorial(5)); // 120

@@ -1,0 +1,10 @@
+// Pipeline Operator Tests
+import { math } from "std";
+
+print("Basic pipeline:");
+var result = 16 |> math.sqrt;
+print(result);
+
+fn double(x) { return x * 2; }
+print("Chained pipeline with named fn:");
+print(16 |> math.sqrt |> double); // 8

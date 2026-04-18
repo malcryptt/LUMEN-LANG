@@ -194,6 +194,7 @@ struct ContinueStmt {
   Token keyword;
 };
 struct PrintStmt {
+  Token keyword;
   ExprPtr value;
 };
 

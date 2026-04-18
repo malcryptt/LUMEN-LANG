@@ -15,6 +15,7 @@ set(LUMEN_SOURCES
     src/vm/vm.cpp
     src/compiler/compiler.cpp
     src/compiler/disassembler.cpp
+    src/compiler/aot.cpp
     src/jit/profiler.cpp
     src/jit/ir.cpp
     src/jit/ir_builder.cpp
@@ -68,12 +69,15 @@ set(LUMEN_SOURCES
     src/stdlib/io_lib.cpp
     src/stdlib/http_lib.cpp
     src/stdlib/ml_lib.cpp
+    src/stdlib/math.cpp
+    src/stdlib/simd_lib.cpp
+    src/stdlib/capability_lib.cpp
     src/embed/lumen.cpp
 )
 
-# Main executable (temporarily just a dummy or lexer test driver until repl is built)
+# Main executable — full Lumen runtime: Lexer → Parser → Compiler → VM
 add_executable(lumen src/main.cpp ${LUMEN_SOURCES})
-target_link_libraries(lumen PRIVATE dl)
+target_link_libraries(lumen PRIVATE dl pthread)
 
 # For Windows: Prevent overriding the parent project's compiler/linker settings
 set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
@@ -108,3 +112,7 @@ endif()
 add_executable(lumen-analyzer tools/lsp/lumen-analyzer.cpp ${LUMEN_SOURCES})
 
 add_executable(lumen-fmt tools/fmt/lumen-fmt.cpp ${LUMEN_SOURCES})
+
+add_executable(lumen-install tools/pkg/lumen-install.cpp ${LUMEN_SOURCES})
+
+add_executable(lumen-docs tools/docs/lumen-docs.cpp ${LUMEN_SOURCES})

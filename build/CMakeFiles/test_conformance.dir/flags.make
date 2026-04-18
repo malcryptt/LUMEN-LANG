@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -isystem /home/mal4crypt404/lumen/tests/vendor/googletest/googletest/include -isystem /home/mal4crypt404/lumen/tests/vendor/googletest/googletest
 
-CXX_FLAGS = -std=gnu++17
+CXX_FLAGS = -g -std=gnu++17
 

@@ -1,0 +1,11 @@
+// Method Dispatch Tests
+var n = 42;
+print("Number to string:");
+print(n.to_string());
+
+var s = "hello";
+print("String to string:");
+print(s.to_string());
+
+print("String length:");
+print(s.length()); 

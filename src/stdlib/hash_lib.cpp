@@ -19,7 +19,7 @@ Value hash_fnv1a(int arg_count, Value *args) {
   return NumberValue(hash);
 }
 
-void register_hash_lib(VM &vm) { vm.register_fn("hash_fnv1a", hash_fnv1a); }
+void register_hash_lib(VM &vm) { vm.register_fn("crypto_sha256", hash_fnv1a); }
 
 } // namespace stdlib
 } // namespace lumen

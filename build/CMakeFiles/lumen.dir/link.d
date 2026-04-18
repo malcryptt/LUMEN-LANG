@@ -12,6 +12,7 @@ lumen: \
   CMakeFiles/lumen.dir/src/vm/vm.cpp.o \
   CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o \
   CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.o \
+  CMakeFiles/lumen.dir/src/compiler/aot.cpp.o \
   CMakeFiles/lumen.dir/src/jit/profiler.cpp.o \
   CMakeFiles/lumen.dir/src/jit/ir.cpp.o \
   CMakeFiles/lumen.dir/src/jit/ir_builder.cpp.o \
@@ -61,7 +62,16 @@ lumen: \
   CMakeFiles/lumen.dir/src/stdlib/pixel-redis.cpp.o \
   CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.o \
   CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/ffi_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/io_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/http_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/ml_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/math.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/simd_lib.cpp.o \
+  CMakeFiles/lumen.dir/src/stdlib/capability_lib.cpp.o \
   CMakeFiles/lumen.dir/src/embed/lumen.cpp.o \
+  /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libdl.a \
+  /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libpthread.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
@@ -115,6 +125,8 @@ CMakeFiles/lumen.dir/src/vm/vm.cpp.o:
 CMakeFiles/lumen.dir/src/compiler/compiler.cpp.o:
 
 CMakeFiles/lumen.dir/src/compiler/disassembler.cpp.o:
+
+CMakeFiles/lumen.dir/src/compiler/aot.cpp.o:
 
 CMakeFiles/lumen.dir/src/jit/profiler.cpp.o:
 
@@ -214,7 +226,25 @@ CMakeFiles/lumen.dir/src/stdlib/pixel-s3.cpp.o:
 
 CMakeFiles/lumen.dir/src/stdlib/pixel-ssh.cpp.o:
 
+CMakeFiles/lumen.dir/src/stdlib/ffi_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/io_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/http_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/ml_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/math.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/simd_lib.cpp.o:
+
+CMakeFiles/lumen.dir/src/stdlib/capability_lib.cpp.o:
+
 CMakeFiles/lumen.dir/src/embed/lumen.cpp.o:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libdl.a:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libpthread.a:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 

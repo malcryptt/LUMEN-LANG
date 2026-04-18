@@ -34,6 +34,7 @@ public:
                    Value (*native_fn)(int arg_count, Value *args));
 
   static VM *get_active();
+  void runtime_error(const char *format, ...);
 
 private:
   std::vector<CallFrame> frames;
@@ -43,9 +44,6 @@ private:
   ObjClosure *current_closure;
   uint8_t *ip;
   int register_base; // Offset into `registers` for the current frame
-
-  ObjString *read_string();
-  void runtime_error(const char *format, ...);
 
   Value exception_object;
 

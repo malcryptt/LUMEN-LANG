@@ -45,7 +45,6 @@ void Compiler::emit_return(int line) {
   emit_byte(OP_NIL, line);
   emit_byte(current_reg, line);
   emit_byte(OP_RETURN, line);
-  emit_byte(current_reg, line);
 }
 uint8_t Compiler::make_constant(Value value) {
   int c = current->function->chunk.add_constant(value);
@@ -55,8 +54,10 @@ uint8_t Compiler::make_constant(Value value) {
   }
   return (uint8_t)c;
 }
-void Compiler::emit_constant(Value value, int line) {
-  emit_bytes(OP_CONSTANT, make_constant(value), line);
+void Compiler::emit_constant(uint8_t reg, Value value, int line) {
+  emit_byte(OP_CONSTANT, line);
+  emit_byte(reg, line);
+  emit_byte(make_constant(value), line);
 }
 int Compiler::emit_jump(uint8_t instruction, int line) {
   emit_byte(instruction, line);
@@ -83,12 +84,25 @@ void Compiler::emit_loop(int loop_start, int line) {
 //  Register helpers
 // =====================================================================
 
+void Compiler::sync_reg() {
+  if (current && !current->locals.empty()) {
+    current_reg = std::max(current_reg, (int)current->locals.size() + 1);
+  }
+}
+
 int Compiler::next_reg() {
+  sync_reg();
   if (current_reg >= 255)
     throw std::runtime_error("Register overflow.");
   return current_reg++;
 }
-void Compiler::free_reg() { current_reg--; }
+void Compiler::free_reg() {
+  int min_reg = (current && !current->locals.empty())
+                    ? (int)current->locals.size() + 1
+                    : 1;
+  if (current_reg > min_reg)
+    current_reg--;
+}
 
 // =====================================================================
 //  Scope / variable helpers
@@ -148,6 +162,7 @@ void Compiler::define_variable(uint8_t global, int line) {
 // =====================================================================
 
 void Compiler::compile_decl(const DeclPtr &decl) {
+  sync_reg();
   if (std::holds_alternative<LetDecl>(decl->as))
     compile_let_decl(std::get<LetDecl>(decl->as));
   else if (std::holds_alternative<FnDecl>(decl->as))
@@ -161,14 +176,27 @@ void Compiler::compile_decl(const DeclPtr &decl) {
 }
 
 void Compiler::compile_let_decl(const LetDecl &decl) {
-  uint8_t global =
-      parse_variable(decl.name, decl.is_const, decl.is_val, decl.is_mutable);
+  // 1. Evaluate initializer first so result lands in what WILL be the local
+  // slot
   if (decl.initializer) {
     compile_expr(decl.initializer);
   } else {
     int reg = next_reg();
     emit_bytes(OP_NIL, reg, decl.name.loc.line);
   }
+
+  // 2. Now officially declare the variable.
+  uint8_t global =
+      parse_variable(decl.name, decl.is_const, decl.is_val, decl.is_mutable);
+  int target_reg = (int)current->locals.size(); // the reg for this local
+
+  // 3. Move result to the target local register if it's not already there
+  int result_reg = current_reg - 1;
+  if (current->scope_depth > 0 && result_reg != target_reg) {
+    emit_bytes(OP_LOAD_LOCAL, target_reg, decl.name.loc.line);
+    emit_byte(result_reg, decl.name.loc.line);
+  }
+
   uint8_t op =
       decl.is_mutable
           ? OP_DEFINE_GLOBAL
@@ -176,19 +204,17 @@ void Compiler::compile_let_decl(const LetDecl &decl) {
                            : (decl.is_val ? OP_VAL_DEFINE : OP_DEFINE_GLOBAL));
   if (current->scope_depth > 0) {
     mark_initialized();
+    sync_reg();
     return;
   }
   emit_bytes(op, global, decl.name.loc.line);
-  emit_byte(current_reg - 1, decl.name.loc.line);
+  emit_byte(result_reg, decl.name.loc.line);
+  sync_reg();
 }
 
 void Compiler::compile_fn_decl(const FnDecl &decl) {
-  uint8_t global_name = parse_variable(decl.name);
-  mark_initialized();
-
   ObjFunction *func =
       new ObjFunction(new ObjString(std::string(decl.name.lexeme)));
-  // Count params (excluding rest)
   func->arity = 0;
   for (const auto &p : decl.params)
     if (!p.is_rest)
@@ -204,9 +230,9 @@ void Compiler::compile_fn_decl(const FnDecl &decl) {
   begin_scope();
 
   for (const auto &p : decl.params) {
+    next_reg();
     declare_variable(p.name);
     mark_initialized();
-    next_reg();
   }
 
   if (decl.body)
@@ -216,11 +242,34 @@ void Compiler::compile_fn_decl(const FnDecl &decl) {
   current = enclosing;
   current_reg = enclosing_reg;
 
-  int dst = next_reg();
-  emit_bytes(OP_CLOSURE, dst, decl.name.loc.line);
-  emit_byte(make_constant(ObjValue(func)), decl.name.loc.line);
-
-  define_variable(global_name, decl.name.loc.line);
+  if (current->scope_depth > 0) {
+    // Local scope: the register for the closure MUST match what resolve_local
+    // will return (locals.size() + 1, 1-based). Declare the local first so
+    // locals.size() tells us the eventual 1-based index, then emit the closure
+    // to the NEXT register (which equals that index since current_reg
+    // starts at 1 for functions — reg 0 = "self" slot).
+    //
+    // Concretely: locals has N entries before this decl, so the new local
+    // gets index N+1 (1-based). We write the closure to current_reg which
+    // begins at N+1 for the enclosing function's register state.
+    int dst = current_reg; // this is the register we will write to
+    emit_bytes(OP_CLOSURE, dst, decl.name.loc.line);
+    emit_byte(make_constant(ObjValue(func)), decl.name.loc.line);
+    current_reg++; // advance past this local
+    // Now officially declare it — resolve_local will find locals.size()-1+1 =
+    // dst
+    declare_variable(decl.name);
+    mark_initialized();
+  } else {
+    // Global scope: declare, emit closure to a temp reg, then define globally.
+    uint8_t global_name =
+        make_constant(ObjValue(new ObjString(std::string(decl.name.lexeme))));
+    int dst = next_reg();
+    emit_bytes(OP_CLOSURE, dst, decl.name.loc.line);
+    emit_byte(make_constant(ObjValue(func)), decl.name.loc.line);
+    emit_bytes(OP_DEFINE_GLOBAL, global_name, decl.name.loc.line);
+    emit_byte(dst, decl.name.loc.line);
+  }
 }
 
 void Compiler::compile_class_decl(const ClassDecl &decl) {
@@ -299,9 +348,10 @@ void Compiler::compile_stmt(const StmtPtr &stmt) {
       [this](const auto &s) {
         using T = std::decay_t<decltype(s)>;
         if constexpr (std::is_same_v<T, ExprStmt>) {
+          sync_reg();
           compile_expr(s.expr);
-          emit_byte(OP_POP, 0);
-          free_reg();
+          emit_byte(OP_POP, 0); // Placeholder pop or use if result needed
+          current_reg = (int)current->locals.size() + 1; // Full reset
         } else if constexpr (std::is_same_v<T, IfStmt>)
           compile_if_stmt(s);
         else if constexpr (std::is_same_v<T, BlockStmt>) {
@@ -336,8 +386,10 @@ void Compiler::compile_stmt(const StmtPtr &stmt) {
 }
 
 void Compiler::compile_block_stmt(const BlockStmt &stmt) {
+  sync_reg();
   for (const auto &d : stmt.declarations)
     compile_decl(d);
+  sync_reg();
 }
 
 void Compiler::compile_if_stmt(const IfStmt &stmt) {
@@ -399,9 +451,10 @@ void Compiler::compile_for_stmt(const ForStmt &stmt) {
 }
 
 void Compiler::compile_print_stmt(const PrintStmt &stmt) {
+  sync_reg();
   compile_expr(stmt.value);
-  emit_bytes(OP_PRINT, current_reg - 1, 0);
-  free_reg();
+  emit_bytes(OP_PRINT, current_reg - 1, stmt.keyword.loc.line);
+  current_reg = (int)current->locals.size() + 1; // Comprehensive free
 }
 
 void Compiler::compile_return_stmt(const ReturnStmt &stmt) {
@@ -553,7 +606,11 @@ void Compiler::compile_import_stmt(const ImportStmt &stmt) {
   for (size_t i = 0; i < stmt.path.size(); ++i) {
     if (i)
       mod_path += ".";
-    mod_path += std::string(stmt.path[i].lexeme);
+    std::string part = std::string(stmt.path[i].lexeme);
+    if (part.size() >= 2 && part.front() == '"' && part.back() == '"') {
+      part = part.substr(1, part.size() - 2);
+    }
+    mod_path += part;
   }
   uint8_t name_c = make_constant(ObjValue(new ObjString(mod_path)));
   int line = stmt.path.empty() ? 0 : stmt.path[0].loc.line;
@@ -592,6 +649,7 @@ void Compiler::compile_import_stmt(const ImportStmt &stmt) {
 // =====================================================================
 
 void Compiler::compile_expr(const ExprPtr &expr) {
+  // std::cerr << "COMPILE: Expr at reg " << current_reg << "\n";
   std::visit(
       [this](const auto &e) {
         using T = std::decay_t<decltype(e)>;
@@ -640,29 +698,35 @@ void Compiler::compile_expr(const ExprPtr &expr) {
 }
 
 void Compiler::compile_interpolated_string(const InterpolatedStringExpr &expr) {
-  if (expr.parts.empty()) {
-    emit_constant(ObjValue(new ObjString("")), 0);
-    return;
-  }
-
   // To build the final string, we'll keep adding parts to the first part
   bool first = true;
+  int dst = next_reg(); // Dedicated register for the base string
   for (const auto &part : expr.parts) {
     if (part.expr) {
       compile_expr(part.expr);
       // Ensure it's a string (implicit call to to_string)
       // For now, we reuse OP_ADD which handles string + unknown
     } else {
-      emit_constant(ObjValue(new ObjString(part.text)), 0);
+      int tmp = next_reg();
+      emit_constant(tmp, ObjValue(new ObjString(part.text)), 0);
     }
 
     if (!first) {
-      int rhs = current_reg - 1, lhs = current_reg - 2;
-      emit_bytes(OP_ADD, lhs, 0); // we assume OP_ADD takes results in regs
-      emit_byte(lhs, 0);
-      emit_byte(lhs, 0);
-      emit_byte(rhs, 0);
-      free_reg(); // pop rhs
+      int rhs = current_reg - 1;
+      emit_byte(OP_ADD, 0);
+      emit_byte(dst, 0); // result back to dst
+      emit_byte(dst, 0); // lhs
+      emit_byte(rhs, 0); // rhs
+      free_reg();        // pop rhs (the one from compile_expr or tmp)
+    } else {
+      // First part: just load it into dst
+      int src = current_reg - 1;
+      if (src != dst) {
+        emit_byte(OP_LOAD_LOCAL, 0);
+        emit_byte(dst, 0);
+        emit_byte(src, 0);
+        free_reg();
+      }
     }
     first = false;
   }
@@ -674,8 +738,7 @@ void Compiler::compile_literal(const LiteralExpr &expr) {
   switch (expr.token.type) {
   case TokenType::NUMBER: {
     double val = std::stod(std::string(expr.token.lexeme));
-    emit_constant(NumberValue(val), line);
-    emit_byte(reg, line);
+    emit_constant(reg, NumberValue(val), line);
     break;
   }
   case TokenType::STRING:
@@ -688,15 +751,17 @@ void Compiler::compile_literal(const LiteralExpr &expr) {
       s = raw.substr(3, raw.size() - 6);
     else if (raw.size() >= 2)
       s = raw.substr(1, raw.size() - 2);
-    emit_constant(ObjValue(new ObjString(s)), line);
-    emit_byte(reg, line);
+    emit_constant(reg, ObjValue(new ObjString(s)), line);
     break;
   }
   case TokenType::REGEX: {
-    emit_constant(ObjValue(new ObjString(std::string(expr.token.lexeme))),
+    int name_reg = next_reg();
+    emit_constant(name_reg,
+                  ObjValue(new ObjString(std::string(expr.token.lexeme))),
                   line);
-    emit_bytes(OP_REGEX_MATCH, reg,
-               line); // placeholder -- runtime creates ObjRegex
+    emit_bytes(OP_REGEX_MATCH, reg, line);
+    emit_byte(name_reg, line);
+    free_reg();
     break;
   }
   case TokenType::TRUE:
@@ -731,8 +796,9 @@ void Compiler::compile_variable(const VariableExpr &expr) {
 
 void Compiler::compile_binary(const BinaryExpr &expr) {
   compile_expr(expr.left);
+  int lhs = current_reg - 1;
   compile_expr(expr.right);
-  int rhs = current_reg - 1, lhs = current_reg - 2;
+  int rhs = current_reg - 1;
   int line = expr.op.loc.line;
   uint8_t op;
   switch (expr.op.type) {
@@ -763,8 +829,8 @@ void Compiler::compile_binary(const BinaryExpr &expr) {
     emit_byte(lhs, line);
     emit_byte(lhs, line);
     emit_byte(rhs, line);
-    free_reg();
     emit_bytes(OP_NOT, lhs, line);
+    current_reg = lhs + 1;
     return;
   case TokenType::GREATER:
     op = OP_GREATER;
@@ -775,8 +841,8 @@ void Compiler::compile_binary(const BinaryExpr &expr) {
     emit_byte(lhs, line);
     emit_byte(lhs, line);
     emit_byte(rhs, line);
-    free_reg();
     emit_bytes(OP_NOT, lhs, line);
+    current_reg = lhs + 1;
     return;
   case TokenType::LESS:
     op = OP_LESS;
@@ -787,8 +853,8 @@ void Compiler::compile_binary(const BinaryExpr &expr) {
     emit_byte(lhs, line);
     emit_byte(lhs, line);
     emit_byte(rhs, line);
-    free_reg();
     emit_bytes(OP_NOT, lhs, line);
+    current_reg = lhs + 1;
     return;
   default:
     op = OP_ADD;
@@ -798,7 +864,8 @@ void Compiler::compile_binary(const BinaryExpr &expr) {
   emit_byte(lhs, line);
   emit_byte(lhs, line);
   emit_byte(rhs, line);
-  free_reg();
+  // Reclaim all temporary registers used by rhs. The result is now in lhs.
+  current_reg = lhs + 1;
 }
 
 void Compiler::compile_unary(const UnaryExpr &expr) {
@@ -807,9 +874,11 @@ void Compiler::compile_unary(const UnaryExpr &expr) {
   switch (expr.op.type) {
   case TokenType::MINUS:
     emit_bytes(OP_NEGATE, reg, expr.op.loc.line);
+    emit_byte(reg, expr.op.loc.line);
     break;
   case TokenType::BANG:
     emit_bytes(OP_NOT, reg, expr.op.loc.line);
+    emit_byte(reg, expr.op.loc.line);
     break;
   default:
     break;
@@ -820,7 +889,7 @@ void Compiler::compile_logical(const LogicalExpr &expr) {
   compile_expr(expr.left);
   int lhs_reg = current_reg - 1;
   int line = expr.op.loc.line;
-  if (expr.op.type == TokenType::OR_OR) {
+  if (expr.op.type == TokenType::OR_OR || expr.op.type == TokenType::OR) {
     int else_jump = emit_jump(OP_JUMP_IF_FALSE, line);
     emit_byte(lhs_reg, line);
     int end_jump = emit_jump(OP_JUMP, line);
@@ -832,7 +901,8 @@ void Compiler::compile_logical(const LogicalExpr &expr) {
     emit_byte(rhs, line);
     free_reg();
     patch_jump(end_jump);
-  } else { // AND
+  } else if (expr.op.type == TokenType::AND_AND ||
+             expr.op.type == TokenType::AND) { // AND
     int end_jump = emit_jump(OP_JUMP_IF_FALSE, line);
     emit_byte(lhs_reg, line);
     free_reg();
@@ -849,21 +919,45 @@ void Compiler::compile_logical(const LogicalExpr &expr) {
 void Compiler::compile_call(const CallExpr &expr) {
   compile_expr(expr.callee);
   int callee_reg = current_reg - 1;
-  for (const auto &arg : expr.args) {
-    if (arg.is_spread) {
-      compile_expr(arg.value);
-      emit_bytes(OP_SPREAD, current_reg - 1, expr.paren.loc.line);
-    } else {
-      compile_expr(arg.value);
+  int expected_arg_reg = callee_reg + 1;
+
+  for (size_t i = 0; i < expr.args.size(); ++i) {
+    const auto &arg = expr.args[i];
+
+    // We want the result of this argument exactly at expected_arg_reg.
+    // If the arg is a simple expression, it might use exactly that.
+    int before_reg = current_reg;
+    compile_expr(arg.value);
+    int arg_result_reg = current_reg - 1;
+
+    // If it took more registers to compute, or if it wasn't placed
+    // sequentially, emit a move to pack it into expected_arg_reg.
+    if (arg_result_reg != expected_arg_reg) {
+      emit_bytes(OP_LOAD_LOCAL, expected_arg_reg, expr.paren.loc.line);
+      emit_byte(arg_result_reg, expr.paren.loc.line);
     }
+
+    if (arg.is_spread) {
+      emit_bytes(OP_SPREAD, expected_arg_reg, expr.paren.loc.line);
+    }
+
+    // Free any intermediate registers used up by this argument evaluation
+    // We only keep the packed expected_arg_reg.
+    current_reg = before_reg;
+    if (arg_result_reg >= expected_arg_reg) {
+      current_reg = expected_arg_reg + 1;
+    }
+    expected_arg_reg++;
   }
+
   int line = expr.paren.loc.line;
   emit_byte(expr.is_tail_call ? OP_TAIL_CALL : OP_CALL, line);
   emit_byte(callee_reg, line);
   emit_byte((uint8_t)expr.args.size(), line);
   emit_byte(callee_reg, line);
-  for (size_t i = 0; i < expr.args.size(); ++i)
-    free_reg();
+
+  // Free the packed argument registers
+  current_reg = callee_reg + 1;
 }
 
 void Compiler::compile_get(const GetExpr &expr) {
@@ -895,9 +989,9 @@ void Compiler::compile_set(const SetExpr &expr) {
     resolve_local(current, expr.name, local_idx);
     if (local_idx != -1) {
       if (!current->locals[local_idx].is_mutable) {
-        error(expr.name, "Cannot assign to immutable variable '" +
-                             std::string(expr.name.lexeme) +
-                             "'. Use 'var' for mutable bindings.");
+        std::cerr << "error: Cannot assign to immutable variable '"
+                  << std::string(expr.name.lexeme)
+                  << "'. Use 'var' for mutable bindings.\n";
       }
       emit_bytes(OP_STORE_LOCAL, (uint8_t)local_idx, line);
       emit_byte((uint8_t)val_reg, line);
@@ -1067,9 +1161,9 @@ void Compiler::compile_lambda(const LambdaExpr &expr) {
   begin_scope();
 
   for (size_t i = 0; i < expr.params.size(); ++i) {
+    next_reg();
     declare_variable(expr.params[i]);
     mark_initialized();
-    next_reg();
   }
   if (expr.body) {
     for (const auto &d : *expr.body)

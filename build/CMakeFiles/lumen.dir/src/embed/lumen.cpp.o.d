@@ -138,11 +138,17 @@ CMakeFiles/lumen.dir/src/embed/lumen.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/call_frame.h \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/object.h \
- /usr/include/c++/15/memory /usr/include/c++/15/bits/stl_tempbuf.h \
+ /usr/include/c++/15/functional /usr/include/c++/15/bits/std_function.h \
+ /usr/include/c++/15/typeinfo /usr/include/c++/15/unordered_map \
+ /usr/include/c++/15/bits/unordered_map.h \
+ /usr/include/c++/15/bits/hashtable.h \
+ /usr/include/c++/15/bits/hashtable_policy.h /usr/include/c++/15/array \
+ /usr/include/c++/15/compare /usr/include/c++/15/memory \
+ /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
  /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
  /usr/include/c++/15/bits/shared_ptr.h \
- /usr/include/c++/15/bits/shared_ptr_base.h /usr/include/c++/15/typeinfo \
+ /usr/include/c++/15/bits/shared_ptr_base.h \
  /usr/include/c++/15/bits/allocated_ptr.h \
  /usr/include/c++/15/ext/atomicity.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/gthr.h \
@@ -181,8 +187,4 @@ CMakeFiles/lumen.dir/src/embed/lumen.cpp.o: \
  /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/capabilities.h \
  /usr/include/c++/15/unordered_set \
  /usr/include/c++/15/bits/unordered_set.h \
- /usr/include/c++/15/bits/hashtable.h \
- /usr/include/c++/15/bits/hashtable_policy.h \
- /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/gc.h \
- /usr/include/c++/15/unordered_map \
- /usr/include/c++/15/bits/unordered_map.h
+ /home/mal4crypt404/lumen/src/embed/../stdlib/../vm/gc.h

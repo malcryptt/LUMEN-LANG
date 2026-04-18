@@ -293,14 +293,29 @@ DeclPtr Parser::import_declaration() {
     } while (match({TokenType::COMMA}));
     consume(TokenType::RIGHT_BRACE, "Expect '}'.");
     consume(TokenType::FROM, "Expect 'from'.");
-    stmt.path.push_back(consume(TokenType::IDENTIFIER, "Expect module name."));
+    if (check(TokenType::STRING)) {
+      stmt.path.push_back(advance());
+    } else {
+      stmt.path.push_back(
+          consume(TokenType::IDENTIFIER, "Expect module name."));
+    }
   } else if (match({TokenType::STAR})) {
     stmt.import_all = true;
     consume(TokenType::FROM, "Expect 'from'.");
-    stmt.path.push_back(consume(TokenType::IDENTIFIER, "Expect module name."));
+    if (check(TokenType::STRING)) {
+      stmt.path.push_back(advance());
+    } else {
+      stmt.path.push_back(
+          consume(TokenType::IDENTIFIER, "Expect module name."));
+    }
   } else {
     // import module.submodule as alias
-    stmt.path.push_back(consume(TokenType::IDENTIFIER, "Expect module path."));
+    if (check(TokenType::STRING)) {
+      stmt.path.push_back(advance());
+    } else {
+      stmt.path.push_back(
+          consume(TokenType::IDENTIFIER, "Expect module path."));
+    }
     while (match({TokenType::DOT}))
       stmt.path.push_back(
           consume(TokenType::IDENTIFIER, "Expect module name."));
@@ -370,10 +385,11 @@ DeclPtr Parser::statement() {
 }
 
 DeclPtr Parser::print_statement() {
+  Token keyword = previous();
   ExprPtr value = expression();
   match({TokenType::SEMICOLON});
   return std::make_unique<Decl>(
-      Decl{std::make_unique<Stmt>(Stmt{PrintStmt{std::move(value)}})});
+      Decl{std::make_unique<Stmt>(Stmt{PrintStmt{keyword, std::move(value)}})});
 }
 
 DeclPtr Parser::for_statement() {
@@ -611,7 +627,7 @@ ExprPtr Parser::null_coalesce() {
 
 ExprPtr Parser::logic_or() {
   ExprPtr expr = logic_and();
-  while (match({TokenType::OR_OR})) {
+  while (match({TokenType::OR_OR, TokenType::OR})) {
     Token op = previous();
     auto right = logic_and();
     expr = std::make_unique<Expr>(
@@ -622,7 +638,7 @@ ExprPtr Parser::logic_or() {
 
 ExprPtr Parser::logic_and() {
   ExprPtr expr = equality();
-  while (match({TokenType::AND_AND})) {
+  while (match({TokenType::AND_AND, TokenType::AND})) {
     Token op = previous();
     auto right = equality();
     expr = std::make_unique<Expr>(

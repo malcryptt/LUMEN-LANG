@@ -68,6 +68,9 @@ all: CMakeFiles/test_lexer.dir/all
 all: CMakeFiles/test_parser.dir/all
 all: CMakeFiles/test_conformance.dir/all
 all: CMakeFiles/lumen-analyzer.dir/all
+all: CMakeFiles/lumen-fmt.dir/all
+all: CMakeFiles/lumen-install.dir/all
+all: CMakeFiles/lumen-docs.dir/all
 all: tests/vendor/googletest/all
 .PHONY : all
 
@@ -77,6 +80,9 @@ codegen: CMakeFiles/test_lexer.dir/codegen
 codegen: CMakeFiles/test_parser.dir/codegen
 codegen: CMakeFiles/test_conformance.dir/codegen
 codegen: CMakeFiles/lumen-analyzer.dir/codegen
+codegen: CMakeFiles/lumen-fmt.dir/codegen
+codegen: CMakeFiles/lumen-install.dir/codegen
+codegen: CMakeFiles/lumen-docs.dir/codegen
 codegen: tests/vendor/googletest/codegen
 .PHONY : codegen
 
@@ -90,6 +96,9 @@ clean: CMakeFiles/test_lexer.dir/clean
 clean: CMakeFiles/test_parser.dir/clean
 clean: CMakeFiles/test_conformance.dir/clean
 clean: CMakeFiles/lumen-analyzer.dir/clean
+clean: CMakeFiles/lumen-fmt.dir/clean
+clean: CMakeFiles/lumen-install.dir/clean
+clean: CMakeFiles/lumen-docs.dir/clean
 clean: tests/vendor/googletest/clean
 .PHONY : clean
 
@@ -166,12 +175,12 @@ tests/vendor/googletest/googletest/clean: tests/vendor/googletest/googletest/CMa
 CMakeFiles/lumen.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22 "Built target lumen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=2,3,4,5,6,7,8,9,10,11,12,13 "Built target lumen"
 .PHONY : CMakeFiles/lumen.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/lumen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 20
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/lumen.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : CMakeFiles/lumen.dir/rule
@@ -183,7 +192,7 @@ lumen: CMakeFiles/lumen.dir/rule
 # codegen rule for target.
 CMakeFiles/lumen.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen.dir/build.make CMakeFiles/lumen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22 "Finished codegen for target lumen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=2,3,4,5,6,7,8,9,10,11,12,13 "Finished codegen for target lumen"
 .PHONY : CMakeFiles/lumen.dir/codegen
 
 # clean rule for target.
@@ -199,12 +208,12 @@ CMakeFiles/test_lexer.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gte
 CMakeFiles/test_lexer.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80 "Built target test_lexer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=76,77,78,79,80,81,82,83,84,85,86,87 "Built target test_lexer"
 .PHONY : CMakeFiles/test_lexer.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_lexer.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 20
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 13
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_lexer.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_lexer.dir/rule
@@ -216,7 +225,7 @@ test_lexer: CMakeFiles/test_lexer.dir/rule
 # codegen rule for target.
 CMakeFiles/test_lexer.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_lexer.dir/build.make CMakeFiles/test_lexer.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80 "Finished codegen for target test_lexer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=76,77,78,79,80,81,82,83,84,85,86,87 "Finished codegen for target test_lexer"
 .PHONY : CMakeFiles/test_lexer.dir/codegen
 
 # clean rule for target.
@@ -232,12 +241,12 @@ CMakeFiles/test_parser.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gt
 CMakeFiles/test_parser.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100 "Built target test_parser"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=88,89,90,91,92,93,94,95,96,97,98,99,100 "Built target test_parser"
 .PHONY : CMakeFiles/test_parser.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_parser.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 14
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_parser.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_parser.dir/rule
@@ -249,7 +258,7 @@ test_parser: CMakeFiles/test_parser.dir/rule
 # codegen rule for target.
 CMakeFiles/test_parser.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_parser.dir/build.make CMakeFiles/test_parser.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100 "Finished codegen for target test_parser"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=88,89,90,91,92,93,94,95,96,97,98,99,100 "Finished codegen for target test_parser"
 .PHONY : CMakeFiles/test_parser.dir/codegen
 
 # clean rule for target.
@@ -265,12 +274,12 @@ CMakeFiles/test_conformance.dir/all: tests/vendor/googletest/googletest/CMakeFil
 CMakeFiles/test_conformance.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61 "Built target test_conformance"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=64,65,66,67,68,69,70,71,72,73,74,75 "Built target test_conformance"
 .PHONY : CMakeFiles/test_conformance.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_conformance.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 13
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_conformance.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_conformance.dir/rule
@@ -282,7 +291,7 @@ test_conformance: CMakeFiles/test_conformance.dir/rule
 # codegen rule for target.
 CMakeFiles/test_conformance.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_conformance.dir/build.make CMakeFiles/test_conformance.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61 "Finished codegen for target test_conformance"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=64,65,66,67,68,69,70,71,72,73,74,75 "Finished codegen for target test_conformance"
 .PHONY : CMakeFiles/test_conformance.dir/codegen
 
 # clean rule for target.
@@ -297,12 +306,12 @@ CMakeFiles/test_conformance.dir/clean:
 CMakeFiles/lumen-analyzer.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41 "Built target lumen-analyzer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=14,15,16,17,18,19,20,21,22,23,24,25,26 "Built target lumen-analyzer"
 .PHONY : CMakeFiles/lumen-analyzer.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/lumen-analyzer.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 19
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 13
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/lumen-analyzer.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : CMakeFiles/lumen-analyzer.dir/rule
@@ -314,13 +323,109 @@ lumen-analyzer: CMakeFiles/lumen-analyzer.dir/rule
 # codegen rule for target.
 CMakeFiles/lumen-analyzer.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41 "Finished codegen for target lumen-analyzer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=14,15,16,17,18,19,20,21,22,23,24,25,26 "Finished codegen for target lumen-analyzer"
 .PHONY : CMakeFiles/lumen-analyzer.dir/codegen
 
 # clean rule for target.
 CMakeFiles/lumen-analyzer.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-analyzer.dir/build.make CMakeFiles/lumen-analyzer.dir/clean
 .PHONY : CMakeFiles/lumen-analyzer.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/lumen-fmt.dir
+
+# All Build rule for target.
+CMakeFiles/lumen-fmt.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=39,40,41,42,43,44,45,46,47,48,49,50 "Built target lumen-fmt"
+.PHONY : CMakeFiles/lumen-fmt.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/lumen-fmt.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 12
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/lumen-fmt.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
+.PHONY : CMakeFiles/lumen-fmt.dir/rule
+
+# Convenience name for target.
+lumen-fmt: CMakeFiles/lumen-fmt.dir/rule
+.PHONY : lumen-fmt
+
+# codegen rule for target.
+CMakeFiles/lumen-fmt.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=39,40,41,42,43,44,45,46,47,48,49,50 "Finished codegen for target lumen-fmt"
+.PHONY : CMakeFiles/lumen-fmt.dir/codegen
+
+# clean rule for target.
+CMakeFiles/lumen-fmt.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-fmt.dir/build.make CMakeFiles/lumen-fmt.dir/clean
+.PHONY : CMakeFiles/lumen-fmt.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/lumen-install.dir
+
+# All Build rule for target.
+CMakeFiles/lumen-install.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=51,52,53,54,55,56,57,58,59,60,61,62,63 "Built target lumen-install"
+.PHONY : CMakeFiles/lumen-install.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/lumen-install.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 13
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/lumen-install.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
+.PHONY : CMakeFiles/lumen-install.dir/rule
+
+# Convenience name for target.
+lumen-install: CMakeFiles/lumen-install.dir/rule
+.PHONY : lumen-install
+
+# codegen rule for target.
+CMakeFiles/lumen-install.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=51,52,53,54,55,56,57,58,59,60,61,62,63 "Finished codegen for target lumen-install"
+.PHONY : CMakeFiles/lumen-install.dir/codegen
+
+# clean rule for target.
+CMakeFiles/lumen-install.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-install.dir/build.make CMakeFiles/lumen-install.dir/clean
+.PHONY : CMakeFiles/lumen-install.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/lumen-docs.dir
+
+# All Build rule for target.
+CMakeFiles/lumen-docs.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=27,28,29,30,31,32,33,34,35,36,37,38 "Built target lumen-docs"
+.PHONY : CMakeFiles/lumen-docs.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/lumen-docs.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 12
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/lumen-docs.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
+.PHONY : CMakeFiles/lumen-docs.dir/rule
+
+# Convenience name for target.
+lumen-docs: CMakeFiles/lumen-docs.dir/rule
+.PHONY : lumen-docs
+
+# codegen rule for target.
+CMakeFiles/lumen-docs.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=27,28,29,30,31,32,33,34,35,36,37,38 "Finished codegen for target lumen-docs"
+.PHONY : CMakeFiles/lumen-docs.dir/codegen
+
+# clean rule for target.
+CMakeFiles/lumen-docs.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lumen-docs.dir/build.make CMakeFiles/lumen-docs.dir/clean
+.PHONY : CMakeFiles/lumen-docs.dir/clean
 
 #=============================================================================
 # Target rules for target tests/vendor/googletest/googlemock/CMakeFiles/gmock.dir
@@ -334,7 +439,7 @@ tests/vendor/googletest/googlemock/CMakeFiles/gmock.dir/all: tests/vendor/google
 
 # Build rule for subdir invocation for target.
 tests/vendor/googletest/googlemock/CMakeFiles/gmock.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/vendor/googletest/googlemock/CMakeFiles/gmock.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : tests/vendor/googletest/googlemock/CMakeFiles/gmock.dir/rule
@@ -362,7 +467,7 @@ tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/all: tests/vendor/g
 tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/build.make tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/build.make tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=1 "Built target gmock_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num= "Built target gmock_main"
 .PHONY : tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -379,7 +484,7 @@ gmock_main: tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/rule
 # codegen rule for target.
 tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/build.make tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=1 "Finished codegen for target gmock_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num= "Finished codegen for target gmock_main"
 .PHONY : tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/codegen
 
 # clean rule for target.
@@ -394,12 +499,12 @@ tests/vendor/googletest/googlemock/CMakeFiles/gmock_main.dir/clean:
 tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/all:
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/build.make tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/build.make tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num= "Built target gtest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=1 "Built target gtest"
 .PHONY : tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/all
 
 # Build rule for subdir invocation for target.
 tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/mal4crypt404/lumen/build/CMakeFiles 0
 .PHONY : tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/rule
@@ -411,7 +516,7 @@ gtest: tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/rule
 # codegen rule for target.
 tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/build.make tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num= "Finished codegen for target gtest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=1 "Finished codegen for target gtest"
 .PHONY : tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/codegen
 
 # clean rule for target.
@@ -426,7 +531,7 @@ tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/clean:
 tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/all: tests/vendor/googletest/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/build.make tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/build.make tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=2 "Built target gtest_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num= "Built target gtest_main"
 .PHONY : tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -443,7 +548,7 @@ gtest_main: tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/rule
 # codegen rule for target.
 tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/build.make tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num=2 "Finished codegen for target gtest_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/mal4crypt404/lumen/build/CMakeFiles --progress-num= "Finished codegen for target gtest_main"
 .PHONY : tests/vendor/googletest/googletest/CMakeFiles/gtest_main.dir/codegen
 
 # clean rule for target.

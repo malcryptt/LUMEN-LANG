@@ -2,6 +2,10 @@
 #include "../compiler/compiler.h"
 #include "../jit/guard.h"
 #include "../jit/profiler.h"
+#include "../lang/tail_call.h"
+#include "../lexer/lexer.h"
+#include "../parser/parser.h"
+#include "../stdlib/stdlib.h"
 #include <cmath>
 #include <cstdarg>
 #include <iostream>
@@ -17,7 +21,7 @@ VM::VM() : gc(this) {
   frames.reserve(64);
   registers.reserve(256 * 64);
   caps.grant_all(); // Grant all by default
-  stdlib::register_ffi(*this);
+  stdlib::register_all_stdlib(*this);
 }
 
 VM *VM::get_active() { return active_vm; }
@@ -31,21 +35,41 @@ void VM::runtime_error(const char *format, ...) {
   va_end(args);
   fputs("\n", stderr);
 
-  for (int i = frames.size() - 1; i >= 0; i--) {
+  for (int i = (int)frames.size() - 1; i >= 0; i--) {
     CallFrame &frame = frames[i];
     ObjFunction *function = frame.closure->function;
-    size_t instruction = frame.ip - function->chunk.code.data() - 1;
+    if (function->chunk.code.empty())
+      continue;
+    size_t instruction = frame.ip - function->chunk.code.data();
+    if (instruction > 0)
+      instruction--;
+    if (instruction >= function->chunk.lines.size())
+      instruction = function->chunk.lines.size() - 1;
+
     std::cerr << "[line " << function->chunk.lines[instruction] << "] in "
               << function->to_string() << "\n";
   }
 }
 
 InterpretResult VM::interpret(const std::string &source) {
-  // We need the compiler. Not implemented yet.
-  // ObjFunction* function = compile(source);
-  // if (function == nullptr) return InterpretResult::COMPILE_ERROR;
-  // return interpret(function);
-  return InterpretResult::OK;
+  Lexer lexer(source);
+  auto tokens = lexer.tokenize();
+  Parser parser(tokens);
+  auto ast = parser.parse();
+
+  if (parser.has_error()) {
+    return InterpretResult::COMPILE_ERROR;
+  }
+
+  TailCallFixer::analyze_and_tag(ast);
+
+  Compiler compiler;
+  ObjFunction *function = compiler.compile(ast);
+  if (function == nullptr) {
+    return InterpretResult::COMPILE_ERROR;
+  }
+
+  return interpret(function);
 }
 
 InterpretResult VM::interpret(ObjFunction *function) {
@@ -56,7 +80,7 @@ InterpretResult VM::interpret(ObjFunction *function) {
   registers.resize(256); // Allocate first frame's 256 registers
   registers[0] = ObjValue(closure);
 
-  frames.emplace_back(closure, function->chunk.code.data(), 0);
+  frames.emplace_back(closure, function->chunk.code.data(), 0, 0);
 
   current_closure = closure;
   ip = frames.back().ip;
@@ -98,6 +122,9 @@ InterpretResult VM::run() {
                                    &&op_close_upvalue,
                                    &&op_return,
                                    &&op_class,
+                                   &&op_inherit,
+                                   &&op_get_property,
+                                   &&op_set_property,
                                    &&op_get_super,
                                    &&op_method,
                                    &&op_modulo,
@@ -182,8 +209,8 @@ op_store_local: {
   DISPATCH();
 }
 op_load_global: {
-  uint8_t reg = READ_BYTE();
   ObjString *name = as_string(READ_CONSTANT());
+  uint8_t reg = READ_BYTE();
   auto it = globals.find(name->chars);
   if (it == globals.end()) {
     runtime_error("Undefined variable '%s'.", name->chars.c_str());
@@ -207,6 +234,7 @@ op_store_global: {
     return InterpretResult::RUNTIME_ERROR;
   }
   if (globals.find(name->chars) == globals.end()) {
+    std::cerr << "DEBUG: OP_STORE_GLOBAL failed for '" << name->chars << "'\n";
     runtime_error("Undefined variable '%s'.", name->chars.c_str());
     return InterpretResult::RUNTIME_ERROR;
   }
@@ -228,17 +256,18 @@ op_val_define: {
   DISPATCH();
 }
 op_load_upval: {
-  // uint8_t dst = READ_BYTE();
-  // uint8_t upval_idx = READ_BYTE();
-  // registers[register_base + dst] =
-  // *current_closure->upvalues[upval_idx]->location;
+  uint8_t dst = READ_BYTE();
+  uint8_t upval_idx = READ_BYTE();
+  Value *loc = current_closure->upvalues[upval_idx];
+  registers[register_base + dst] = loc ? *loc : NilValue();
   DISPATCH();
 }
 op_store_upval: {
-  // uint8_t upval_idx = READ_BYTE();
-  // uint8_t src = READ_BYTE();
-  // *current_closure->upvalues[upval_idx]->location = registers[register_base +
-  // src];
+  uint8_t upval_idx = READ_BYTE();
+  uint8_t src = READ_BYTE();
+  Value *loc = current_closure->upvalues[upval_idx];
+  if (loc)
+    *loc = registers[register_base + src];
   DISPATCH();
 }
 op_equal: {
@@ -392,71 +421,102 @@ op_loop: {
   DISPATCH();
 }
 op_call: {
-  uint8_t callee_reg = READ_BYTE();
-  uint8_t arg_count = READ_BYTE();
-  uint8_t ret_reg = READ_BYTE();
-  Value callee = registers[register_base + callee_reg];
+  {
+    uint8_t callee_reg = READ_BYTE();
+    uint8_t arg_count = READ_BYTE();
+    uint8_t ret_reg = READ_BYTE();
+    Value callee = registers[register_base + callee_reg];
 
-  if (callee.is_obj() && callee.as_obj()->type == ObjType::CLOSURE) {
-    ObjClosure *closure = static_cast<ObjClosure *>(callee.as_obj());
+    if (callee.is_obj() && callee.as_obj()->type == ObjType::CLOSURE) {
+      ObjClosure *closure = static_cast<ObjClosure *>(callee.as_obj());
 
-    // Tiering - JIT compilation trigger
-    if (++closure->function->execution_count >= 1000) {
-      // Trigger JIT compilation
-      compile_to_native(this, closure->function);
-    }
+      // Tiering - JIT compilation trigger
+      if (++closure->function->execution_count >= 1000) {
+        // Trigger JIT compilation
+        compile_to_native(this, closure->function);
+      }
 
-    // If native code exists, jump to it directly
-    if (closure->function->native_code) {
-      // For MVP, JIT functions accept a pointer to the current register frame.
-      typedef void (*JITFunc)(Value *);
-      JITFunc func = reinterpret_cast<JITFunc>(closure->function->native_code);
+      // If native code exists, jump to it directly
+      if (closure->function->native_code) {
+        // For MVP, JIT functions accept a pointer to the current register
+        // frame.
+        typedef void (*JITFunc)(Value *);
+        JITFunc func =
+            reinterpret_cast<JITFunc>(closure->function->native_code);
 
-      // Call it, passing &registers[register_base] (which goes into RDI)
-      func(&registers[register_base]);
+        // Call it, passing &registers[register_base] (which goes into RDI)
+        func(&registers[register_base]);
 
-      // DISPATCH does goto *dispatch_table. In MVP we skip normal call frame
-      // push.
-      DISPATCH();
-    }
+        // DISPATCH does goto *dispatch_table. In MVP we skip normal call frame
+        // push.
+        DISPATCH();
+      }
 
-    frames.back().ip = ip;
-    frames.emplace_back(closure, closure->function->chunk.code.data(),
-                        register_base + callee_reg);
+      frames.back().ip = ip;
+      frames.emplace_back(closure, closure->function->chunk.code.data(),
+                          register_base + callee_reg, ret_reg);
 
-    current_closure = closure;
-    ip = frames.back().ip;
-    register_base = frames.back().base_register;
+      current_closure = closure;
+      ip = frames.back().ip;
+      register_base = frames.back().base_register;
 
-    // Ensure registers are expanded
-    if (registers.size() < register_base + 256) {
-      registers.resize(register_base + 256);
-    }
-  } else if (callee.is_obj() && callee.as_obj()->type == ObjType::NATIVE_FN) {
-    ObjNative *native = as_native(callee);
-    if (arg_count != native->arity &&
-        native->arity != -1) { // -1 means variadic
-      runtime_error("Expected %d arguments but got %d.", native->arity,
-                    arg_count);
+      // Ensure registers are expanded
+      if (registers.size() < register_base + 256) {
+        registers.resize(register_base + 256);
+      }
+    } else if (callee.is_obj() && callee.as_obj()->type == ObjType::NATIVE_FN) {
+      ObjNative *native = as_native(callee);
+      if (arg_count != native->arity &&
+          native->arity != -1) { // -1 means variadic
+        runtime_error("Expected %d arguments but got %d.", native->arity,
+                      arg_count);
+        return InterpretResult::RUNTIME_ERROR;
+      }
+      Value result =
+          native->fn_object
+              ? native->fn_object(arg_count,
+                                  &registers[register_base + callee_reg + 1])
+              : native->function(arg_count,
+                                 &registers[register_base + callee_reg + 1]);
+      active_vm = this; // Restore just in case it was changed
+      registers[register_base + ret_reg] = result;
+    } else {
+      std::cerr << "DEBUG: Invalid call to type " << (int)callee.type;
+      if (callee.is_obj())
+        std::cerr << " (ObjType " << (int)callee.as_obj()->type << ")";
+
+      int line = -1;
+      if (!frames.empty()) {
+        size_t offset = ip - frames.back().closure->function->chunk.code.data();
+        if (offset > 0)
+          line = frames.back().closure->function->chunk.lines[offset - 1];
+      }
+      std::cerr << " at line " << line << "\n";
+
+      runtime_error("Can only call functions and classes.");
       return InterpretResult::RUNTIME_ERROR;
     }
-    Value result =
-        native->function(arg_count, &registers[register_base + callee_reg + 1]);
-    active_vm = this; // Restore just in case it was changed
-    registers[register_base + ret_reg] = result;
-  } else {
-    runtime_error("Can only call functions and classes.");
-    return InterpretResult::RUNTIME_ERROR;
+    DISPATCH();
   }
-  DISPATCH();
 }
 op_closure: {
-  // uint8_t dst = READ_BYTE();
-  // ObjFunction* function =
-  // static_cast<ObjFunction*>(READ_CONSTANT().as_obj()); ObjClosure* closure =
-  // new ObjClosure(function); gc.track(closure); registers[register_base + dst]
-  // = ObjValue(closure);
-  // ... upvalue init logic ...
+  uint8_t dst = READ_BYTE();
+  ObjFunction *function = static_cast<ObjFunction *>(READ_CONSTANT().as_obj());
+  ObjClosure *closure = new ObjClosure(function);
+  gc.track(closure);
+  // Capture upvalues for the closure
+  for (int uv = 0; uv < function->upvalue_count; uv++) {
+    uint8_t is_local = READ_BYTE();
+    uint8_t index = READ_BYTE();
+    if (is_local) {
+      // Capture a register from the enclosing frame as a Value*
+      closure->upvalues[uv] = &registers[register_base + index];
+    } else {
+      // Propagate an upvalue from the enclosing closure
+      closure->upvalues[uv] = current_closure->upvalues[index];
+    }
+  }
+  registers[register_base + dst] = ObjValue(closure);
   DISPATCH();
 }
 op_close_upvalue: { DISPATCH(); }
@@ -465,24 +525,105 @@ op_return: {
   Value result = registers[register_base + ret_reg];
 
   int callee_base = frames.back().base_register;
+  uint8_t caller_ret_reg = frames.back().return_register;
   frames.pop_back();
 
   if (frames.empty()) {
     return InterpretResult::OK;
   }
 
-  registers[callee_base] = result;
-
   current_closure = frames.back().closure;
   ip = frames.back().ip;
   register_base = frames.back().base_register;
+
+  // The caller expects the return value in register_base + caller_ret_reg
+  registers[register_base + caller_ret_reg] = result;
 
   DISPATCH();
 }
 op_class: { DISPATCH(); }
 op_inherit: { DISPATCH(); }
-op_get_property: { DISPATCH(); }
-op_set_property: { DISPATCH(); }
+op_get_property: {
+  {
+    uint8_t obj_reg = READ_BYTE();
+    ObjString *name = as_string(READ_CONSTANT());
+    uint8_t dst = READ_BYTE();
+    Value receiver = registers[register_base + obj_reg];
+    std::string prop(name->chars);
+
+    if (receiver.is_number()) {
+      if (prop == "to_string") {
+        double num = receiver.as_number();
+        auto *native = new ObjNative(
+            [num](int, Value *) -> Value {
+              std::string s;
+              if (num == (long long)num)
+                s = std::to_string((long long)num);
+              else {
+                s = std::to_string(num);
+                auto dot = s.find('.');
+                if (dot != std::string::npos) {
+                  s.erase(s.find_last_not_of('0') + 1);
+                  if (!s.empty() && s.back() == '.')
+                    s.pop_back();
+                }
+              }
+              return ObjValue(new ObjString(s));
+            },
+            0);
+        gc.track(native);
+        registers[register_base + dst] = ObjValue(native);
+      } else {
+        registers[register_base + dst] = NilValue();
+      }
+    } else if (receiver.is_obj() &&
+               receiver.as_obj()->type == ObjType::STRING) {
+      ObjString *recv_str = as_string(receiver);
+      if (prop == "to_string") {
+        auto *native = new ObjNative(
+            [recv_str](int, Value *) -> Value { return ObjValue(recv_str); },
+            0);
+        gc.track(native);
+        registers[register_base + dst] = ObjValue(native);
+      } else if (prop == "length") {
+        size_t len = recv_str->chars.size();
+        auto *native = new ObjNative(
+            [len](int, Value *) -> Value { return NumberValue((double)len); },
+            0);
+        gc.track(native);
+        registers[register_base + dst] = ObjValue(native);
+      } else {
+        registers[register_base + dst] = NilValue();
+      }
+    } else if (receiver.is_obj() && receiver.as_obj()->type == ObjType::MAP) {
+      ObjMap *map = as_map(receiver);
+      auto it = map->table.find(ObjValue(name));
+      if (it != map->table.end()) {
+        registers[register_base + dst] = it->second;
+      } else {
+        registers[register_base + dst] = NilValue();
+      }
+    } else {
+      if (!receiver.is_nil()) {
+        std::cerr << "DEBUG: Property '" << prop << "' not found on type "
+                  << (int)receiver.type << "\n";
+      }
+      registers[register_base + dst] = NilValue();
+    }
+  }
+  DISPATCH();
+}
+op_set_property: {
+  uint8_t obj_reg = READ_BYTE();
+  ObjString *name = as_string(READ_CONSTANT());
+  uint8_t val_reg = READ_BYTE();
+  Value receiver = registers[register_base + obj_reg];
+  if (receiver.is_obj() && receiver.as_obj()->type == ObjType::MAP) {
+    as_map(receiver)->table[ObjValue(name)] =
+        registers[register_base + val_reg];
+  }
+  DISPATCH();
+}
 op_get_super: { DISPATCH(); }
 op_method: { DISPATCH(); }
 
@@ -679,38 +820,108 @@ op_tail_call: {
     // Treat native tail call as a normal call followed by a return
     ObjNative *native = as_native(callee);
     Value result =
-        native->function(arg_count, &registers[register_base + callee_reg + 1]);
-    registers[register_base + ret_reg] = result;
-    // ... skip op_return logic here, it will follow in bytecode if compiler
-    // emitted it ...
+        native->fn_object
+            ? native->fn_object(arg_count,
+                                &registers[register_base + callee_reg + 1])
+            : native->function(arg_count,
+                               &registers[register_base + callee_reg + 1]);
+
+    // Explicitly unwind the stack frame since this is a tail call.
+    // If we don't, the execution falls through to OP_NIL/OP_RETURN.
+    int callee_base = frames.back().base_register;
+    uint8_t caller_ret_reg = frames.back().return_register;
+    frames.pop_back();
+
+    if (frames.empty()) {
+      return InterpretResult::OK;
+    }
+
+    current_closure = frames.back().closure;
+    ip = frames.back().ip;
+    register_base = frames.back().base_register;
+
+    // The caller expects the return value in register_base + caller_ret_reg
+    registers[register_base + caller_ret_reg] = result;
+
     DISPATCH();
   } else {
     runtime_error("Can only tail-call functions.");
     return InterpretResult::RUNTIME_ERROR;
   }
 }
-op_const_define: {
-  ObjString *name = as_string(READ_CONSTANT());
-  uint8_t reg = READ_BYTE();
-  globals[name->chars] =
-      registers[register_base + reg]; // In MVP just mapped to global
-  DISPATCH();
-}
-op_val_define: {
-  ObjString *name = as_string(READ_CONSTANT());
-  uint8_t reg = READ_BYTE();
-  globals[name->chars] = registers[register_base + reg];
-  DISPATCH();
-}
+// (op_const_define and op_val_define are defined above with immutable tracking)
 op_import: {
-  READ_BYTE();
-  READ_BYTE();
+  {
+    uint8_t dst = READ_BYTE();
+    ObjString *name = as_string(READ_CONSTANT());
+    // Basic module system: if "std", return a map of all global fns
+    if (name->chars == "std" || name->chars == "math" ||
+        name->chars == "crypto" || name->chars == "capability") {
+      ObjMap *mod = new ObjMap();
+      gc.track(mod);
+      std::string prefix = name->chars + "_";
+      for (auto const &[k, v] : globals) {
+        if (name->chars == "std" || k.find(prefix) == 0) {
+          std::string key = k;
+          if (k.find(prefix) == 0) {
+            key = k.substr(prefix.length());
+          }
+          mod->table[ObjValue(new ObjString(key))] = v;
+        }
+      }
+      registers[register_base + dst] = ObjValue(mod);
+    } else {
+      registers[register_base + dst] = NilValue();
+    }
+  }
   DISPATCH();
 }
 op_import_from: {
-  READ_BYTE();
-  READ_BYTE();
-  READ_BYTE();
+  uint8_t dst = READ_BYTE();
+  ObjString *mod_name = as_string(READ_CONSTANT());
+  ObjString *sym_name = as_string(READ_CONSTANT());
+
+  if (mod_name->chars == "std") {
+    // Special handling for modules within 'std' (math, crypto, io, sys,
+    // capability)
+    if (sym_name->chars == "math" || sym_name->chars == "crypto" ||
+        sym_name->chars == "io" || sym_name->chars == "sys" ||
+        sym_name->chars == "capability") {
+      ObjMap *mod = new ObjMap();
+      gc.track(mod);
+      std::string prefix = sym_name->chars + "_";
+      for (auto const &[k, v] : globals) {
+        if (k.find(prefix) == 0) {
+          // Export with prefix stripped (e.g., math_sqrt -> math.sqrt)
+          mod->table[ObjValue(new ObjString(k.substr(prefix.length())))] = v;
+        }
+      }
+      registers[register_base + dst] = ObjValue(mod);
+    } else {
+      // Try to find the symbol directly in globals, or with a prefix
+      auto it = globals.find(sym_name->chars);
+      if (it != globals.end()) {
+        registers[register_base + dst] = it->second;
+      } else {
+        // Fallback: search for prefixed name if bare name fails
+        std::string prefixes[] = {"io_",  "math_", "crypto_",
+                                  "sys_", "ml_",   "capability_"};
+        bool found = false;
+        for (const auto &p : prefixes) {
+          it = globals.find(p + sym_name->chars);
+          if (it != globals.end()) {
+            registers[register_base + dst] = it->second;
+            found = true;
+            break;
+          }
+        }
+        if (!found)
+          registers[register_base + dst] = NilValue();
+      }
+    }
+  } else {
+    registers[register_base + dst] = NilValue();
+  }
   DISPATCH();
 }
 op_export: {

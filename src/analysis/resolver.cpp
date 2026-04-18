@@ -229,6 +229,12 @@ void Resolver::resolve_expr(const LambdaExpr &e, const ExprPtr &) {
   end_scope();
 }
 
+void Resolver::resolve_expr(const InterpolatedStringExpr &e, const ExprPtr &) {
+  for (const auto &part : e.parts)
+    if (part.expr)
+      resolve(part.expr);
+}
+
 // ---- declarations ----
 
 void Resolver::resolve_let_decl(const LetDecl &decl) {

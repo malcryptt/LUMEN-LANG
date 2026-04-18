@@ -66,6 +66,16 @@ void Lexer::skip_whitespace() {
       current++;
       column = 1;
       break;
+    case '/':
+      if (peek_next() == '/') {
+        current += 2;
+        column += 2;
+        while (peek() != '\n' && !is_at_end())
+          advance();
+      } else {
+        return;
+      }
+      break;
     case '-':
       if (peek_next() == '-') {
         current += 2;
@@ -281,6 +291,8 @@ TokenType Lexer::identifier_type() {
           return TokenType::IN;
         return check_keyword(2, 8, "terface", TokenType::INTERFACE);
       case 'm':
+        if (current - start > 2 && source[start + 2] == 'p')
+          return check_keyword(3, 3, "ort", TokenType::IMPORT);
         return check_keyword(2, 6, "plements", TokenType::IMPLEMENTS);
       case 's':
         return check_keyword(2, 0, "", TokenType::IS);
@@ -389,8 +401,10 @@ Token Lexer::next_token() {
 
   // f-string f"..." or f'...'
   if (c == 'f' && (peek() == '"' || peek() == '\'')) {
-    advance();
-    return string_type(TokenType::INTERPOLATED_STRING);
+    char q = advance(); // consume the opening quote
+    Token t = string(q);
+    t.type = TokenType::INTERPOLATED_STRING;
+    return t;
   }
 
   // raw string r"..." or r"""..."""

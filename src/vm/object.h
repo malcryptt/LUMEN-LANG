@@ -2,6 +2,7 @@
 
 #include "value.h"
 #include <cstdint>
+#include <functional>
 #include <map>
 #include <string>
 #include <vector>
@@ -129,14 +130,21 @@ static inline ObjRegex *as_regex(Value value) {
 }
 
 typedef Value (*NativeFnPtr)(int arg_count, Value *args);
+using NativeFnObj = std::function<Value(int, Value *)>;
 
 class ObjNative : public Obj {
 public:
   NativeFnPtr function;
+  NativeFnObj fn_object; // Used for capturing lambdas
   int arity;
 
   ObjNative(NativeFnPtr function, int arity)
       : Obj(ObjType::NATIVE_FN), function(function), arity(arity) {}
+
+  // Constructor for capturing lambdas / std::function
+  ObjNative(NativeFnObj fn, int arity)
+      : Obj(ObjType::NATIVE_FN), function(nullptr), fn_object(std::move(fn)),
+        arity(arity) {}
 
   [[nodiscard]] std::string to_string() const override { return "<native fn>"; }
 };

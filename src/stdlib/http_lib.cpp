@@ -1,5 +1,6 @@
 #include "../vm/vm.h"
 #include <arpa/inet.h>
+#include <cstring>
 #include <iostream>
 #include <netdb.h>
 #include <regex>
@@ -8,6 +9,7 @@
 #include <unistd.h>
 
 namespace lumen {
+namespace stdlib {
 
 Value http_get(int arg_count, Value *args) {
   if (arg_count < 1 || !args[0].is_obj() ||
@@ -66,6 +68,7 @@ Value http_get(int arg_count, Value *args) {
   return ObjValue(new ObjString(response));
 }
 
-void register_http_lib(VM *vm) { vm->register_fn("http_get", http_get); }
+void register_http_lib(VM &vm) { vm.register_fn("http_get", http_get); }
 
+} // namespace stdlib
 } // namespace lumen

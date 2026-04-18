@@ -18,10 +18,13 @@ struct CallFrame {
   ObjClosure *closure;
   uint8_t *ip;
   int base_register;
+  uint8_t return_register;
   std::vector<ExceptionHandler> handler_stack;
 
-  CallFrame(ObjClosure *closure, uint8_t *ip, int base_register)
-      : closure(closure), ip(ip), base_register(base_register) {}
+  CallFrame(ObjClosure *closure, uint8_t *ip, int base_register,
+            uint8_t return_register)
+      : closure(closure), ip(ip), base_register(base_register),
+        return_register(return_register) {}
 };
 
 // Function and closure definitions to support call frames
@@ -50,7 +53,8 @@ public:
 class ObjClosure : public Obj {
 public:
   ObjFunction *function;
-  std::vector<Obj *> upvalues; // Pointers to ObjUpvalue
+  std::vector<Value *>
+      upvalues; // Pointers into the register file or parent upvalues
 
   explicit ObjClosure(ObjFunction *function)
       : Obj(ObjType::CLOSURE), function(function) {

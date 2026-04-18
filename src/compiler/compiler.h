@@ -49,12 +49,13 @@ private:
   void emit_bytes(uint8_t b1, uint8_t b2, int line);
   void emit_return(int line);
   uint8_t make_constant(Value value);
-  void emit_constant(Value value, int line);
+  void emit_constant(uint8_t reg, Value value, int line);
   int emit_jump(uint8_t instruction, int line);
   void patch_jump(int offset);
   void emit_loop(int loop_start, int line);
 
   // ---- register helpers ----
+  void sync_reg();
   int next_reg();
   void free_reg();
 
@@ -114,6 +115,12 @@ private:
   void compile_await(const AwaitExpr &expr);
   void compile_lambda(const LambdaExpr &expr);
   void compile_interpolated_string(const InterpolatedStringExpr &expr);
+};
+
+class AOTCompiler {
+public:
+  static void build_binary(const std::string &source,
+                           const std::string &output_name);
 };
 
 } // namespace lumen
